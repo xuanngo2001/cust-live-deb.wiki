@@ -1,3 +1,6 @@
+# System Tools
+Applications managing systems settings and behavior
+
 # Accessories
 Small and single purpose applications
 
