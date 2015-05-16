@@ -1,6 +1,15 @@
 # System Tools
 Applications managing systems settings and behavior
 
+## Disk Manager
+Candidates:
+* [Disk Manager](http://flomertens.free.fr/disk-manager/)
+* [GParted](http://gparted.sourceforge.net/)
+
+Winner: Disk Manager(Auto-mount partition), GParted(Filesystem editor)
+
+
+
 # Accessories
 Small and single purpose applications
 
