@@ -3,14 +3,16 @@ Small and single purpose applications
 
 ## PDF viewer
 Candidates:
-* Evince
+* [Evince](https://wiki.gnome.org/Apps/Evince)
 
 Winner: Evince
 
 ## Image viewer
 Candidates:
-* gpicview
-* geeqie
-* Fotoxx
+* [gpicview](http://lxde.sourceforge.net/gpicview/)
+* [geeqie](http://geeqie.sourceforge.net/)
+* [Fotoxx](http://www.kornelix.com/fotoxx.html)
+
+
 
 Winner: gpicview
