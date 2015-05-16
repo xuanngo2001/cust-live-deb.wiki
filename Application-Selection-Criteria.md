@@ -26,3 +26,16 @@ Candidates:
 * [galculator](http://galculator.sourceforge.net/)
 
 Winner: galculator
+
+## Text Editor
+Candidates:
+* [SciTE](http://www.scintilla.org/SciTE.html)
+* [Leafpad](http://tarot.freeshell.org/leafpad/)
+
+Winner: SciTE
+
+## File Manager
+Candidates:
+* [Thunar](http://docs.xfce.org/xfce/thunar/start)
+
+Winner: Thunar
