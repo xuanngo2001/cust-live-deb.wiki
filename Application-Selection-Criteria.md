@@ -16,3 +16,4 @@ Candidates:
 
 
 Winner: gpicview
+Reasons: Small and fast
