@@ -1,5 +1,3 @@
-Welcome to the live-deb-cust wiki!
-
 # Notes
 ## Window/Desktop managers
 [A Memory Comparison of Light Linux Desktops](https://l3net.wordpress.com/2013/03/17/a-memory-comparison-of-light-linux-desktops/)
@@ -8,3 +6,8 @@ Welcome to the live-deb-cust wiki!
 ## Applications List
 * https://wiki.ubuntu.com/Lubuntu/Applications
 * Check distro http://torios.org/
+
+## Quick Benchmark: Gzip vs Bzip2 vs LZMA vs XZ vs LZ4 vs LZO
+http://catchchallenger.first-world.info//wiki/Quick_Benchmark:_Gzip_vs_Bzip2_vs_LZMA_vs_XZ_vs_LZ4_vs_LZO
+
+XZ is used by Linux Kernel
