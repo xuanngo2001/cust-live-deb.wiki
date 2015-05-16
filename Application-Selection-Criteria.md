@@ -14,3 +14,9 @@ Candidates:
 * [Fotoxx](http://www.kornelix.com/fotoxx.html)
 
 Winner: gpicview
+
+## Archive manager
+Candidates:
+* [File Roller](http://fileroller.sourceforge.net/)
+
+Winner: File Roller
