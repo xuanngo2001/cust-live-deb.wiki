@@ -14,5 +14,3 @@ Candidates:
 * [Fotoxx](http://www.kornelix.com/fotoxx.html)
 
 Winner: gpicview
-
-Reasons: Small and fast
