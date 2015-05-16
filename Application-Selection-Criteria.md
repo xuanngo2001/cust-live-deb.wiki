@@ -20,3 +20,9 @@ Candidates:
 * [File Roller](http://fileroller.sourceforge.net/)
 
 Winner: File Roller
+
+## Calculator
+Candidates:
+* [galculator](http://galculator.sourceforge.net/)
+
+Winner: galculator
