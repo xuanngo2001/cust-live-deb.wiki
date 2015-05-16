@@ -13,7 +13,6 @@ Candidates:
 * [geeqie](http://geeqie.sourceforge.net/)
 * [Fotoxx](http://www.kornelix.com/fotoxx.html)
 
-
-
 Winner: gpicview
+
 Reasons: Small and fast
