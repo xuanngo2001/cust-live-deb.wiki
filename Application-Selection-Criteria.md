@@ -1,5 +1,5 @@
 # Application Selection Criteria
-1. **Small***
+1. **Small**
 1. **Visually nice**
 1. **Popularity**
 
