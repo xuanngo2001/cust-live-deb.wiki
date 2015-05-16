@@ -8,7 +8,12 @@ Candidates:
 
 Winner: Disk Manager(Auto-mount partition), GParted(Filesystem editor)
 
+## Display Manager
+Edit screen resolution, wallpaper
+Candidates:
+* [????](????)
 
+Winner: ????
 
 # Accessories
 Small and single purpose applications
@@ -51,3 +56,9 @@ Candidates:
 * [Thunar](http://docs.xfce.org/xfce/thunar/start)
 
 Winner: Thunar
+
+## Screensaver
+Candidates:
+* [???](????)
+
+Winner: ???
