@@ -1,3 +1,8 @@
+# Application Selection Criteria
+1. **Small***
+1. **Visually nice**
+1. **Popularity**
+
 # System Tools
 Applications managing systems settings and behavior
 
