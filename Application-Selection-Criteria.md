@@ -29,6 +29,22 @@ Candidates:
 
 Winner: ????
 
+## Network Manager
+
+http://www.techrepublic.com/blog/10-things/10-tools-to-connect-to-wireless-networks-in-linux/
+* [Wavemon](http://eden-feed.erg.abdn.ac.uk/wavemon/)
+* network-manager
+* iwconfig and wpa_supplicant
+* firmware-iwlwifi
+ 
+Candidates:
+* [Wicd](http://wicd.sourceforge.net/)
+* [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html)
+* [GTKWifi](http://gtkwifi.sourceforge.net/)
+* [Wireless Assistant](http://www.kde-apps.org/content/show.php?content=21832)
+ 
+Winner: ????
+
 # Accessories
 Small and single purpose applications
 
