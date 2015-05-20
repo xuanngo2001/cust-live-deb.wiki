@@ -95,7 +95,8 @@ Candidates:
 Winner: Thunar
 
 ## Screensaver
+Do you really need screensaver?
 Candidates:
-* [???](????)
+* [xscreensaver](http://www.jwz.org/xscreensaver/)
 
 Winner: ???
