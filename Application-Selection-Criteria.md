@@ -42,6 +42,7 @@ Candidates:
 * [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html)
 * [GTKWifi](http://gtkwifi.sourceforge.net/)
 * [Wireless Assistant](http://www.kde-apps.org/content/show.php?content=21832)
+* [wifi-radar](http://wifi-radar.berlios.de/) One oddity with wifi-radar is that you do need to run it using sudo
  
 Winner: ????
 
