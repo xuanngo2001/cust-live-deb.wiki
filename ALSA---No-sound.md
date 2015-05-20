@@ -3,7 +3,7 @@ Test sound
 aplay /usr/share/sounds/alsa/*
 ```
 
-Display current detect sound cards
+Display currently detected sound cards
 ```
 aplay -l
 ```
