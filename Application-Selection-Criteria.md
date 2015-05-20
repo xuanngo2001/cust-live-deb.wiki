@@ -40,9 +40,9 @@ http://www.techrepublic.com/blog/10-things/10-tools-to-connect-to-wireless-netwo
 Candidates:
 * [Wicd](http://wicd.sourceforge.net/)
 * [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html)
-* [GTKWifi](http://gtkwifi.sourceforge.net/)
+* [GTKWifi](http://gtkwifi.sourceforge.net/): Not in Debian repository.
 * [Wireless Assistant](http://www.kde-apps.org/content/show.php?content=21832)
-* [wifi-radar](http://wifi-radar.berlios.de/) One oddity with wifi-radar is that you do need to run it using sudo
+* [wifi-radar](http://wifi-radar.berlios.de/): One oddity with wifi-radar is that you do need to run it using sudo
  
 Winner: ????
 
