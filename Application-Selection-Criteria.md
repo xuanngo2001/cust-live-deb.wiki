@@ -10,6 +10,7 @@ Applications managing systems settings and behavior
 Candidates:
 * [Disk Manager](http://flomertens.free.fr/disk-manager/)
 * [GParted](http://gparted.sourceforge.net/)
+* [gnome-disks](https://packages.debian.org/jessie/gnome-disk-utility)
 
 Winner: Disk Manager(Auto-mount partition), GParted(Filesystem editor)
 
@@ -30,7 +31,7 @@ Candidates:
 
 http://askubuntu.com/a/18561
 
-Winner: Evince
+Winner: MuPDF
 
 ## Image viewer
 Candidates:
