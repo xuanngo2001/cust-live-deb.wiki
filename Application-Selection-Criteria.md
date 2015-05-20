@@ -44,6 +44,7 @@ Winner: gpicview
 ## Archive manager
 Candidates:
 * [File Roller](http://fileroller.sourceforge.net/)
+* [Xarchiver](http://xarchiver.sourceforge.net/)
 
 Winner: File Roller
 
