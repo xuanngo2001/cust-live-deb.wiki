@@ -26,7 +26,7 @@ Small and single purpose applications
 
 ## PDF viewer
 Candidates:
-* [Evince](https://wiki.gnome.org/Apps/Evince)
+* [Evince](https://wiki.gnome.org/Apps/Evince) [166,984K]
 * [MuPDF](http://mupdf.com/)
 
 http://askubuntu.com/a/18561
