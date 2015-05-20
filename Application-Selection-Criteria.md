@@ -71,7 +71,7 @@ Winner: gpicview
 ## Archive manager
 Candidates:
 * [File Roller](http://fileroller.sourceforge.net/)
-* [Xarchiver](http://xarchiver.sourceforge.net/)
+* [Xarchiver](http://xarchiver.sourceforge.net/): Small but not intuitive: How to add multiple files in archive? Tried for 3 minutes.
 
 Winner: File Roller
 
