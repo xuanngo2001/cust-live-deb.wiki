@@ -39,7 +39,7 @@ http://www.techrepublic.com/blog/10-things/10-tools-to-connect-to-wireless-netwo
 * https://wiki.debian.org/WiFi/HowToUse
 
 Candidates:
-* [Wicd](http://wicd.sourceforge.net/)
+* [Wicd](http://wicd.sourceforge.net/): wicd is a lightweight alternative to NetworkManager
 * [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager): Multiple names for multiple desktop environment
 * [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html)
 * [GTKWifi](http://gtkwifi.sourceforge.net/): Not in Debian repository.
