@@ -21,6 +21,14 @@ Candidates:
 
 Winner: ????
 
+## System Monitor
+Edit screen resolution, wallpaper
+Candidates:
+* [Conky](http://conky.sourceforge.net/)
+* [GKrellM](http://gkrellm.srcbox.net/)
+
+Winner: ????
+
 # Accessories
 Small and single purpose applications
 
