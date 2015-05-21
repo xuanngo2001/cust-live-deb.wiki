@@ -26,7 +26,7 @@ Edit screen resolution, wallpaper
 Candidates:
 * [Conky](http://conky.sourceforge.net/)
 * [GKrellM](http://gkrellm.srcbox.net/)
-
+* [screenlets](http://screenlets.org/)
 Winner: ????
 
 ## Network Manager
