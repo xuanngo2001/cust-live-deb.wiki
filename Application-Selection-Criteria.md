@@ -3,6 +3,8 @@
 1. **Visually nice**
 1. **Popularity**
 
+https://wiki.archlinux.org/index.php/List_of_applications/Utilities
+
 # System Tools
 Applications managing systems settings and behavior
 
