@@ -52,7 +52,7 @@ Winner: ????
 Edit screen resolution, wallpaper
 Candidates:
 * [devmon](http://ignorantguru.github.io/udevil)
-* [udev](??): Write rules directly.
+* [udev](https://www.kernel.org/pub/linux/utils/kernel/hotplug/udev/udev.html): Write rules directly.
 * [usbmount](???)
 * [pumount](:???)
 
