@@ -41,7 +41,7 @@ http://www.techrepublic.com/blog/10-things/10-tools-to-connect-to-wireless-netwo
 Candidates:
 * [Wicd](http://wicd.sourceforge.net/): wicd is a lightweight alternative to NetworkManager
 * [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager): Multiple names for multiple desktop environment
-* [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html)
+* [Wifi-wiz](http://students.ou.edu/B/David.W.Braker-1/programs.html): The developer website is no longer available http://www.ghacks.net/2009/03/26/easy-debian-wireless-connections-with-wifi-wiz/
 * [GTKWifi](http://gtkwifi.sourceforge.net/): Not in Debian repository.
 * [Wireless Assistant](http://www.kde-apps.org/content/show.php?content=21832)
 * [wifi-radar](http://wifi-radar.berlios.de/): One oddity with wifi-radar is that you do need to run it using sudo
