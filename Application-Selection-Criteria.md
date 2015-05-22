@@ -55,6 +55,7 @@ Candidates:
 * [udev](https://www.kernel.org/pub/linux/utils/kernel/hotplug/udev/udev.html): Write rules directly.
 * [usbmount](???)
 * [pumount](:???)
+* http://askubuntu.com/questions/359855/how-to-detect-insertion-of-dvd-disc
 
 Winner: ????
 
