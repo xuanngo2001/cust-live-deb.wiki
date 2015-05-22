@@ -48,6 +48,15 @@ Candidates:
  
 Winner: ????
 
+## Automount devices
+Edit screen resolution, wallpaper
+Candidates:
+* [devmon](http://ignorantguru.github.io/udevil)
+* [udev](??): Write rules directly.
+* [usbmount](???)
+* [pumount](:???)
+Winner: ????
+
 # Accessories
 Small and single purpose applications
 
