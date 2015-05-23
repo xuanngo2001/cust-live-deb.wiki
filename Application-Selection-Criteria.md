@@ -69,6 +69,7 @@ Candidates:
 * [usbmount](???)
 * [pumount](:???)
 * http://askubuntu.com/questions/359855/how-to-detect-insertion-of-dvd-disc
+* https://awesome.naquadah.org/wiki/Automounting
 
 Winner: ????
 
