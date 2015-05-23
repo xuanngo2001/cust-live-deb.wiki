@@ -5,9 +5,8 @@
 
 # TODO
 * Pidgin (chat client)
-
-
-https://wiki.archlinux.org/index.php/List_of_applications/Utilities
+* https://wiki.archlinux.org/index.php/JWM#Conky
+* https://wiki.archlinux.org/index.php/List_of_applications/Utilities
 
 # System Tools
 Applications managing systems settings and behavior
