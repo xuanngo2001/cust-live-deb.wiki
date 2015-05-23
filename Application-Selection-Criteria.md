@@ -3,6 +3,10 @@
 1. **Visually nice**
 1. **Popularity**
 
+# TODO
+* Pidgin (chat client)
+
+
 https://wiki.archlinux.org/index.php/List_of_applications/Utilities
 
 # System Tools
