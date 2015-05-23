@@ -12,6 +12,7 @@
 * http://www.damnsmalllinux.org/f/topic-3-34-19504-0.html
 * https://harbhag.wordpress.com/2010/07/02/best-lightweight-applications-for-linux/
 * http://www.murga-linux.com/puppy/viewtopic.php?t=7754 (miniXcal)
+* http://www.noobslab.com/2012/07/conky-collection-for-ubuntulinux.html
 
 # System Tools
 Applications managing systems settings and behavior
