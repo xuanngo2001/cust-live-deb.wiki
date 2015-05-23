@@ -5,6 +5,7 @@
 
 # TODO
 * Pidgin (chat client)
+* Banshee (audio player)
 * https://wiki.archlinux.org/index.php/JWM#Conky
 * https://wiki.archlinux.org/index.php/List_of_applications/Utilities
 
