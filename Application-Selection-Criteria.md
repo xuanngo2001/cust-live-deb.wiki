@@ -16,6 +16,10 @@
 * audacious
 * AbsVolume
 
+Open or Extract Archives with PCManFM
+Install file-roller or xarchiver from the official repositories.
+Open PCManFM in file explorer mode, go to Edit > Preferences > Advanced, select Archiver Integration and select your installed archiver.
+
 # System Tools
 Applications managing systems settings and behavior
 
