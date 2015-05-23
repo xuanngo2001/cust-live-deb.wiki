@@ -10,6 +10,7 @@
 * https://wiki.archlinux.org/index.php/List_of_applications/Utilities
 * http://www.linuxquestions.org/questions/linux-desktop-74/jwm-window-manager-how-to-put-the-taskbar-on-the-top-of-the-monitor-774159/#post3783980
 * http://www.damnsmalllinux.org/f/topic-3-34-19504-0.html
+* https://harbhag.wordpress.com/2010/07/02/best-lightweight-applications-for-linux/
 
 # System Tools
 Applications managing systems settings and behavior
