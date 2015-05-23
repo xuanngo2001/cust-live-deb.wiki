@@ -82,6 +82,7 @@ Candidates:
 * [gpicview](http://lxde.sourceforge.net/gpicview/)
 * [geeqie](http://geeqie.sourceforge.net/)
 * [Fotoxx](http://www.kornelix.com/fotoxx.html)
+* [Ristretto](http://goodies.xfce.org/projects/applications/ristretto)
 
 Winner: gpicview
 
