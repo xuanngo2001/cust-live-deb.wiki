@@ -8,6 +8,7 @@
 * Banshee (audio player)
 * https://wiki.archlinux.org/index.php/JWM#Conky
 * https://wiki.archlinux.org/index.php/List_of_applications/Utilities
+* http://www.linuxquestions.org/questions/linux-desktop-74/jwm-window-manager-how-to-put-the-taskbar-on-the-top-of-the-monitor-774159/#post3783980
 
 # System Tools
 Applications managing systems settings and behavior
