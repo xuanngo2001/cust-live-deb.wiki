@@ -61,6 +61,10 @@ Candidates:
 
 Winner: ????
 
+# System Tray
+* [volumeicon-alsa](https://packages.debian.org/sid/sound/volumeicon-alsa)
+
+
 # Accessories
 Small and single purpose applications
 
