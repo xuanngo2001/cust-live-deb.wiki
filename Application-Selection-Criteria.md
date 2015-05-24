@@ -15,6 +15,7 @@
 * http://www.noobslab.com/2012/07/conky-collection-for-ubuntulinux.html
 * audacious
 * AbsVolume
+* https://wiki.archlinux.org/index.php/List_of_applications/Utilities
 
 Open or Extract Archives with PCManFM
 Install file-roller or xarchiver from the official repositories.
