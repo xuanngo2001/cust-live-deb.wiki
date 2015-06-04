@@ -101,6 +101,7 @@ Candidates:
 * [geeqie](http://geeqie.sourceforge.net/)
 * [Fotoxx](http://www.kornelix.com/fotoxx.html)
 * [Ristretto](http://goodies.xfce.org/projects/applications/ristretto)
+* [feh](http://feh.finalrewind.org/)
 
 Winner: gpicview
 
