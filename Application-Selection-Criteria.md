@@ -147,4 +147,7 @@ Candidates:
 ```xml
 <Key mask=""  key="Print">exec: scrot %T.png -e 'mv $f ~/Desktop';xmessage " Screenshot Done! " -center</Key>
 ```
+
+https://wiki.archlinux.org/index.php/Taking_a_screenshot
+
 Winner: ???
