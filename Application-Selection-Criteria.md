@@ -137,3 +137,11 @@ Candidates:
 * [xscreensaver](http://www.jwz.org/xscreensaver/)
 
 Winner: ???
+
+## Take Screenshot
+
+Candidates:
+* [gnome-screenshot](https://wiki.gnome.org/GnomeUtils)
+* [scrot](http://freshmeat.net/projects/scrot)
+
+Winner: ???
