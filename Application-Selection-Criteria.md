@@ -138,10 +138,13 @@ Candidates:
 
 Winner: ???
 
-## Take Screenshot
+## Print Screen
 
 Candidates:
 * [gnome-screenshot](https://wiki.gnome.org/GnomeUtils)
 * [scrot](http://freshmeat.net/projects/scrot)
 
+```xml
+<Key mask=""  key="Print">exec: scrot %T.png -e 'mv $f ~/Desktop';xmessage " Screenshot Done! " -center</Key>
+```
 Winner: ???
