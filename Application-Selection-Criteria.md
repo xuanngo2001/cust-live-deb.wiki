@@ -16,6 +16,7 @@
 * audacious
 * AbsVolume
 * https://wiki.archlinux.org/index.php/List_of_applications/Utilities
+* https://wiki.archlinux.org/index.php/List_of_applications
 
 Open or Extract Archives with PCManFM
 Install file-roller or xarchiver from the official repositories.
