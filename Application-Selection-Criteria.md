@@ -82,6 +82,9 @@ Winner: ????
 # System Tray
 * [volumeicon-alsa](https://packages.debian.org/sid/sound/volumeicon-alsa)
 * [Calendar](https://github.com/dmedvinsky/gsimplecal)
+* [gvtray]
+* [Volwheel](https://debmintux.wordpress.com/2012/04/06/howto-install-perl-volwheel-volume-controller/)
+* [AbsVolume]
 
 
 # Accessories
