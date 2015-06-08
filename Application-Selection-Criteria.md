@@ -85,6 +85,7 @@ Winner: ????
 * [gvtray]
 * [Volwheel](https://debmintux.wordpress.com/2012/04/06/howto-install-perl-volwheel-volume-controller/)
 * [AbsVolume]
+* [GVolWheel]
 
 
 # Accessories
