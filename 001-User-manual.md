@@ -12,5 +12,11 @@ cld-mkiso.sh /path/to/WORKING/
 cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX
 ```
 
+### Tips
+```
+# List USB key device available.
+ll /dev/disk/by-id/
+```
+
 ## Limitations
 * Can't upgrade kernel(not yet).
