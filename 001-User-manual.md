@@ -1,1 +1,0 @@
-# User manual - Standard System
