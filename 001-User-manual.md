@@ -1,1 +1,1 @@
-# User manual - Standard system
+# User manual : Standard system
