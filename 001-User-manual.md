@@ -1,3 +1,7 @@
 # User manual - Standard system
 
 ## Remaster live system
+```
+# Copy the whole live system to a WORKING directory.
+cld-remaster.sh /path/to/WORKING/
+```
