@@ -11,3 +11,6 @@ cld-mkiso.sh /path/to/WORKING/
 # Burn HYBRID-ISO to USB key
 cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso
 ```
+
+## Limitations
+* Can't upgrade kernel(not yet).
