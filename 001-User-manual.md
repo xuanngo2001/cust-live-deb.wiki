@@ -1,4 +1,15 @@
 # User manual - Standard system
+## Applications
+### Slideshows
+```
+feh -d -Y -F -D 1,5 -f files.list
+# -d: Draw the filename at the top-left of the image.
+# -F: fullscreen
+# -Y, --hide-pointer
+# -D 1.5: slideshow-delay for 1.5 second
+# -f files.list:
+
+```
 
 ## Remaster live system
 ```
