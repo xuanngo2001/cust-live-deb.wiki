@@ -10,6 +10,9 @@
   * Application: `dpkg-reconfigure tzdata`
   * Menu path: **Menu->Administration->Time Zone**
  
+* Change keyboard:
+  * Application: `dpkg-reconfigure keyboard-configuration`
+  * Menu path: **Menu->Administration->Keyboard**
   
 * Change screen resolution or switch monitors:
   * Shortcut: `Window key + p`
