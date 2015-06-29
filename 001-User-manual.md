@@ -3,7 +3,7 @@
 * Disable persistence:
   * Ensure there is no `persistence` image file on any partitions. Or,
   * On boot, press `TAB` and delete `persistence`. Or,
-  * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and remaster the whole live system. 
+  * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and [remaster the whole live system](#Remaster-live-system). 
 
 ## System settings
 * Change screen resolution or switch monitors:
