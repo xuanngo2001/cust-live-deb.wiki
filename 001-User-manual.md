@@ -1,14 +1,10 @@
 # User manual - Standard system
 ## System settings
-* Change screen resolution:
+* Change screen resolution or switch monitors:
   * Shortcut: `Window key + p`
   * Application: `lxrandr`
-  * Menu path: Menu->....
+  * Menu path: **Menu->Administration->LXRandR**
 
-* Monitory switcher:  
-  * Shortcut: `Window key + p`
-  * Application: `lxrandr`
-  * Menu path: Menu->....
 
 ## Applications
 ### Slideshows
