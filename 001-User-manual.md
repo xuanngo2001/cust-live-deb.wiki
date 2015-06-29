@@ -1,4 +1,15 @@
 # User manual - Standard system
+## System settings
+* Change screen resolution:
+  * Shortcut: `Window key + p`
+  * Application: `lxrandr`
+  * Menu path: Menu->....
+
+* Monitory switcher:  
+  * Shortcut: `Window key + p`
+  * Application: `lxrandr`
+  * Menu path: Menu->....
+
 ## Applications
 ### Slideshows
 ```
