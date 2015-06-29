@@ -28,6 +28,10 @@
   * Application: `pavucontrol`
   * Menu path: **Menu->Administration->Sound**
 
+* Network settings:
+  * Application: `wicd`
+  * Menu path: **Menu->Network->WICD**
+
 * Hard drive management:
   * Application: `gparted`
   * Menu path: **Menu->Administration->GNOME partition editor**
