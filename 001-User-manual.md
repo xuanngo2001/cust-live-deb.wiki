@@ -6,6 +6,11 @@
   * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and [remaster the whole live system](#remaster-live-system). 
 
 ## System settings
+* Change time zone:
+  * Application: `dpkg-reconfigure tzdata`
+  * Menu path: **Menu->Administration->Time Zone**
+ 
+  
 * Change screen resolution or switch monitors:
   * Shortcut: `Window key + p`
   * Application: `lxrandr`
