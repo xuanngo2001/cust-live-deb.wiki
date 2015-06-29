@@ -28,6 +28,14 @@
   * Application: `pavucontrol`
   * Menu path: **Menu->Administration->Sound**
 
+* Hard drive management:
+  * Application: `gparted`
+  * Menu path: **Menu->Administration->GNOME partition editor**
+
+* Mount partitions:
+  * Application: `disk-manager`
+  * Menu path: **Menu->Administration->Disk Manager**
+
 
 ## Applications
 ### Slideshows
