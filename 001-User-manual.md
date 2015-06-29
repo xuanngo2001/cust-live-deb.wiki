@@ -1,4 +1,10 @@
 # User manual - Standard system
+## Boot settings
+* Disable persistence:
+  * Ensure there is no `persistence` image file on any partitions. Or,
+  * On boot, press `TAB` and delete `persistence`. Or,
+  * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and remaster the whole live system. 
+
 ## System settings
 * Change screen resolution or switch monitors:
   * Shortcut: `Window key + p`
