@@ -24,6 +24,10 @@
   * Shortcut: `Window key + DOWN` to decrease volume.
   * Shortcut: `Window key + 0` to mute.    
 
+* Change sound card settings:
+  * Application: `pavucontrol`
+  * Menu path: **Menu->Administration->Sound**
+
 
 ## Applications
 ### Slideshows
