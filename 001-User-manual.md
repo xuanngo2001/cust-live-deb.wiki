@@ -50,9 +50,9 @@
 | thunar      | Menu->Accessories->Thunar         | File explorer           |
 | firefox     | Menu->Internet->Iceweasel         | Internet browser        |
 | pinta       | Menu->Graphics->Pinta             | Image editor            |
-| libreoffice | Menu->Office->LibreOffice Calc    | Excel                   |
+| libreoffice | Menu->Office->LibreOffice Calc    | Excel spreadsheet       |
 | libreoffice | Menu->Office->LibreOffice Impress | Powerpoint presentation |
-| libreoffice | Menu->Office->LibreOffice Writer  | Word                    |
+| libreoffice | Menu->Office->LibreOffice Writer  | Word editor             |
 
 
 ## Persistence
