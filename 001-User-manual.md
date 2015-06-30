@@ -38,7 +38,22 @@
 * Run applications on startup:
   * Add your scripts in `/root/jwmrc-startup.sh`.
 
+
+
 ## Applications
+
+| Name        | Path                              | Description             |
+|-------------|-----------------------------------|-------------------------|
+| geeqie      | Menu->Accessories->Geeqie         | Image viewer            |
+| galculator  | Menu->Accessories->Calculator     | Calculator              |
+| scite       | Menu->Accessories->SciTE          | Text editor             |
+| thunar      | Menu->Accessories->Thunar         | File explorer           |
+| firefox     | Menu->Internet->Iceweasel         | Internet browser        |
+| pinta       | Menu->Graphics->Pinta             | Image editor            |
+| libreoffice | Menu->Office->LibreOffice Calc    | Excel                   |
+| libreoffice | Menu->Office->LibreOffice Impress | Powerpoint presentation |
+| libreoffice | Menu->Office->LibreOffice Writer  | Word                    |
+
 
 ## Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
