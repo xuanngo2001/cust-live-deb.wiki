@@ -41,6 +41,7 @@
 ## Applications
 
 ## Persistence
+By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot.
 * Disable persistence:
   * Ensure there is no `persistence` image file on the root path of any partitions. Or,
   * On **Boot Menu**, press `TAB` and delete `persistence` word. Or,
