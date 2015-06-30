@@ -40,6 +40,8 @@
   * Application: `disk-manager`
   * Menu path: **Menu->Administration->Disk Manager**
 
+* Run applications on startup:
+  * Add your scripts in `/root/jwmrc-startup.sh`.
 
 ## Applications
 
