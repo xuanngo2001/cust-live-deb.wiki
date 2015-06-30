@@ -46,7 +46,7 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 # Create a persistence image file(2048 MB).
 cld-persistence.sh 2048
 
-# Copy persistence image file to the root of any partitions.
+# Copy persistence image file to the root path of any partitions.
 cp persistence /media/SomePartition/
 
 # Reboot for the persistence process to take effect.
