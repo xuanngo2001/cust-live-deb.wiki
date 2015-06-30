@@ -20,9 +20,9 @@
   * Menu path: **Menu->Administration->LXRandR**
 
 * Volume control:
-  * Shortcut: `Window key + UP` to increase volume.
-  * Shortcut: `Window key + DOWN` to decrease volume.
-  * Shortcut: `Window key + 0` to mute.    
+  * Shortcut: `⌘ + UP` to increase volume.
+  * Shortcut: `⌘ + DOWN` to decrease volume.
+  * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
   * Application: `pavucontrol`
