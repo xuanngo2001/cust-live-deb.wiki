@@ -2,7 +2,7 @@
 ## Boot settings
 * Disable persistence:
   * Ensure there is no `persistence` image file on any partitions. Or,
-  * On **Boot Menu**, press `TAB` and delete `persistence`. Or,
+  * On **Boot Menu**, press `TAB` and delete `persistence` word. Or,
   * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and [remaster the whole live system](#remaster-live-system). 
 
 ## System settings
