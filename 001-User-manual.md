@@ -15,7 +15,7 @@
   * Menu path: **Menu->Administration->Keyboard**
   
 * Change screen resolution or switch monitors:
-  * Shortcut: `Window key + p`
+  * Shortcut: `⌘ + p`
   * Application: `lxrandr`
   * Menu path: **Menu->Administration->LXRandR**
 
