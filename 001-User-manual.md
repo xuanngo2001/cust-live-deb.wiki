@@ -42,6 +42,7 @@
 
 ## Applications
 
+### Application on the Menu
 | Name        | Path                              | Description             |
 |-------------|-----------------------------------|-------------------------|
 | geeqie      | Menu->Accessories->Geeqie         | Image viewer            |
@@ -54,6 +55,11 @@
 | libreoffice | Menu->Office->LibreOffice Impress | Powerpoint presentation |
 | libreoffice | Menu->Office->LibreOffice Writer  | Word editor             |
 
+### Command line applications
+| Name      | Usage                         |
+|-----------|-------------------------------|
+| mpv       | mpv videofile.avi             |
+| feh-ss.sh | Menu->Accessories->Calculator |
 
 ## Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
