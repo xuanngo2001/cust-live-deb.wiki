@@ -56,10 +56,11 @@
 | libreoffice | Menu->Office->LibreOffice Writer  | Word editor             |
 
 ### Command line applications
-| Name      | Usage                         |
-|-----------|-------------------------------|
-| mpv       | mpv videofile.avi             |
-| feh-ss.sh | feh-ss.sh filelist.txt |
+
+| Name       | Description      | Usage                   |
+|------------|------------------|-------------------------|
+| mpv        | Video player     | mpv videofile.avi       |
+| feh-ss.sh  | Photo slideshow  | feh-ss.sh filelist.txt  |
 
 ### Hot keys
 
