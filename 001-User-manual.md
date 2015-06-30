@@ -3,7 +3,7 @@
 * Disable persistence:
   * Ensure there is no `persistence` image file on any partitions. Or,
   * On **Boot Menu**, press `TAB` and delete `persistence` word. Or,
-  * Remove `persistence` word in `../binary/isolinux/isolinux.cfg` and [remaster the whole live system](#remaster-live-system). 
+  * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg`. 
 
 ## System settings
 * Change time zone:
