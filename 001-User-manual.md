@@ -59,7 +59,7 @@
 | Name      | Usage                         |
 |-----------|-------------------------------|
 | mpv       | mpv videofile.avi             |
-| feh-ss.sh | Menu->Accessories->Calculator |
+| feh-ss.sh | feh-ss.sh filelist.txt |
 
 ### Hot keys
 
