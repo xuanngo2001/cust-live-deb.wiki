@@ -1,3 +1,7 @@
+---
+title: User manual - Standard system
+---
+
 # User manual - Standard system
 
 ## System settings
