@@ -2,38 +2,38 @@
 
 ## System settings
 * Change time zone:
-  * Application: `dpkg-reconfigure tzdata`
-  * Menu path: **Menu->Administration->Time Zone**
+    * Application: `dpkg-reconfigure tzdata`
+    * Menu path: **Menu->Administration->Time Zone**
  
 * Change keyboard:
-  * Application: `dpkg-reconfigure keyboard-configuration`
-  * Menu path: **Menu->Administration->Keyboard**
+    * Application: `dpkg-reconfigure keyboard-configuration`
+    * Menu path: **Menu->Administration->Keyboard**
   
 * Change screen resolution or switch monitors:
-  * Shortcut: `⌘ + p`
-  * Application: `lxrandr`
-  * Menu path: **Menu->Administration->LXRandR**
+    * Shortcut: `⌘ + p`
+    * Application: `lxrandr`
+    * Menu path: **Menu->Administration->LXRandR**
 
 * Volume control:
-  * Shortcut: `⌘ + UP` to increase volume.
-  * Shortcut: `⌘ + DOWN` to decrease volume.
-  * Shortcut: `⌘ + 0` to mute.    
+    * Shortcut: `⌘ + UP` to increase volume.
+    * Shortcut: `⌘ + DOWN` to decrease volume.
+    * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
-  * Application: `pavucontrol`
-  * Menu path: **Menu->Administration->Sound**
+    * Application: `pavucontrol`
+    * Menu path: **Menu->Administration->Sound**
 
 * Network settings:
-  * Application: `wicd`
-  * Menu path: **Menu->Network->WICD**
+    * Application: `wicd`
+    * Menu path: **Menu->Network->WICD**
 
 * Hard drive management:
-  * Application: `gparted`
-  * Menu path: **Menu->Administration->GNOME partition editor**
+    * Application: `gparted`
+    * Menu path: **Menu->Administration->GNOME partition editor**
 
 * Mount partitions:
-  * Application: `disk-manager`
-  * Menu path: **Menu->Administration->Disk Manager**
+    * Application: `disk-manager`
+    * Menu path: **Menu->Administration->Disk Manager**
 
 * Run applications on startup:
   * Add your scripts in `/root/jwmrc-startup.sh`.
