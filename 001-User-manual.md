@@ -74,7 +74,7 @@ title: User manual - Standard system
 # Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
 ```
-# Create a persistence image file(2048 MB).
+# Create a persistence image file(e.g. 2048 MB).
 cld-persistence.sh 2048
 
 # Copy persistence image file to the root path of any partitions.
