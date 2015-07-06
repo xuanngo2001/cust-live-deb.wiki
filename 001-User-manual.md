@@ -2,9 +2,7 @@
 title: User manual - Standard system
 ---
 
-# User manual - Standard system
-
-## System settings
+# System settings
 * Change time zone:
     * Application: `dpkg-reconfigure tzdata`
     * Menu path: **Menu->Administration->Time Zone**
@@ -44,9 +42,9 @@ title: User manual - Standard system
 
 
 
-## Applications
+# Applications
 
-### Application on the Menu
+## Application on the Menu
 | Name        | Path                              | Description             |
 |-------------|-----------------------------------|-------------------------|
 | geeqie      | Menu->Accessories->Geeqie         | Image viewer            |
@@ -59,21 +57,21 @@ title: User manual - Standard system
 | libreoffice | Menu->Office->LibreOffice Impress | Powerpoint presentation |
 | libreoffice | Menu->Office->LibreOffice Writer  | Word editor             |
 
-### Command line applications
+## Command line applications
 
 | Name       | Description      | Usage                   |
 |------------|------------------|-------------------------|
 | mpv        | Video player     | mpv videofile.avi       |
 | feh-ss.sh  | Photo slideshow  | feh-ss.sh filelist.txt  |
 
-### Hot keys
+## Hot keys
 
 * `PrtScrn`: Take screenshot
 * `⌘ + d`: Minimize all applications.
 * `Alt + F4`: Close current application.
 * `Alt + Ctrl + Del`: Reboot.
 
-## Persistence
+# Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
 ```
 # Create a persistence image file(2048 MB).
@@ -90,7 +88,7 @@ cp persistence /media/SomePartition/
   * On **Boot Menu**, press `TAB` and delete `persistence` word. Or,
   * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg`. 
 
-## Remaster live system
+# Remaster live system
 ```
 # Copy the whole live system to a WORKING directory.
 cld-remaster.sh /path/to/WORKING/
@@ -102,11 +100,11 @@ cld-mkiso.sh /path/to/WORKING/
 cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX
 ```
 
-### Tips
+## Tips
 ```
 # List USB key device available.
 ll /dev/disk/by-id/
 ```
 
-## Limitations
+# Limitations
 * Can't upgrade kernel(not yet).
