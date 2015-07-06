@@ -463,23 +463,21 @@
 </div>
 <div id="TOC">
 <ul>
-<li><a href="#user-manual---standard-system"><span class="toc-section-number">1</span> User manual - Standard system</a><ul>
-<li><a href="#system-settings"><span class="toc-section-number">1.1</span> System settings</a></li>
-<li><a href="#applications"><span class="toc-section-number">1.2</span> Applications</a><ul>
-<li><a href="#application-on-the-menu"><span class="toc-section-number">1.2.1</span> Application on the Menu</a></li>
-<li><a href="#command-line-applications"><span class="toc-section-number">1.2.2</span> Command line applications</a></li>
-<li><a href="#hot-keys"><span class="toc-section-number">1.2.3</span> Hot keys</a></li>
+<li><a href="#system-settings"><span class="toc-section-number">1</span> System settings</a></li>
+<li><a href="#applications"><span class="toc-section-number">2</span> Applications</a><ul>
+<li><a href="#application-on-the-menu"><span class="toc-section-number">2.1</span> Application on the Menu</a></li>
+<li><a href="#command-line-applications"><span class="toc-section-number">2.2</span> Command line applications</a></li>
+<li><a href="#hot-keys"><span class="toc-section-number">2.3</span> Hot keys</a></li>
 </ul></li>
-<li><a href="#persistence"><span class="toc-section-number">1.3</span> Persistence</a></li>
-<li><a href="#remaster-live-system"><span class="toc-section-number">1.4</span> Remaster live system</a><ul>
-<li><a href="#tips"><span class="toc-section-number">1.4.1</span> Tips</a></li>
+<li><a href="#persistence"><span class="toc-section-number">3</span> Persistence</a></li>
+<li><a href="#remaster-live-system"><span class="toc-section-number">4</span> Remaster live system</a><ul>
+<li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
-<li><a href="#limitations"><span class="toc-section-number">1.5</span> Limitations</a></li>
-</ul></li>
+<li><a href="#limitations"><span class="toc-section-number">5</span> Limitations</a></li>
 </ul>
 </div>
-<h1 id="user-manual---standard-system"><span class="header-section-number">1</span> User manual - Standard system</h1>
-<h2 id="system-settings"><span class="header-section-number">1.1</span> System settings</h2>
+<div id="system-settings" class="section level1">
+<h1><span class="header-section-number">1</span> System settings</h1>
 <ul>
 <li>Change time zone:
 <ul>
@@ -526,8 +524,11 @@
 <li>Run applications on startup:</li>
 <li>Add your scripts in <code>/root/jwmrc-startup.sh</code>.</li>
 </ul>
-<h2 id="applications"><span class="header-section-number">1.2</span> Applications</h2>
-<h3 id="application-on-the-menu"><span class="header-section-number">1.2.1</span> Application on the Menu</h3>
+</div>
+<div id="applications" class="section level1">
+<h1><span class="header-section-number">2</span> Applications</h1>
+<div id="application-on-the-menu" class="section level2">
+<h2><span class="header-section-number">2.1</span> Application on the Menu</h2>
 <table>
 <thead>
 <tr class="header">
@@ -584,7 +585,9 @@
 </tr>
 </tbody>
 </table>
-<h3 id="command-line-applications"><span class="header-section-number">1.2.2</span> Command line applications</h3>
+</div>
+<div id="command-line-applications" class="section level2">
+<h2><span class="header-section-number">2.2</span> Command line applications</h2>
 <table>
 <thead>
 <tr class="header">
@@ -606,16 +609,21 @@
 </tr>
 </tbody>
 </table>
-<h3 id="hot-keys"><span class="header-section-number">1.2.3</span> Hot keys</h3>
+</div>
+<div id="hot-keys" class="section level2">
+<h2><span class="header-section-number">2.3</span> Hot keys</h2>
 <ul>
 <li><code>PrtScrn</code>: Take screenshot</li>
 <li><code>⌘ + d</code>: Minimize all applications.</li>
 <li><code>Alt + F4</code>: Close current application.</li>
 <li><code>Alt + Ctrl + Del</code>: Reboot.</li>
 </ul>
-<h2 id="persistence"><span class="header-section-number">1.3</span> Persistence</h2>
+</div>
+</div>
+<div id="persistence" class="section level1">
+<h1><span class="header-section-number">3</span> Persistence</h1>
 <p>By default, <code>Cust-Live-Deb</code> supports <a href="http://live.debian.net/manual/git/html/live-manual.en.html#557">persistence</a>. It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.</p>
-<pre><code># Create a persistence image file(2048 MB).
+<pre><code># Create a persistence image file(e.g. 2048 MB).
 cld-persistence.sh 2048
 
 # Copy persistence image file to the root path of any partitions.
@@ -628,7 +636,9 @@ cp persistence /media/SomePartition/
 <li>On <strong>Boot Menu</strong>, press <code>TAB</code> and delete <code>persistence</code> word. Or,</li>
 <li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>../binary/isolinux/isolinux.cfg</code>.</li>
 </ul>
-<h2 id="remaster-live-system"><span class="header-section-number">1.4</span> Remaster live system</h2>
+</div>
+<div id="remaster-live-system" class="section level1">
+<h1><span class="header-section-number">4</span> Remaster live system</h1>
 <pre><code># Copy the whole live system to a WORKING directory.
 cld-remaster.sh /path/to/WORKING/
 
@@ -637,12 +647,17 @@ cld-mkiso.sh /path/to/WORKING/
 
 # Burn HYBRID-ISO to USB key(e.g. /dev/sdX)
 cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX</code></pre>
-<h3 id="tips"><span class="header-section-number">1.4.1</span> Tips</h3>
+<div id="tips" class="section level2">
+<h2><span class="header-section-number">4.1</span> Tips</h2>
 <pre><code># List USB key device available.
 ll /dev/disk/by-id/</code></pre>
-<h2 id="limitations"><span class="header-section-number">1.5</span> Limitations</h2>
+</div>
+</div>
+<div id="limitations" class="section level1">
+<h1><span class="header-section-number">5</span> Limitations</h1>
 <ul>
 <li>Can't upgrade kernel(not yet).</li>
 </ul>
+</div>
 </body>
 </html>
