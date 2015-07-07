@@ -38,7 +38,7 @@ title: User manual - Standard system
     * Menu path: **Menu->Administration->Disk Manager**
 
 * Run applications on startup:
-  * Add your scripts in `/root/jwmrc-startup.sh`.
+    * Add your scripts in `/root/jwmrc-startup.sh`.
 
 
 
