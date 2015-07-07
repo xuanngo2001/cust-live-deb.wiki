@@ -2,9 +2,7 @@
 title: Developer manual
 ---
 
-# Cust-Live-Deb from scratch
-
-## Build hybrid ISO
+# Build hybrid ISO
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
 1. Change `DEB_REPO_URL` in `build-live.sh` to point to the Debian repository URL.
@@ -14,10 +12,10 @@ title: Developer manual
     * all: Will execute all scripts in `./scripts/repository/`.
 1. `cust-live-deb-64-<system>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
 
-## Add / Remove applications
+# Add / Remove applications
 The instructions on how to install each application are in each script residing in `./scripts/repository/` directory.
 
-### Script name nomenclature
+## Script name nomenclature
 *  Script name must starts with `inst-` and end with `.sh`.
     * `inst-`: Install.
     * `-min-`: Minimum system.
@@ -28,7 +26,7 @@ The instructions on how to install each application are in each script residing 
     * `-zclean-`: Clean up scripts that will run at the end.
 
 
-### Add new script
+## Add new script
 - Copy the template script file `inst.template.sh` and rename it using the [nomenclature](#script-name-nomenclature) stated above.
 - Scripts are executed in alphabetically order.
 - Before any script is run, the whole `./scripts/` directory is copied to `/root/` of the chroot environment.
