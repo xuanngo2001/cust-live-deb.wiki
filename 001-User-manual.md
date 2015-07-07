@@ -73,15 +73,15 @@ title: User manual - Standard system
 
 # Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
-```
-# Create a persistence image file(e.g. 2048 MB).
-cld-persistence.sh 2048
 
-# Copy persistence image file to the root path of any partitions.
-cp persistence /media/SomePartition/
+    # Create a persistence image file(e.g. 2048 MB).
+    cld-persistence.sh 2048
+    
+    # Copy persistence image file to the root path of any partitions.
+    cp persistence /media/SomePartition/
+    
+    # Reboot for the persistence process to take effect.
 
-# Reboot for the persistence process to take effect.
-```
 
 * Disable persistence:
   * Ensure there is no `persistence` image file on the root path of any partitions. Or,
@@ -100,11 +100,13 @@ cp persistence /media/SomePartition/
     cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX
 
 
+# Limitations
+* Can't upgrade kernel(not yet).
+
+
 ## Tips
 
     # List USB key device available.
     ll /dev/disk/by-id/
 
 
-# Limitations
-* Can't upgrade kernel(not yet).
