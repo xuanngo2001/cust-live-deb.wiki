@@ -47,7 +47,7 @@ title: User manual - Standard system
 ## Application on the Menu
 | Name        | Path                              | Description             |
 |-------------|-----------------------------------|-------------------------|
-| geeqie      | Menu->Accessories->Geeqie         | Image viewer            |
+| gpicview    | Menu->Accessories->Image Viewer   | Image viewer            |
 | galculator  | Menu->Accessories->Calculator     | Calculator              |
 | scite       | Menu->Accessories->SciTE          | Text editor             |
 | thunar      | Menu->Accessories->Thunar         | File explorer           |
@@ -62,7 +62,7 @@ title: User manual - Standard system
 | Name       | Description      | Usage                   |
 |------------|------------------|-------------------------|
 | mpv        | Video player     | mpv videofile.avi       |
-| mupdf      | PDF viewer       | mupdf pdffile.pdf       |
+| mupdf      | PDF viewer       | mupdf pdf_file.pdf      |
 | feh-ss.sh  | Photo slideshow  | feh-ss.sh filelist.txt  |
 
 ## Hot keys
@@ -110,3 +110,17 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 # Limitations
 * Can't upgrade kernel(not yet).
+
+# Help
+
+**Find what video card am I using?**
+
+    lspci | grep -iE 'vga|3d|2d'
+    lspci -v -s 01:00.0
+
+**Turn on wlan0 network interface**
+
+    ip link set wlan0 up
+    
+    # Scan wireless networks available.
+    iwlist wlan0 scan

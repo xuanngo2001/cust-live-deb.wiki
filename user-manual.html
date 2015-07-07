@@ -475,6 +475,7 @@
 <li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
 <li><a href="#limitations"><span class="toc-section-number">5</span> Limitations</a></li>
+<li><a href="#help"><span class="toc-section-number">6</span> Help</a></li>
 </ul>
 </div>
 <div id="system-settings" class="section level1">
@@ -522,8 +523,10 @@
 <li>Application: <code>disk-manager</code></li>
 <li>Menu path: <strong>Menu-&gt;Administration-&gt;Disk Manager</strong></li>
 </ul></li>
-<li>Run applications on startup:</li>
+<li>Run applications on startup:
+<ul>
 <li>Add your scripts in <code>/root/jwmrc-startup.sh</code>.</li>
+</ul></li>
 </ul>
 </div>
 <div id="applications" class="section level1">
@@ -604,6 +607,11 @@
 <td align="left">mpv videofile.avi</td>
 </tr>
 <tr class="even">
+<td align="left">mupdf</td>
+<td align="left">PDF viewer</td>
+<td align="left">mupdf pdffile.pdf</td>
+</tr>
+<tr class="odd">
 <td align="left">feh-ss.sh</td>
 <td align="left">Photo slideshow</td>
 <td align="left">feh-ss.sh filelist.txt</td>
@@ -659,6 +667,17 @@ ll /dev/disk/by-id/</code></pre>
 <ul>
 <li>Can't upgrade kernel(not yet).</li>
 </ul>
+</div>
+<div id="help" class="section level1">
+<h1><span class="header-section-number">6</span> Help</h1>
+<p><strong>Find what video card am I using?</strong></p>
+<pre><code>lspci | grep -iE &#39;vga|3d|2d&#39;
+lspci -v -s 01:00.0</code></pre>
+<p><strong>Turn on wlan0 network interface</strong></p>
+<pre><code>ip link set wlan0 up
+
+# Scan wireless networks available.
+iwlist wlan0 scan</code></pre>
 </div>
 </body>
 </html>
