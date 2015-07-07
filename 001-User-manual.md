@@ -71,6 +71,7 @@ title: User manual - Standard system
 * `⌘ + d`: Minimize all applications.
 * `Alt + F4`: Close current application.
 * `Alt + Ctrl + Del`: Reboot.
+* `⌘ + ESC`: Open main menu.
 
 # Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
