@@ -100,13 +100,12 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX
 
 
-# Limitations
-* Can't upgrade kernel(not yet).
-
-
 ## Tips
 
     # List USB key device available.
     ll /dev/disk/by-id/
 
 
+
+# Limitations
+* Can't upgrade kernel(not yet).
