@@ -7,9 +7,32 @@ title: Developer manual
 ## Build hybrid ISO
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
-1. Change `DEB_REPO_URL` in `build-live.sh` to the Debian repository URL.
+1. Change `DEB_REPO_URL` in `build-live.sh` to point to the Debian repository URL.
 1. `./run.sh <system>`. **system** can be:
     * min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.
     * std: Standard system includes minimum system + common applications.
     * all: Will execute all scripts in `./scripts/repository/`.
 1. `cust-live-deb-64-<system>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
+
+## Add / Remove applications
+The instructions on how to install each application are in each script residing in `./scripts/repository/` directory.
+
+### Script name nomenclature
+*  Script name must starts with `inst-` and end with `.sh`.
+    * `inst-`: Install.
+    * `-min-`: Minimum system.
+    * `-min-con-`: Minimum console.
+    * `-min-win-`: Require X window.
+    * `-xtra-`: Extra, no required for the system to work properly.
+    * `-std-`: Standard system.
+    * `-zclean-`: Clean up scripts that will run at the end.
+
+
+### Add new script
+- Copy the template script file `inst.template.sh` and rename it using the [nomenclature](#script-name-nomenclature) stated above.
+- Scripts are executed in alphabetically order.
+- Before any script is run, the whole `./scripts/` directory is copied to `/root/` of the chroot environment.
+- Write your script as if you are located at `/root/scripts/`.
+- Put your script file in `./scripts/repository/`. It will be copied from `./scripts/repository/inst-your-script.sh` to `/root/scripts/inst-your-script.sh` and then run from `/root/scripts/`.
+- Put your setting files in `./scripts/settings/`, if needed.
+- Put your binary files in `./scripts/settings/binary/`, if needed.

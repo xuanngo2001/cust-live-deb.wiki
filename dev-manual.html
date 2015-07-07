@@ -226,6 +226,7 @@
   
   pre, code 
       {
+      font-family: "Courier New", Courier, monospace;
       background-color: #fdf7ee;
       /* BEGIN word wrap */
       /* Need all the following to word wrap instead of scroll box */
@@ -465,6 +466,10 @@
 <ul>
 <li><a href="#cust-live-deb-from-scratch"><span class="toc-section-number">1</span> Cust-Live-Deb from scratch</a><ul>
 <li><a href="#build-hybrid-iso"><span class="toc-section-number">1.1</span> Build hybrid ISO</a></li>
+<li><a href="#add-remove-applications"><span class="toc-section-number">1.2</span> Add / Remove applications</a><ul>
+<li><a href="#script-name-nomenclature"><span class="toc-section-number">1.2.1</span> Script name nomenclature</a></li>
+<li><a href="#add-new-script"><span class="toc-section-number">1.2.2</span> Add new script</a></li>
+</ul></li>
 </ul></li>
 </ul>
 </div>
@@ -474,7 +479,7 @@
 <h2><span class="header-section-number">1.1</span> Build hybrid ISO</h2>
 <ol style="list-style-type: decimal">
 <li>Clone the git repository(e.g. <code>git clone https://github.com/limelime/cust-live-deb.git</code>)</li>
-<li>Change <code>DEB_REPO_URL</code> in <code>build-live.sh</code> to the Debian repository URL.</li>
+<li>Change <code>DEB_REPO_URL</code> in <code>build-live.sh</code> to point to the Debian repository URL.</li>
 <li><code>./run.sh &lt;system&gt;</code>. <strong>system</strong> can be:
 <ul>
 <li>min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.</li>
@@ -483,6 +488,37 @@
 </ul></li>
 <li><code>cust-live-deb-64-&lt;system&gt;_YYYY-MM-DD_HH.MM.SS.iso</code> will be created.</li>
 </ol>
+</div>
+<div id="add-remove-applications" class="section level2">
+<h2><span class="header-section-number">1.2</span> Add / Remove applications</h2>
+<p>The instructions on how to install each application are in each script residing in <code>./scripts/repository/</code> directory.</p>
+<div id="script-name-nomenclature" class="section level3">
+<h3><span class="header-section-number">1.2.1</span> Script name nomenclature</h3>
+<ul>
+<li>Script name must starts with <code>inst-</code> and end with <code>.sh</code>.
+<ul>
+<li><code>inst-</code>: Install.</li>
+<li><code>-min-</code>: Minimum system.</li>
+<li><code>-min-con-</code>: Minimum console.</li>
+<li><code>-min-win-</code>: Require X window.</li>
+<li><code>-xtra-</code>: Extra, no required for the system to work properly.</li>
+<li><code>-std-</code>: Standard system.</li>
+<li><code>-zclean-</code>: Clean up scripts that will run at the end.</li>
+</ul></li>
+</ul>
+</div>
+<div id="add-new-script" class="section level3">
+<h3><span class="header-section-number">1.2.2</span> Add new script</h3>
+<ul>
+<li>Copy the template script file <code>inst.template.sh</code> and rename it using the <a href="#script-name-nomenclature">nomenclature</a> stated above.</li>
+<li>Scripts are executed in alphabetically order.</li>
+<li>Before any script is run, the whole <code>./scripts/</code> directory is copied to <code>/root/</code> of the chroot environment.</li>
+<li>Write your script as if you are located at <code>/root/scripts/</code>.</li>
+<li>Put your script file in <code>./scripts/repository/</code>. It will be copied from <code>./scripts/repository/inst-your-script.sh</code> to <code>/root/scripts/inst-your-script.sh</code> and then run from <code>/root/scripts/</code>.</li>
+<li>Put your setting files in <code>./scripts/settings/</code>, if needed.</li>
+<li>Put your binary files in <code>./scripts/settings/binary/</code>, if needed.</li>
+</ul>
+</div>
 </div>
 </div>
 </body>
