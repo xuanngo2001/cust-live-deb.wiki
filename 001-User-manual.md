@@ -67,11 +67,17 @@ title: User manual - Standard system
 
 ## Hot keys
 
-* `PrtScrn`: Take screenshot
+### Main operations
+* `Alt + Ctrl + Del`: Reboot.
+* `Alt + TAB`: Switch focus to the next application.
+* `Alt + #`: Switch desktop. # is number between 1 and 4.
 * `⌘ + d`: Minimize all applications.
 * `⌘ + ESC`: Open main menu.
+  
+### Operations on window
 * `Alt + F4`: Close current application.
-* `Alt + Ctrl + Del`: Reboot.
+* `Alt + F1`: Open the menu of the current application.
+* `Alt + F10`: Maximize the window of the current application.
 
 
 # Persistence
