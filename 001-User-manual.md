@@ -136,7 +136,7 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 **Test sound**
     
-    # All possible sound.
+    # Play all possible sounds.
     aplay /usr/share/sounds/alsa/*
     
     # Default test for front left and right speaker:
