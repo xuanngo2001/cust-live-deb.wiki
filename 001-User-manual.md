@@ -69,10 +69,10 @@ title: User manual - Standard system
 
 ### Main operations
 * `Alt + Ctrl + Del`: Reboot.
-* `Alt + TAB`: Switch focus to the next application.
+* `Alt + Tab`: Switch focus to the next application.
 * `Alt + #`: Switch desktop. # is a number between 1 and 4.
 * `⌘ + d`: Minimize all applications.
-* `⌘ + ESC`: Open main menu.
+* `⌘ + Esc`: Open main menu.
   
 ### Operations on window
 * `Alt + F4`: Close current application.
