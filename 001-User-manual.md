@@ -87,17 +87,18 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     cld-persistence.sh 2048
     
     # Copy persistence image file to the root path of any partitions.
-    cp persistence /media/SomePartition/
+    cp persistence /path/to/some_partition/
     
     # Reboot for the persistence process to take effect.
 
 
 * Disable persistence:
   * Ensure there is no `persistence` image file on the root path of any partitions. Or,
-  * On **Boot Menu**, press `TAB` and delete `persistence` word. Or,
+  * On **Boot Menu**, press `Tab` and delete `persistence` word. Or,
   * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg`. 
 
 # Remaster live system
+
 
     # Copy the whole live system to a WORKING directory.
     cld-remaster.sh /path/to/WORKING/
