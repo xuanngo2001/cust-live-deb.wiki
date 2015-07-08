@@ -134,4 +134,13 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     iwlist wlan0 scan
 
 **Test sound**
+
     aplay /usr/share/sounds/alsa/*
+    # For 4.0 surround (two speakers in front, two in the back):
+    speaker-test -Dplug:surround40 -c4 -l1 -twav
+
+    # For 5.1:
+    speaker-test -Dplug:surround51 -c6 -l1 -twav
+
+    #For 7.1:
+    speaker-test -Dplug:surround71 -c8 -l1 -twav    
