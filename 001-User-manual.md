@@ -76,7 +76,7 @@ title: User manual - Standard system
   
 ### Operations on window
 * `Alt + F4`: Close current application.
-* `Alt + F1`: Open the menu of the current application.
+* `Alt + F2`: Open the menu of the current application.
 * `Alt + F10`: Maximize the window of the current application.
 
 
