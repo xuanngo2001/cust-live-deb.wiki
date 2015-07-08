@@ -127,5 +127,5 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     # Scan wireless networks available.
     iwlist wlan0 scan
 
-**Test sound
+**Test sound**
     aplay /usr/share/sounds/alsa/*
