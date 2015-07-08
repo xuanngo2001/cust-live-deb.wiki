@@ -148,5 +148,5 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     # For 5.1:        
     speaker-test -twav -l1 -Dplug:surround51 -c6
                       
-    #For 7.1:         
+    # For 7.1:         
     speaker-test -twav -l1 -Dplug:surround71 -c8    
