@@ -34,3 +34,13 @@ The instructions on how to install each application are in each script residing 
 - Put your script file in `./scripts/repository/`. It will be copied from `./scripts/repository/inst-your-script.sh` to `/root/scripts/inst-your-script.sh` and then run from `/root/scripts/`.
 - Put your setting files in `./scripts/settings/`, if needed.
 - Put your binary files in `./scripts/settings/binary/`, if needed.
+
+# Help
+
+**Find key you can map in .jwmrc**
+
+    ~>xmodmap -pke | grep -iE 'escape|return'
+    keycode   9 = Escape NoSymbol Escape
+    keycode  36 = Return NoSymbol Return
+    
+    

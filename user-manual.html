@@ -655,10 +655,12 @@ cp persistence /path/to/some_partition/
 
 # Reboot for the persistence process to take effect.</code></pre>
 <ul>
-<li>Disable persistence:</li>
+<li>Disable persistence:
+<ul>
 <li>Ensure there is no <code>persistence</code> image file on the root path of any partitions. Or,</li>
-<li>On <strong>Boot Menu</strong>, press <code>TAB</code> and delete <code>persistence</code> word. Or,</li>
+<li>On <strong>Boot Menu</strong>, press <code>Tab</code> and delete <code>persistence</code> word. Or,</li>
 <li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>../binary/isolinux/isolinux.cfg</code>.</li>
+</ul></li>
 </ul>
 </div>
 <div id="remaster-live-system" class="section level1">
@@ -694,7 +696,7 @@ lspci -v -s 01:00.0</code></pre>
 # Scan wireless networks available.
 iwlist wlan0 scan</code></pre>
 <p><strong>Test sound</strong></p>
-<pre><code># All possible sound.
+<pre><code># Play all possible sounds.
 aplay /usr/share/sounds/alsa/*
 
 # Default test for front left and right speaker:
@@ -706,7 +708,7 @@ speaker-test -twav -l1 -Dplug:surround40 -c4
 # For 5.1:        
 speaker-test -twav -l1 -Dplug:surround51 -c6
                   
-#For 7.1:         
+# For 7.1:         
 speaker-test -twav -l1 -Dplug:surround71 -c8    </code></pre>
 </div>
 </body>
