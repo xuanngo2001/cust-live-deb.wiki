@@ -122,19 +122,19 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 # Help
 
-**Find what video card am I using?**
+## Find what video card am I using?
 
     lspci | grep -iE 'vga|3d|2d'
     lspci -v -s 01:00.0
 
-**Turn on wlan0 network interface**
+## Turn on wlan0 network interface
 
     ip link set wlan0 up
     
     # Scan wireless networks available.
     iwlist wlan0 scan
 
-**Test sound**
+## Test sound
     
     # Play all possible sounds.
     aplay /usr/share/sounds/alsa/*

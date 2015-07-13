@@ -37,10 +37,15 @@ The instructions on how to install each application are in each script residing 
 
 # Help
 
-**Find key you can map in .jwmrc**
+## Find key you can map in .jwmrc
 
     ~>xmodmap -pke | grep -iE 'escape|return'
     keycode   9 = Escape NoSymbol Escape
     keycode  36 = Return NoSymbol Return
     
+Example in .jwmrc
     
+    ...
+    <Key key="Return">select</Key>
+    <Key key="Escape">escape</Key>
+    ...
