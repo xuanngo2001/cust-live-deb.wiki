@@ -133,6 +133,8 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     
     # Scan wireless networks available.
     iwlist wlan0 scan
+    
+    # /etc/init.d/networking restart
 
 ## Test sound
     
