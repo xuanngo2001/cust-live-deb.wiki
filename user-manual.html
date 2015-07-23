@@ -478,7 +478,11 @@
 <li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
 <li><a href="#limitations"><span class="toc-section-number">5</span> Limitations</a></li>
-<li><a href="#help"><span class="toc-section-number">6</span> Help</a></li>
+<li><a href="#help"><span class="toc-section-number">6</span> Help</a><ul>
+<li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.1</span> Find what video card am I using?</a></li>
+<li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
+<li><a href="#test-sound"><span class="toc-section-number">6.3</span> Test sound</a></li>
+</ul></li>
 </ul>
 </div>
 <div id="system-settings" class="section level1">
@@ -687,15 +691,22 @@ ll /dev/disk/by-id/</code></pre>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">6</span> Help</h1>
-<p><strong>Find what video card am I using?</strong></p>
+<div id="find-what-video-card-am-i-using" class="section level2">
+<h2><span class="header-section-number">6.1</span> Find what video card am I using?</h2>
 <pre><code>lspci | grep -iE &#39;vga|3d|2d&#39;
 lspci -v -s 01:00.0</code></pre>
-<p><strong>Turn on wlan0 network interface</strong></p>
+</div>
+<div id="turn-on-wlan0-network-interface" class="section level2">
+<h2><span class="header-section-number">6.2</span> Turn on wlan0 network interface</h2>
 <pre><code>ip link set wlan0 up
 
 # Scan wireless networks available.
-iwlist wlan0 scan</code></pre>
-<p><strong>Test sound</strong></p>
+iwlist wlan0 scan
+
+# /etc/init.d/networking restart</code></pre>
+</div>
+<div id="test-sound" class="section level2">
+<h2><span class="header-section-number">6.3</span> Test sound</h2>
 <pre><code># Play all possible sounds.
 aplay /usr/share/sounds/alsa/*
 
@@ -710,6 +721,7 @@ speaker-test -twav -l1 -Dplug:surround51 -c6
                   
 # For 7.1:         
 speaker-test -twav -l1 -Dplug:surround71 -c8    </code></pre>
+</div>
 </div>
 </body>
 </html>

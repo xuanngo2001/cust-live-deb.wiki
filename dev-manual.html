@@ -469,7 +469,9 @@
 <li><a href="#script-name-nomenclature"><span class="toc-section-number">2.1</span> Script name nomenclature</a></li>
 <li><a href="#add-new-script"><span class="toc-section-number">2.2</span> Add new script</a></li>
 </ul></li>
-<li><a href="#help"><span class="toc-section-number">3</span> Help</a></li>
+<li><a href="#help"><span class="toc-section-number">3</span> Help</a><ul>
+<li><a href="#find-key-you-can-map-in-.jwmrc"><span class="toc-section-number">3.1</span> Find key you can map in .jwmrc</a></li>
+</ul></li>
 </ul>
 </div>
 <div id="build-hybrid-iso" class="section level1">
@@ -519,10 +521,17 @@
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">3</span> Help</h1>
-<p><strong>Find key you can map in .jwmrc</strong></p>
+<div id="find-key-you-can-map-in-.jwmrc" class="section level2">
+<h2><span class="header-section-number">3.1</span> Find key you can map in .jwmrc</h2>
 <pre><code>~&gt;xmodmap -pke | grep -iE &#39;escape|return&#39;
 keycode   9 = Escape NoSymbol Escape
 keycode  36 = Return NoSymbol Return</code></pre>
+<p>Example in .jwmrc</p>
+<pre><code>...
+&lt;Key key=&quot;Return&quot;&gt;select&lt;/Key&gt;
+&lt;Key key=&quot;Escape&quot;&gt;escape&lt;/Key&gt;
+...</code></pre>
+</div>
 </div>
 </body>
 </html>
