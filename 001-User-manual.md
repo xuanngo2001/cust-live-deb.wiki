@@ -127,6 +127,8 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     lspci | grep -iE 'vga|3d|2d'
     lspci -v -s 01:00.0
 
+    # Line 'Memory at d0000000' show the total video memory size.
+
 ## Turn on wlan0 network interface
 
     ip link set wlan0 up
