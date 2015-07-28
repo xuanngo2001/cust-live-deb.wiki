@@ -18,7 +18,7 @@ title: User manual - Standard system
 * Change screen resolution or switch monitors:
     * Shortcut: `⌘ + p`
     * Application: `lxrandr`
-    * Menu path: **Menu->Administration->LXRandR**
+    * Menu path: **Menu->Administration->Monitor Settings - LXRandR**
 
 * Volume control:
     * Shortcut: `⌘ + UP` to increase volume.
