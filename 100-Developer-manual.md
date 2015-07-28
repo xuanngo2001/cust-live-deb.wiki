@@ -49,3 +49,6 @@ Example in .jwmrc
     <Key key="Return">select</Key>
     <Key key="Escape">escape</Key>
     ...
+    
+## Debian default JWM menu
+The default Debian JWM menu is located at `/etc/jwm/debian-menu`. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.
