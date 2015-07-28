@@ -3,6 +3,10 @@ title: User manual - Standard system
 ---
 
 # System settings
+* System Information:
+    * Application: `hardinfo`
+    * Menu path: **Menu->Administration->System Information**
+
 * Change time zone:
     * Application: `dpkg-reconfigure tzdata`
     * Menu path: **Menu->Administration->Time Zone**
