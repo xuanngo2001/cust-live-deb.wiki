@@ -52,3 +52,8 @@ Example in .jwmrc
     
 ## Debian default JWM menu
 The default Debian JWM menu is located at `/etc/jwm/debian-menu`. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.
+
+## Preseed Debian package answers
+1. Answer all the question manually.
+1. Get the answers by running `debconf-get-selections | grep "YOUR_PACKAGE_NAME"`.
+1. Seed the answers before installing the package: `debconf-set-selections YOUR_ANSWERS.seed`
