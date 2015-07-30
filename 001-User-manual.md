@@ -157,4 +157,16 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     speaker-test -twav -l1 -Dplug:surround51 -c6
                       
     # For 7.1:         
-    speaker-test -twav -l1 -Dplug:surround71 -c8    
+    speaker-test -twav -l1 -Dplug:surround71 -c8
+    
+## Sync your BIOS clock to UTC or local time
+    
+    # Sync your system time.
+    ntpdate pool.ntp.org
+    
+    # Sync your BIOS/hardware clock to UTC
+    hwclock --systohc --utc
+    
+    # Sync your BIOS/hardware clock to local time
+    hwclock --systohc --localtime
+    
