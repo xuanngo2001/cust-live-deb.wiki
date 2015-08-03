@@ -54,8 +54,33 @@ Example in .jwmrc
 The default Debian JWM menu is located at `/etc/jwm/debian-menu`. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.
 
 ## Preseed Debian package answers
-1. Answer all the question manually.
+1. Install the package and answer all the question manually.
 1. Get the answers by running `debconf-get-selections | grep "YOUR_PACKAGE_NAME > YOUR_ANSWERS.seed"`. Note: Answers are not always good.
 1. Seed the answers before installing the package: `debconf-set-selections YOUR_ANSWERS.seed`.
 1. Install your package.
 
+https://wiki.debian.org/Multistrap/Environment
+
+
+## Install applications that use port(e.g. mysql, mariadb)
+You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.
+
+    # To shutdown MySQL server/ MariaDB
+    mysqladmin -u root -p shutdown
+    
+*  https://lists.debian.org/debian-live/2011/06/msg00002.html
+*  https://mariadb.com/kb/en/mariadb/installing-vm-images-for-testing-deb-upgrade-between-versions/
+
+    
+## Dump
+    # Tell Debconf that user interaction is not desired.
+    export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true 
+    
+    export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true DEBCONF_DEBUG=developer
+    
+    # Set root password to empty string.
+    echo "
+    USE mysql;
+    UPDATE user SET Password = PASSWORD('') where User = 'root';
+    FLUSH PRIVILEGES;
+    " | mysql -u root -prootpasswd
