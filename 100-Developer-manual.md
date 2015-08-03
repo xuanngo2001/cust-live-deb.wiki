@@ -35,6 +35,9 @@ Installation scripts are residing in `./scripts/repository/` directory.
 - Put your setting files in `./scripts/settings/`, if needed.
 - Put your binary files in `./scripts/settings/binary/`, if needed.
 
+## Scripts to exclude
+To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
+
 # Help
 
 ## Find key you can map in .jwmrc
