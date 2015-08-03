@@ -13,7 +13,7 @@ title: Developer manual
 1. `cust-live-deb-64-<system>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
 
 # Add / Remove applications
-The instructions on how to install each application are in each script residing in `./scripts/repository/` directory.
+Installation scripts are residing in `./scripts/repository/` directory.
 
 ## Script name nomenclature
 *  Script name must starts with `inst-` and end with `.sh`.
