@@ -66,14 +66,21 @@ https://wiki.debian.org/Multistrap/Environment
 
 
 ## Install applications that use port(e.g. mysql, mariadb)
-You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.
+1. You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.
+1. After it is being installed in the chroot environment, then shut it down there too.
 
     # To shutdown MySQL server/ MariaDB
     mysqladmin -u root -p shutdown
     
+    # Restart mysql
+    service mysql start &
+    
 *  https://lists.debian.org/debian-live/2011/06/msg00002.html
 *  https://mariadb.com/kb/en/mariadb/installing-vm-images-for-testing-deb-upgrade-between-versions/
 
+## hostname: Name or service not known
+
+    hostname --fqdn
     
 ## Dump
     # Tell Debconf that user interaction is not desired.
