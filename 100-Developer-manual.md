@@ -72,8 +72,11 @@ https://wiki.debian.org/Multistrap/Environment
     # To shutdown MySQL server/ MariaDB
     mysqladmin -u root -p shutdown
     
-    # Restart mysql
-    service mysql start &
+    # Start mysql
+    service mysql start
+
+    # Stop mysql
+    service mysql stop
     
 *  https://lists.debian.org/debian-live/2011/06/msg00002.html
 *  https://mariadb.com/kb/en/mariadb/installing-vm-images-for-testing-deb-upgrade-between-versions/
