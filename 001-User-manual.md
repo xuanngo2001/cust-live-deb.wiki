@@ -83,6 +83,10 @@ title: User manual - Standard system
 * `Alt + F2`: Open the menu of the current application.
 * `Alt + F10`: Maximize the window of the current application.
 
+## Install new applications
+Cut-live-deb is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
+
+    apt-get install PACKAGE_NAME
 
 # Persistence
 By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
