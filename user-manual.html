@@ -482,12 +482,18 @@
 <li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.1</span> Find what video card am I using?</a></li>
 <li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
 <li><a href="#test-sound"><span class="toc-section-number">6.3</span> Test sound</a></li>
+<li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.4</span> Sync your BIOS clock to UTC or local time</a></li>
 </ul></li>
 </ul>
 </div>
 <div id="system-settings" class="section level1">
 <h1><span class="header-section-number">1</span> System settings</h1>
 <ul>
+<li>System Information:
+<ul>
+<li>Application: <code>hardinfo</code></li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;System Information</strong></li>
+</ul></li>
 <li>Change time zone:
 <ul>
 <li>Application: <code>dpkg-reconfigure tzdata</code></li>
@@ -502,7 +508,7 @@
 <ul>
 <li>Shortcut: <code>⌘ + p</code></li>
 <li>Application: <code>lxrandr</code></li>
-<li>Menu path: <strong>Menu-&gt;Administration-&gt;LXRandR</strong></li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Monitor Settings - LXRandR</strong></li>
 </ul></li>
 <li>Volume control:
 <ul>
@@ -694,7 +700,9 @@ ll /dev/disk/by-id/</code></pre>
 <div id="find-what-video-card-am-i-using" class="section level2">
 <h2><span class="header-section-number">6.1</span> Find what video card am I using?</h2>
 <pre><code>lspci | grep -iE &#39;vga|3d|2d&#39;
-lspci -v -s 01:00.0</code></pre>
+lspci -v -s 01:00.0
+
+# Line &#39;Memory at d0000000&#39; show the total video memory size.</code></pre>
 </div>
 <div id="turn-on-wlan0-network-interface" class="section level2">
 <h2><span class="header-section-number">6.2</span> Turn on wlan0 network interface</h2>
@@ -720,7 +728,18 @@ speaker-test -twav -l1 -Dplug:surround40 -c4
 speaker-test -twav -l1 -Dplug:surround51 -c6
                   
 # For 7.1:         
-speaker-test -twav -l1 -Dplug:surround71 -c8    </code></pre>
+speaker-test -twav -l1 -Dplug:surround71 -c8</code></pre>
+</div>
+<div id="sync-your-bios-clock-to-utc-or-local-time" class="section level2">
+<h2><span class="header-section-number">6.4</span> Sync your BIOS clock to UTC or local time</h2>
+<pre><code># Sync your system time.
+ntpdate pool.ntp.org
+
+# Sync your BIOS/hardware clock to UTC
+hwclock --systohc --utc
+
+# Sync your BIOS/hardware clock to local time
+hwclock --systohc --localtime</code></pre>
 </div>
 </div>
 </body>

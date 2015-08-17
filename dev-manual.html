@@ -468,9 +468,15 @@
 <li><a href="#add-remove-applications"><span class="toc-section-number">2</span> Add / Remove applications</a><ul>
 <li><a href="#script-name-nomenclature"><span class="toc-section-number">2.1</span> Script name nomenclature</a></li>
 <li><a href="#add-new-script"><span class="toc-section-number">2.2</span> Add new script</a></li>
+<li><a href="#scripts-to-exclude"><span class="toc-section-number">2.3</span> Scripts to exclude</a></li>
 </ul></li>
 <li><a href="#help"><span class="toc-section-number">3</span> Help</a><ul>
 <li><a href="#find-key-you-can-map-in-.jwmrc"><span class="toc-section-number">3.1</span> Find key you can map in .jwmrc</a></li>
+<li><a href="#debian-default-jwm-menu"><span class="toc-section-number">3.2</span> Debian default JWM menu</a></li>
+<li><a href="#preseed-debian-package-answers"><span class="toc-section-number">3.3</span> Preseed Debian package answers</a></li>
+<li><a href="#install-applications-that-use-porte.g.-mysql-mariadb"><span class="toc-section-number">3.4</span> Install applications that use port(e.g. mysql, mariadb)</a></li>
+<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">3.5</span> hostname: Name or service not known</a></li>
+<li><a href="#dump"><span class="toc-section-number">3.6</span> Dump</a></li>
 </ul></li>
 </ul>
 </div>
@@ -490,7 +496,7 @@
 </div>
 <div id="add-remove-applications" class="section level1">
 <h1><span class="header-section-number">2</span> Add / Remove applications</h1>
-<p>The instructions on how to install each application are in each script residing in <code>./scripts/repository/</code> directory.</p>
+<p>Installation scripts are residing in <code>./scripts/repository/</code> directory.</p>
 <div id="script-name-nomenclature" class="section level2">
 <h2><span class="header-section-number">2.1</span> Script name nomenclature</h2>
 <ul>
@@ -518,6 +524,10 @@
 <li>Put your binary files in <code>./scripts/settings/binary/</code>, if needed.</li>
 </ul>
 </div>
+<div id="scripts-to-exclude" class="section level2">
+<h2><span class="header-section-number">2.3</span> Scripts to exclude</h2>
+<p>To exclude a specific script from the installation, add its name in <code>./scripts/scripts-ex.lst</code>, 1 per line.</p>
+</div>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">3</span> Help</h1>
@@ -531,6 +541,53 @@ keycode  36 = Return NoSymbol Return</code></pre>
 &lt;Key key=&quot;Return&quot;&gt;select&lt;/Key&gt;
 &lt;Key key=&quot;Escape&quot;&gt;escape&lt;/Key&gt;
 ...</code></pre>
+</div>
+<div id="debian-default-jwm-menu" class="section level2">
+<h2><span class="header-section-number">3.2</span> Debian default JWM menu</h2>
+<p>The default Debian JWM menu is located at <code>/etc/jwm/debian-menu</code>. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.</p>
+</div>
+<div id="preseed-debian-package-answers" class="section level2">
+<h2><span class="header-section-number">3.3</span> Preseed Debian package answers</h2>
+<ol style="list-style-type: decimal">
+<li>Install the package and answer all the question manually.</li>
+<li>Get the answers by running <code>debconf-get-selections | grep &quot;YOUR_PACKAGE_NAME &gt; YOUR_ANSWERS.seed&quot;</code>. Note: Answers are not always good.</li>
+<li>Seed the answers before installing the package: <code>debconf-set-selections YOUR_ANSWERS.seed</code>.</li>
+<li>Install your package.</li>
+</ol>
+<p>https://wiki.debian.org/Multistrap/Environment</p>
+</div>
+<div id="install-applications-that-use-porte.g.-mysql-mariadb" class="section level2">
+<h2><span class="header-section-number">3.4</span> Install applications that use port(e.g. mysql, mariadb)</h2>
+<ol style="list-style-type: decimal">
+<li>You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.</li>
+<li><p>After it is being installed in the chroot environment, then shut it down there too.</p>
+<h1><span class="header-section-number">3.4</span> To shutdown MySQL server/ MariaDB</h1>
+<p>mysqladmin -u root -p shutdown</p>
+<h1><span class="header-section-number">3.4</span> Restart mysql</h1>
+<p>service mysql start &amp;</p></li>
+</ol>
+<ul>
+<li>https://lists.debian.org/debian-live/2011/06/msg00002.html</li>
+<li>https://mariadb.com/kb/en/mariadb/installing-vm-images-for-testing-deb-upgrade-between-versions/</li>
+</ul>
+</div>
+<div id="hostname-name-or-service-not-known" class="section level2">
+<h2><span class="header-section-number">3.5</span> hostname: Name or service not known</h2>
+<pre><code>hostname --fqdn</code></pre>
+</div>
+<div id="dump" class="section level2">
+<h2><span class="header-section-number">3.6</span> Dump</h2>
+<pre><code># Tell Debconf that user interaction is not desired.
+export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true 
+
+export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true DEBCONF_DEBUG=developer
+
+# Set root password to empty string.
+echo &quot;
+USE mysql;
+UPDATE user SET Password = PASSWORD(&#39;&#39;) where User = &#39;root&#39;;
+FLUSH PRIVILEGES;
+&quot; | mysql -u root -prootpasswd</code></pre>
 </div>
 </div>
 </body>
