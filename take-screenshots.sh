@@ -16,13 +16,12 @@ sleep 5s
 WIN_POS_SIZE_FILE=save-windows-positions.txt
 
 APPS_PID=()
-# Open all applications
+## Open all applications
 while IFS='' read -r LINE || [[ -n "$LINE" ]]; do
   
   APPLICATION=$(echo ${LINE}|cut -d ',' -f 1)
   $APPLICATION&
   APPS_PID[${#APPS_PID[@]}]=$!
-  echo "pid added => ${APPS_PID[@]}"
 done < <(cat ${WIN_POS_SIZE_FILE} | grep -v "^#" )
 
 
@@ -30,7 +29,9 @@ done < <(cat ${WIN_POS_SIZE_FILE} | grep -v "^#" )
 # OFFSET due to decoration
 OFFSET_X=6
 OFFSET_Y=44
-cat ${WIN_POS_SIZE_FILE} | grep -v "^#" |     # Supply input from a file.
+WIN_IDS=()
+
+## Position and resize all applications.
 while IFS='' read -r LINE || [[ -n "$LINE" ]]; do
   
   WIN_TITLE=$(echo ${LINE}|cut -d ',' -f 7 | sed -e 's/^[ \t]*//' | sed -e 's/[ \t]*$//')
@@ -51,13 +52,19 @@ while IFS='' read -r LINE || [[ -n "$LINE" ]]; do
   
   # Position and resize window.
   wmctrl -ia $WIN_ID -e 1,$WIN_X,$WIN_Y,$WIN_W,$WIN_H
-done
+  
+  # Storing WIN_ID
+  WIN_IDS[${#WIN_IDS[@]}]=$WIN_ID
+  
+done < <(cat ${WIN_POS_SIZE_FILE} | grep -v "^#" )
+
 
 ## Take screenshots
 gnome-screenshot -f screenshots/cld_screenshot_01_$(date +"%Y-%m-%d_%0k.%M.%S").jpg
 
-for pid in "${APPS_PID[@]}"
+## Close all applications gracefully.
+for WIN_ID in "${WIN_IDS[@]}"
 do
-  echo "kill -9 $pid" 
-  kill -9 $pid
+  echo "Close $WIN_ID." 
+  wmctrl -ic $WIN_ID
 done
