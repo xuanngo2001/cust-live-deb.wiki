@@ -162,11 +162,15 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 ## Sync your BIOS clock to UTC or local time
     
     # Sync your system time.
-    ntpdate pool.ntp.org
+    ntpd -gqc pool.ntp.org
+    sntp -s pool.ntp.org
     
-    # Sync your BIOS/hardware clock to UTC
+    # Sync your BIOS/hardware clock to UTC.
     hwclock --systohc --utc
     
-    # Sync your BIOS/hardware clock to local time
+    # Sync your BIOS/hardware clock to local time.
     hwclock --systohc --localtime
+    
+    # To see the time in UTC.
+    date -u
     
