@@ -130,6 +130,8 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 * Can't upgrade kernel(not yet).
 http://forums.debian.net/viewtopic.php?f=5&t=106563
 
+I: update-initramfs is disabled (live system is running on read-only media).
+
 # Help
 
 ## Find what video card am I using?
