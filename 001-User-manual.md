@@ -26,8 +26,8 @@ title: User manual - Standard system
     * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
-    * Application: `pavucontrol`
-    * Menu path: **Menu->Administration->Sound**
+    * Application: `alsamixer`
+    * Menu path: **Menu->Administration->Sound - Alsa mixer**
 
 * Network settings:
     * Application: `wicd`
@@ -86,6 +86,7 @@ title: User manual - Standard system
 ## Install new applications
 Cut-live-deb is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
 
+    apt-get update
     apt-get install PACKAGE_NAME
 
 # Persistence
