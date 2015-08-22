@@ -90,7 +90,7 @@ title: User manual - Standard system
     apt-get install PACKAGE_NAME
 
 # Persistence
-By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
+By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes. Here is how to create a persistent image file:
 
     # Create a persistence image file(e.g. 2048 MB).
     cld-persistence.sh 2048
@@ -103,8 +103,8 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 * Disable persistence:
     * Ensure there is no `persistence` image file on the root path of any partitions. Or,
-    * On **Boot Menu**, press `Tab` and delete `persistence` word. Or,
-    * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg`. 
+    * On **Boot Menu**, press `Tab` key and delete `persistence` word. Or,
+    * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg` file. 
 
 # Remaster live system
 
