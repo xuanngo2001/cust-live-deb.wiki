@@ -42,7 +42,8 @@ title: User manual - Standard system
     * Menu path: **Menu->Administration->Disk Manager**
 
 * Run applications on startup:
-    * Add your scripts in `/root/jwmrc-startup.sh`.
+    * Add your scripts in `/root/jwmrc-startup.sh` if you want them to run **after** JWM window manager.
+    * Add your scripts in `/etc/init.d/startup.sh` if you want them to run **before** JWM window manager.
 
 
 
