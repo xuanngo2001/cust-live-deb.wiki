@@ -84,7 +84,7 @@ title: User manual - Standard system
 * `Alt + F10`: Maximize the window of the current application.
 
 ## Install new applications
-Cut-live-deb is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
+`Cut-live-deb` is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
 
     apt-get update
     apt-get install PACKAGE_NAME
