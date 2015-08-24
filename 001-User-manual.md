@@ -26,8 +26,8 @@ title: User manual - Standard system
     * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
-    * Application: `pavucontrol`
-    * Menu path: **Menu->Administration->Sound**
+    * Application: `alsamixer`
+    * Menu path: **Menu->Administration->Sound - Alsa mixer**
 
 * Network settings:
     * Application: `wicd`
@@ -42,7 +42,8 @@ title: User manual - Standard system
     * Menu path: **Menu->Administration->Disk Manager**
 
 * Run applications on startup:
-    * Add your scripts in `/root/jwmrc-startup.sh`.
+    * Add your scripts in `/root/jwmrc-startup.sh` if you want them to run **after** JWM window manager.
+    * Add your scripts in `/etc/init.d/startup.sh` if you want them to run **before** JWM window manager.
 
 
 
@@ -83,9 +84,14 @@ title: User manual - Standard system
 * `Alt + F2`: Open the menu of the current application.
 * `Alt + F10`: Maximize the window of the current application.
 
+## Install new applications
+`Cust-Live-Deb` is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
+
+    apt-get update
+    apt-get install PACKAGE_NAME
 
 # Persistence
-By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.
+By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual/git/html/live-manual.en.html#557). It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes. Here is how to create a persistent image file:
 
     # Create a persistence image file(e.g. 2048 MB).
     cld-persistence.sh 2048
@@ -98,8 +104,8 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 * Disable persistence:
     * Ensure there is no `persistence` image file on the root path of any partitions. Or,
-    * On **Boot Menu**, press `Tab` and delete `persistence` word. Or,
-    * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg`. 
+    * On **Boot Menu**, press `Tab` key and delete `persistence` word. Or,
+    * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg` file. 
 
 # Remaster live system
 
@@ -123,6 +129,9 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 # Limitations
 * Can't upgrade kernel(not yet).
+http://forums.debian.net/viewtopic.php?f=5&t=106563
+
+I: update-initramfs is disabled (live system is running on read-only media).
 
 # Help
 
