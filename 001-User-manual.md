@@ -83,9 +83,10 @@ title: User manual - Standard system
 * `Alt + F4`: Close current application.
 * `Alt + F2`: Open the menu of the current application.
 * `Alt + F10`: Maximize the window of the current application.
-* `⌘ + Right`: Move active window to the right half section of the screen.
 * `⌘ + Left` : Move active window to the left half section of the screen.
-
+* `⌘ + Right`: Move active window to the right half section of the screen.
+* `⌘ + Up`: Move active window to the top half section of the screen.
+* `⌘ + Down` : Move active window to the bottom half section of the screen.
 
 ## Install new applications
 `Cust-Live-Deb` is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
