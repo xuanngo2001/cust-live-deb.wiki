@@ -9,6 +9,8 @@ Applications are selected according to the following criteria:
 1. Pretty user interface
 
 # File manager
-*  SpaceFM: http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#introduction-history
+* SpaceFM: http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#introduction-history
     * Space used = . 
     * It is a fork of PCManFM
+* Thunar: http://docs.xfce.org/xfce/thunar/start    
+    
