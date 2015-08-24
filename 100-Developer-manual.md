@@ -84,12 +84,22 @@ https://wiki.debian.org/Multistrap/Environment
 ## hostname: Name or service not known
 
     hostname --fqdn
+
+## Disable debconf user interface
+Don't use the following command line to disable debconf user interface:
+
+    export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true
+
+If your preseed file answer all questions, then the user interface shouldn't pop up.
+
+## Debug debconf user interface
     
+    # List all questions and debug information on the command prompt.
+    export DEBCONF_DEBUG=developer
+    
+    # Press Alt-F4 to switch from the debconf user interface to the command prompt. 
+
 ## Dump
-    # Tell Debconf that user interaction is not desired.
-    export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true 
-    
-    export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true DEBCONF_DEBUG=developer
     
     # Set root password to empty string.
     echo "
