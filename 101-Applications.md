@@ -7,3 +7,8 @@ Applications are selected according to the following criteria:
 1. Small, space used
 1. Consistent with other applications.
 1. Pretty user interface
+
+# File manager
+*  SpaceFM: http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#introduction-history
+    * Space used = . 
+    * It is a fork of PCManFM
