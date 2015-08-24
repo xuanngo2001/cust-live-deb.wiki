@@ -10,7 +10,8 @@ Applications are selected according to the following criteria:
 
 # File manager
 * SpaceFM: http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#introduction-history
-    * Space used = . 
+    * Space used:  
+    * Rejection: 
     * It is a fork of PCManFM
 * Thunar: http://docs.xfce.org/xfce/thunar/start    
-    
+    * Space used: 6348K 
