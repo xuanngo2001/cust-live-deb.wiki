@@ -39,7 +39,15 @@ Installation scripts are residing in `./scripts/repository/` directory.
 To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
 
 # Help
+## Manually test the installation script within chroot environment
 
+    ./in-chroot.sh
+    apt-get udpate
+    cd /root/scripts/
+    cp repository/YOUR_SCRIPT.sh .
+    source load-global-vars-funcs.sh
+    ./YOUR_SCRIPT.sh
+    
 ## Find key you can map in .jwmrc
 
     ~>xmodmap -pke | grep -iE 'escape|return'
