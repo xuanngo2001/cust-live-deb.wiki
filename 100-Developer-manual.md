@@ -48,7 +48,7 @@ To exclude a specific script from the installation, add its name in `./scripts/s
     source load-global-vars-funcs.sh
     ./YOUR_SCRIPT.sh
     
-## Find key you can map in .jwmrc
+## Find keyboard key you can map in .jwmrc
 
     ~>xmodmap -pke | grep -iE 'escape|return'
     keycode   9 = Escape NoSymbol Escape
