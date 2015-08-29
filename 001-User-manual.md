@@ -88,6 +88,19 @@ title: User manual - Standard system
 * `⌘ + Up`: Move active window to the top half section of the screen.
 * `⌘ + Down` : Move active window to the bottom half section of the screen.
 
+#### Move active window
+* `Ctrl + Alt + 7` : Move active window to the top-left section of the screen.
+* `Ctrl + Alt + 8` : Move active window to the top-center section of the screen.
+* `Ctrl + Alt + 9` : Move active window to the top-right section of the screen.
+
+* `Ctrl + Alt + 4` : Move active window to the middle-left section of the screen.
+* `Ctrl + Alt + 5` : Move active window to the center of the screen.
+* `Ctrl + Alt + 6` : Move active window to the middle-right section of the screen.
+
+* `Ctrl + Alt + 1` : Move active window to the bottom-left section of the screen.
+* `Ctrl + Alt + 2` : Move active window to the bottom-center of the screen.
+* `Ctrl + Alt + 3` : Move active window to the bottom-right section of the screen.
+
 ## Install new applications
 `Cust-Live-Deb` is a Debian system. [Therefore, all softwares available for Debian can be installed](https://www.debian.org/distrib/packages).
 
