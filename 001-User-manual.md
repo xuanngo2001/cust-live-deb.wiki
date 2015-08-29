@@ -83,10 +83,11 @@ title: User manual - Standard system
 * `Alt + F4`: Close current application.
 * `Alt + F2`: Open the menu of the current application.
 * `Alt + F10`: Maximize the window of the current application.
-* `⌘ + Left` : Move active window to the left half section of the screen.
-* `⌘ + Right`: Move active window to the right half section of the screen.
-* `⌘ + Up`: Move active window to the top half section of the screen.
-* `⌘ + Down` : Move active window to the bottom half section of the screen.
+* `Ctrl + Alt + Left` : Maximize active window to the left half section of the screen.
+* `Ctrl + Alt + Right`: Maximize active window to the right half section of the screen.
+* `Ctrl + Alt + Up`: Maximize active window to the top half section of the screen.
+* `Ctrl + Alt + Down` : Maximize active window to the bottom half section of the screen.
+
 
 #### Move active window
 * `Ctrl + Alt + 7` : Move active window to the top-left section of the screen.
