@@ -77,6 +77,9 @@ https://wiki.debian.org/Multistrap/Environment
 1. You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.
 1. After it is being installed in the chroot environment, then shut it down there too.
 
+
+
+
     To shutdown MySQL server/ MariaDB
     mysqladmin -u root -p shutdown
     
