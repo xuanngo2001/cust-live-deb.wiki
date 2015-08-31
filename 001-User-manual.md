@@ -21,8 +21,8 @@ title: User manual - Standard system
     * Menu path: **Menu->Administration->Monitor Settings - LXRandR**
 
 * Volume control:
-    * Shortcut: `⌘ + UP` to increase volume.
-    * Shortcut: `⌘ + DOWN` to decrease volume.
+    * Shortcut: `⌘ + Up` to increase volume.
+    * Shortcut: `⌘ + Down` to decrease volume.
     * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
