@@ -67,7 +67,7 @@ title: User manual - Standard system
 
 | Name      | Description        | Usage                   |
 |-----------|--------------------|-------------------------|
-| mpv       | Video/music player | mpv videofile.avi *.mp3 |
+| mpv       | Video/music player | mpv videofile.avi song.mp3 |
 | mupdf     | PDF viewer         | mupdf pdf_file.pdf      |
 | feh-ss.sh | Photo slideshow    | feh-ss.sh filelist.txt  |
 

@@ -567,7 +567,7 @@ keycode  36 = Return NoSymbol Return</code></pre>
 <ol style="list-style-type: decimal">
 <li>Install the package and answer all the question manually.</li>
 <li>Get the answers by running <code>debconf-get-selections | grep &quot;YOUR_PACKAGE_NAME &gt; YOUR_ANSWERS.seed&quot;</code>. Note: Answers are not always good.</li>
-<li>Seed the answers before installing the package: <code>debconf-set-selections YOUR_ANSWERS.seed</code>.</li>
+<li>Seed the answers before installing the package: <code>debconf-set-selections -v YOUR_ANSWERS.seed</code>.</li>
 <li>Install your package.</li>
 </ol>
 <p>https://wiki.debian.org/Multistrap/Environment</p>
