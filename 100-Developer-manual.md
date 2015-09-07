@@ -2,7 +2,7 @@
 title: Developer manual
 ---
 
-# Build hybrid ISO
+# Create hybrid ISO
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
 1. Import the wiki to `./scripts/settings/doc/`.
