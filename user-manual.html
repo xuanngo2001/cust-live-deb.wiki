@@ -472,6 +472,7 @@
 <li><a href="#main-operations"><span class="toc-section-number">2.3.1</span> Main operations</a></li>
 <li><a href="#operations-on-window"><span class="toc-section-number">2.3.2</span> Operations on window</a></li>
 </ul></li>
+<li><a href="#install-new-applications"><span class="toc-section-number">2.4</span> Install new applications</a></li>
 </ul></li>
 <li><a href="#persistence"><span class="toc-section-number">3</span> Persistence</a></li>
 <li><a href="#remaster-live-system"><span class="toc-section-number">4</span> Remaster live system</a><ul>
@@ -512,14 +513,14 @@
 </ul></li>
 <li>Volume control:
 <ul>
-<li>Shortcut: <code>⌘ + UP</code> to increase volume.</li>
-<li>Shortcut: <code>⌘ + DOWN</code> to decrease volume.</li>
+<li>Shortcut: <code>⌘ + Up</code> to increase volume.</li>
+<li>Shortcut: <code>⌘ + Down</code> to decrease volume.</li>
 <li>Shortcut: <code>⌘ + 0</code> to mute.</li>
 </ul></li>
 <li>Change sound card settings:
 <ul>
-<li>Application: <code>pavucontrol</code></li>
-<li>Menu path: <strong>Menu-&gt;Administration-&gt;Sound</strong></li>
+<li>Application: <code>alsamixer</code></li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Sound - Alsa mixer</strong></li>
 </ul></li>
 <li>Network settings:
 <ul>
@@ -538,7 +539,8 @@
 </ul></li>
 <li>Run applications on startup:
 <ul>
-<li>Add your scripts in <code>/root/jwmrc-startup.sh</code>.</li>
+<li>Add your scripts in <code>/root/jwmrc-startup.sh</code> if you want them to run <strong>after</strong> JWM window manager.</li>
+<li>Add your scripts in <code>/etc/init.d/startup.sh</code> if you want them to run <strong>before</strong> JWM window manager.</li>
 </ul></li>
 </ul>
 </div>
@@ -650,13 +652,45 @@
 <li><code>Alt + F4</code>: Close current application.</li>
 <li><code>Alt + F2</code>: Open the menu of the current application.</li>
 <li><code>Alt + F10</code>: Maximize the window of the current application.</li>
+<li><code>Ctrl + Alt + Left</code> : Maximize active window to the left half section of the screen.</li>
+<li><code>Ctrl + Alt + Right</code>: Maximize active window to the right half section of the screen.</li>
+<li><code>Ctrl + Alt + Up</code>: Maximize active window to the top half section of the screen.</li>
+<li><code>Ctrl + Alt + Down</code> : Maximize active window to the bottom half section of the screen.</li>
+</ul>
+<div id="move-active-window" class="section level4">
+<h4><span class="header-section-number">2.3.2.1</span> Move active window</h4>
+<pre><code>Screen section layout
++-----------+
+| 7 | 8 | 9 |
++-----------+
+| 4 | 5 | 6 |
++-----------+
+| 1 | 2 | 3 |
++-----------+</code></pre>
+<ul>
+<li><code>Ctrl + Alt + 7</code> : Move active window to the top-left section of the screen.</li>
+<li><code>Ctrl + Alt + 8</code> : Move active window to the top-center section of the screen.</li>
+<li><code>Ctrl + Alt + 9</code> : Move active window to the top-right section of the screen.</li>
+<li><code>Ctrl + Alt + 4</code> : Move active window to the middle-left section of the screen.</li>
+<li><code>Ctrl + Alt + 5</code> : Move active window to the center of the screen.</li>
+<li><code>Ctrl + Alt + 6</code> : Move active window to the middle-right section of the screen.</li>
+<li><code>Ctrl + Alt + 1</code> : Move active window to the bottom-left section of the screen.</li>
+<li><code>Ctrl + Alt + 2</code> : Move active window to the bottom-center of the screen.</li>
+<li><code>Ctrl + Alt + 3</code> : Move active window to the bottom-right section of the screen.</li>
 </ul>
 </div>
 </div>
 </div>
+<div id="install-new-applications" class="section level2">
+<h2><span class="header-section-number">2.4</span> Install new applications</h2>
+<p><code>Cust-Live-Deb</code> is a Debian system. <a href="https://www.debian.org/distrib/packages">Therefore, all softwares available for Debian can be installed</a>.</p>
+<pre><code>apt-get update
+apt-get install PACKAGE_NAME</code></pre>
+</div>
+</div>
 <div id="persistence" class="section level1">
 <h1><span class="header-section-number">3</span> Persistence</h1>
-<p>By default, <code>Cust-Live-Deb</code> supports <a href="http://live.debian.net/manual/git/html/live-manual.en.html#557">persistence</a>. It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes.</p>
+<p>By default, <code>Cust-Live-Deb</code> supports <a href="http://live.debian.net/manual/git/html/live-manual.en.html#557">persistence</a>. It allows your changes to persist after reboot, provided that you have a persistence image file in the root path of any partitions. That image file will hold all your changes. Here is how to create a persistent image file:</p>
 <pre><code># Create a persistence image file(e.g. 2048 MB).
 cld-persistence.sh 2048
 
@@ -668,8 +702,8 @@ cp persistence /path/to/some_partition/
 <li>Disable persistence:
 <ul>
 <li>Ensure there is no <code>persistence</code> image file on the root path of any partitions. Or,</li>
-<li>On <strong>Boot Menu</strong>, press <code>Tab</code> and delete <code>persistence</code> word. Or,</li>
-<li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>../binary/isolinux/isolinux.cfg</code>.</li>
+<li>On <strong>Boot Menu</strong>, press <code>Tab</code> key and delete <code>persistence</code> word. Or,</li>
+<li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>../binary/isolinux/isolinux.cfg</code> file.</li>
 </ul></li>
 </ul>
 </div>
@@ -692,8 +726,9 @@ ll /dev/disk/by-id/</code></pre>
 <div id="limitations" class="section level1">
 <h1><span class="header-section-number">5</span> Limitations</h1>
 <ul>
-<li>Can't upgrade kernel(not yet).</li>
+<li>Can't upgrade kernel(not yet). http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</li>
 </ul>
+<p>I: update-initramfs is disabled (live system is running on read-only media).</p>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">6</span> Help</h1>
@@ -733,13 +768,17 @@ speaker-test -twav -l1 -Dplug:surround71 -c8</code></pre>
 <div id="sync-your-bios-clock-to-utc-or-local-time" class="section level2">
 <h2><span class="header-section-number">6.4</span> Sync your BIOS clock to UTC or local time</h2>
 <pre><code># Sync your system time.
-ntpdate pool.ntp.org
+ntpd -gqc pool.ntp.org
+sntp -s pool.ntp.org
 
-# Sync your BIOS/hardware clock to UTC
+# Sync your BIOS/hardware clock to UTC.
 hwclock --systohc --utc
 
-# Sync your BIOS/hardware clock to local time
-hwclock --systohc --localtime</code></pre>
+# Sync your BIOS/hardware clock to local time.
+hwclock --systohc --localtime
+
+# To see the time in UTC.
+date -u</code></pre>
 </div>
 </div>
 </body>

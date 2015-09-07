@@ -91,7 +91,7 @@ title: User manual - Standard system
 
 #### Move active window
 
-    Screen sections
+    Screen section layout
     +-----------+
     | 7 | 8 | 9 |
     +-----------+
