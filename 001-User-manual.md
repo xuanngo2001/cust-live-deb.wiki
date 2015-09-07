@@ -64,11 +64,13 @@ title: User manual - Standard system
 
 ## Command line applications
 
-| Name       | Description        | Usage                   |
-|------------|--------------------|-------------------------|
-| mpv        | Video/music player | mpv videofile.avi *.mp3 |
-| mupdf      | PDF viewer         | mupdf pdf_file.pdf      |
-| feh-ss.sh  | Photo slideshow    | feh-ss.sh filelist.txt  |
+
+| Name      | Description        | Usage                   |
+|-----------|--------------------|-------------------------|
+| mpv       | Video/music player | mpv videofile.avi *.mp3 |
+| mupdf     | PDF viewer         | mupdf pdf_file.pdf      |
+| feh-ss.sh | Photo slideshow    | feh-ss.sh filelist.txt  |
+
 
 ## Hot keys
 
