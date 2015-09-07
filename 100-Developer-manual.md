@@ -5,11 +5,13 @@ title: Developer manual
 # Build hybrid ISO
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
-1. Change `DEB_REPO_URL` in `build-live.sh` to point to the Debian repository URL.
-1. `./cld.sh <SYSTEM> <DEB_REPO_URL>`. **system** can be:
-    * min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.
-    * std: Standard system includes minimum system + common applications.
-    * all: Will execute all scripts in `./scripts/repository/`.
+1. Import the wiki to `./scripts/settings/doc/`.
+1. `./cld.sh <SYSTEM> <DEB_REPO_URL>`. 
+    * **SYSTEM** can be:
+        * min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.
+        * std: Standard system includes minimum system + common applications.
+        * all: Will execute all scripts in `./scripts/repository/`.
+    * **DEB_REPO_URL** is the URL to the Debian repository(e.g. http://ftp.debian.org/debian/).
 1. `cust-live-deb-64-<SYSTEM>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
 
 # Add / Remove applications

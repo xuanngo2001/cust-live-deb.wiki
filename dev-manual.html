@@ -487,14 +487,18 @@
 <h1><span class="header-section-number">1</span> Build hybrid ISO</h1>
 <ol style="list-style-type: decimal">
 <li>Clone the git repository(e.g. <code>git clone https://github.com/limelime/cust-live-deb.git</code>)</li>
-<li>Change <code>DEB_REPO_URL</code> in <code>build-live.sh</code> to point to the Debian repository URL.</li>
-<li><code>./run.sh &lt;system&gt;</code>. <strong>system</strong> can be:
+<li>Import the wiki to <code>./scripts/settings/doc/</code>.</li>
+<li><code>./cld.sh &lt;SYSTEM&gt; &lt;DEB_REPO_URL&gt;</code>.
+<ul>
+<li><strong>SYSTEM</strong> can be:
 <ul>
 <li>min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.</li>
 <li>std: Standard system includes minimum system + common applications.</li>
 <li>all: Will execute all scripts in <code>./scripts/repository/</code>.</li>
 </ul></li>
-<li><code>cust-live-deb-64-&lt;system&gt;_YYYY-MM-DD_HH.MM.SS.iso</code> will be created.</li>
+<li><strong>DEB_REPO_URL</strong> is the URL to the Debian repository(e.g. http://ftp.debian.org/debian/).</li>
+</ul></li>
+<li><code>cust-live-deb-64-&lt;SYSTEM&gt;_YYYY-MM-DD_HH.MM.SS.iso</code> will be created.</li>
 </ol>
 </div>
 <div id="add-remove-applications" class="section level1">
