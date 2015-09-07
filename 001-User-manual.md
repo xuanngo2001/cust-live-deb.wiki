@@ -90,6 +90,16 @@ title: User manual - Standard system
 
 
 #### Move active window
+
+    Screen sections
+    +-----------+
+    | 7 | 8 | 9 |
+    +-----------+
+    | 4 | 5 | 6 |
+    +-----------+
+    | 1 | 2 | 3 |
+    +-----------+
+
 * `Ctrl + Alt + 7` : Move active window to the top-left section of the screen.
 * `Ctrl + Alt + 8` : Move active window to the top-center section of the screen.
 * `Ctrl + Alt + 9` : Move active window to the top-right section of the screen.
