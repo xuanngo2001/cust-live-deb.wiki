@@ -50,6 +50,7 @@ title: User manual - Standard system
 # Applications
 
 ## Application on the Menu
+
 | Name        | Path                              | Description             |
 |-------------|-----------------------------------|-------------------------|
 | gpicview    | Menu->Accessories->Image Viewer   | Image viewer            |
@@ -63,7 +64,6 @@ title: User manual - Standard system
 | libreoffice | Menu->Office->LibreOffice Writer  | Word editor             |
 
 ## Command line applications
-
 
 | Name      | Description        | Usage                   |
 |-----------|--------------------|-------------------------|
