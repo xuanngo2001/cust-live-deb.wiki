@@ -6,11 +6,11 @@ title: Developer manual
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
 1. Change `DEB_REPO_URL` in `build-live.sh` to point to the Debian repository URL.
-1. `./run.sh <system>`. **system** can be:
+1. `./cld.sh <SYSTEM> <DEB_REPO_URL>`. **system** can be:
     * min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.
     * std: Standard system includes minimum system + common applications.
     * all: Will execute all scripts in `./scripts/repository/`.
-1. `cust-live-deb-64-<system>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
+1. `cust-live-deb-64-<SYSTEM>_YYYY-MM-DD_HH.MM.SS.iso` will be created.
 
 # Add / Remove applications
 Installation scripts are residing in `./scripts/repository/` directory.
