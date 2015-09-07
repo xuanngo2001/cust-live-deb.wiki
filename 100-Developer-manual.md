@@ -69,7 +69,7 @@ The default Debian JWM menu is located at `/etc/jwm/debian-menu`. It is auto-gen
 ## Preseed Debian package answers
 1. Install the package and answer all the question manually.
 1. Get the answers by running `debconf-get-selections | grep "YOUR_PACKAGE_NAME > YOUR_ANSWERS.seed"`. Note: Answers are not always good.
-1. Seed the answers before installing the package: `debconf-set-selections YOUR_ANSWERS.seed`.
+1. Seed the answers before installing the package: `debconf-set-selections -v YOUR_ANSWERS.seed`.
 1. Install your package.
 
 https://wiki.debian.org/Multistrap/Environment
