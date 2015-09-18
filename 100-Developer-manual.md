@@ -41,6 +41,9 @@ Installation scripts are residing in `./scripts/repository/` directory.
 To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
 
 # Help
+## Get version of zfs
+    dkms status
+    
 ## Manually test the installation script within chroot environment
 
     ./in-chroot.sh
