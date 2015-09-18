@@ -43,6 +43,9 @@ To exclude a specific script from the installation, add its name in `./scripts/s
 # Help
 ## Get version of zfs
     dkms status
+    # OR
+    ZFS_VERSION=$(modinfo zfs | grep ^version | tr -s ' ')
+    echo ${ZFS_VERSION}
     
 ## Manually test the installation script within chroot environment
 
