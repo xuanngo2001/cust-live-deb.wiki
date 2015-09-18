@@ -156,10 +156,17 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 
 # Limitations
-* Can't upgrade kernel(not yet).
+## Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).
 http://forums.debian.net/viewtopic.php?f=5&t=106563
+    
+    # Dist-upgrade will fail.
+    apt-get -y --force-yes dist-upgrade
+    
+    # Force initramfs update.
+    /usr/sbin/update-initramfs.orig.initramfs-tools -u -t 
 
-I: update-initramfs is disabled (live system is running on read-only media).
+    # Dist-upgrade again.
+    apt-get -y --force-yes dist-upgrade
 
 # Help
 
