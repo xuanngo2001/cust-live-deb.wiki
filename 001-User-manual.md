@@ -159,7 +159,7 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 ## Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).
 http://forums.debian.net/viewtopic.php?f=5&t=106563
     
-    # Make that you have enough space(i.e memory).
+    # Ensure you have enough space(i.e memory): packages download and extraction, creation of new image.
 
     apt-get update
     apt-get -y --force-yes install aufs-tools
