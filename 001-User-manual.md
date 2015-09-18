@@ -162,7 +162,7 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
     # Make that you have enough space(i.e memory).
 
     apt-get update
-
+    apt-get -y --force-yes install aufs-tools
     # Dist-upgrade will fail.
     apt-get -y --force-yes dist-upgrade
     
