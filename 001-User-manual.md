@@ -227,8 +227,8 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
 1. Find UUID of your hard drive by running `blkid`.
 1. Change device path to UUID in fstab as follows:
 
-
+```
     # Change /dev/sdb1 /media/critical ext4  defaults  0 0
     #  to
     UUID="81917b82-6a0f-4493-a657-6a0aa127bf41" /media/critical ext4  defaults  0 0
-    
+```    
