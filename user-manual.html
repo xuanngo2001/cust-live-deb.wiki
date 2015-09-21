@@ -478,7 +478,9 @@
 <li><a href="#remaster-live-system"><span class="toc-section-number">4</span> Remaster live system</a><ul>
 <li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
-<li><a href="#limitations"><span class="toc-section-number">5</span> Limitations</a></li>
+<li><a href="#limitations"><span class="toc-section-number">5</span> Limitations</a><ul>
+<li><a href="#cant-upgrade-kernelnot-yet-i-update-initramfs-is-disabled-live-system-is-running-on-read-only-media."><span class="toc-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</a></li>
+</ul></li>
 <li><a href="#help"><span class="toc-section-number">6</span> Help</a><ul>
 <li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.1</span> Find what video card am I using?</a></li>
 <li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
@@ -725,10 +727,22 @@ ll /dev/disk/by-id/</code></pre>
 </div>
 <div id="limitations" class="section level1">
 <h1><span class="header-section-number">5</span> Limitations</h1>
-<ul>
-<li>Can't upgrade kernel(not yet). http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</li>
-</ul>
-<p>I: update-initramfs is disabled (live system is running on read-only media).</p>
+<div id="cant-upgrade-kernelnot-yet-i-update-initramfs-is-disabled-live-system-is-running-on-read-only-media." class="section level2">
+<h2><span class="header-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</h2>
+<p>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</p>
+<pre><code># Ensure you have enough space(i.e memory): packages download and extraction, creation of new image.
+
+apt-get update
+apt-get -y --force-yes install aufs-tools
+# Dist-upgrade will fail.
+apt-get -y --force-yes dist-upgrade
+
+# Force initramfs update.
+/usr/sbin/update-initramfs.orig.initramfs-tools -u -t 
+
+# Dist-upgrade again.
+apt-get -y --force-yes dist-upgrade</code></pre>
+</div>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">6</span> Help</h1>
