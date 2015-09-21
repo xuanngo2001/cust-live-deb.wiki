@@ -486,6 +486,7 @@
 <li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
 <li><a href="#test-sound"><span class="toc-section-number">6.3</span> Test sound</a></li>
 <li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.4</span> Sync your BIOS clock to UTC or local time</a></li>
+<li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.5</span> Use UUID in fstab</a></li>
 </ul></li>
 </ul>
 </div>
@@ -793,6 +794,16 @@ hwclock --systohc --localtime
 
 # To see the time in UTC.
 date -u</code></pre>
+</div>
+<div id="use-uuid-in-fstab" class="section level2">
+<h2><span class="header-section-number">6.5</span> Use UUID in fstab</h2>
+<ol style="list-style-type: decimal">
+<li>Find UUID of your hard drive by running <code>blkid</code>.</li>
+<li><p>Change device path to UUID in fstab as follows:</p>
+<h1><span class="header-section-number">6.5</span> Change /dev/sdb1 /media/critical ext4 defaults 0 0</h1>
+<h1><span class="header-section-number">6.5</span> to</h1>
+<p>UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4 defaults 0 0</p></li>
+</ol>
 </div>
 </div>
 </body>
