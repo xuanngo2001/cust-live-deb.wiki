@@ -157,6 +157,10 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
 
 # Limitations
 ## Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).
+
+1. Enable persistence and persistence file is big enough.
+1. `apt-get -y --force-yes dist-upgrade`
+ 
 http://forums.debian.net/viewtopic.php?f=5&t=106563
     
     # Ensure you have enough space(i.e memory): 

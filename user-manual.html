@@ -730,8 +730,13 @@ ll /dev/disk/by-id/</code></pre>
 <h1><span class="header-section-number">5</span> Limitations</h1>
 <div id="cant-upgrade-kernelnot-yet-i-update-initramfs-is-disabled-live-system-is-running-on-read-only-media." class="section level2">
 <h2><span class="header-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</h2>
+<ol style="list-style-type: decimal">
+<li>Enable persistence and persistence file is big enough.</li>
+<li><code>apt-get -y --force-yes dist-upgrade</code></li>
+</ol>
 <p>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</p>
-<pre><code># Ensure you have enough space(i.e memory): packages download and extraction, creation of new image.
+<pre><code># Ensure you have enough space(i.e memory): 
+#   packages download and extraction, creation of new image.
 
 apt-get update
 apt-get -y --force-yes install aufs-tools
@@ -799,11 +804,11 @@ date -u</code></pre>
 <h2><span class="header-section-number">6.5</span> Use UUID in fstab</h2>
 <ol style="list-style-type: decimal">
 <li>Find UUID of your hard drive by running <code>blkid</code>.</li>
-<li><p>Change device path to UUID in fstab as follows:</p>
-<h1><span class="header-section-number">6.5</span> Change /dev/sdb1 /media/critical ext4 defaults 0 0</h1>
-<h1><span class="header-section-number">6.5</span> to</h1>
-<p>UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4 defaults 0 0</p></li>
+<li>Change device path to UUID in fstab as follows:</li>
 </ol>
+<pre><code># Change: /dev/sdb1 /media/critical ext4  defaults  0 0
+#  to
+UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4  defaults  0 0</code></pre>
 </div>
 </div>
 </body>
