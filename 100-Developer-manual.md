@@ -100,6 +100,11 @@ If your preseed file answer all questions, then the user interface shouldn't pop
     
     # Press Alt-F4 to switch from the debconf user interface to the command prompt. 
 
+## Debian APT
+    
+    # Check available package versions
+    apt-cache policy <package>
+
 ## Dump
     
     # Set root password to empty string.
