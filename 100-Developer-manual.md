@@ -6,6 +6,7 @@ title: Developer manual
 
 1. Clone the git repository(e.g. `git clone https://github.com/limelime/cust-live-deb.git`)
 1. Import the wiki to `./scripts/settings/doc/`.
+1. Download binary files as described in `./scripts/settings/binary/to-download.sh`.
 1. `./cld.sh <SYSTEM> <DEB_REPO_URL>`. 
     * **SYSTEM** can be:
         * min: Strict minimum system with JWM light-weight window manager. From there, you can add your desired applications.
