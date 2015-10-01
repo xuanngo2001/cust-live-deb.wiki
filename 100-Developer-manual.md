@@ -51,7 +51,7 @@ To exclude a specific script from the installation, add its name in `./scripts/s
 ## Manually test the installation script within chroot environment
 
     ./in-chroot.sh
-    apt-get udpate
+    apt-get update
     cd /root/scripts/
     cp repository/YOUR_SCRIPT.sh .
     source load-global-vars-funcs.sh
