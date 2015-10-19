@@ -476,10 +476,10 @@
 <li><a href="#find-keyboard-key-you-can-map-in-.jwmrc"><span class="toc-section-number">3.3</span> Find keyboard key you can map in .jwmrc</a></li>
 <li><a href="#debian-default-jwm-menu"><span class="toc-section-number">3.4</span> Debian default JWM menu</a></li>
 <li><a href="#preseed-debian-package-answers"><span class="toc-section-number">3.5</span> Preseed Debian package answers</a></li>
-<li><a href="#install-applications-that-use-porte.g.-mysql-mariadb"><span class="toc-section-number">3.6</span> Install applications that use port(e.g. mysql, mariadb)</a></li>
-<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">3.7</span> hostname: Name or service not known</a></li>
-<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">3.8</span> Disable debconf user interface</a></li>
-<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">3.9</span> Debug debconf user interface</a></li>
+<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">3.6</span> hostname: Name or service not known</a></li>
+<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">3.7</span> Disable debconf user interface</a></li>
+<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">3.8</span> Debug debconf user interface</a></li>
+<li><a href="#debian-apt"><span class="toc-section-number">3.9</span> Debian APT</a></li>
 <li><a href="#dump"><span class="toc-section-number">3.10</span> Dump</a></li>
 </ul></li>
 </ul>
@@ -489,6 +489,7 @@
 <ol style="list-style-type: decimal">
 <li>Clone the git repository(e.g. <code>git clone https://github.com/limelime/cust-live-deb.git</code>)</li>
 <li>Import the wiki to <code>./scripts/settings/doc/</code>.</li>
+<li>Download binary files as described in <code>./scripts/settings/binary/to-download.sh</code>.</li>
 <li><code>./cld.sh &lt;SYSTEM&gt; &lt;DEB_REPO_URL&gt;</code>.
 <ul>
 <li><strong>SYSTEM</strong> can be:
@@ -549,7 +550,7 @@ echo ${ZFS_VERSION}</code></pre>
 <div id="manually-test-the-installation-script-within-chroot-environment" class="section level2">
 <h2><span class="header-section-number">3.2</span> Manually test the installation script within chroot environment</h2>
 <pre><code>./in-chroot.sh
-apt-get udpate
+apt-get update
 cd /root/scripts/
 cp repository/YOUR_SCRIPT.sh .
 source load-global-vars-funcs.sh
@@ -580,41 +581,27 @@ keycode  36 = Return NoSymbol Return</code></pre>
 </ol>
 <p>https://wiki.debian.org/Multistrap/Environment</p>
 </div>
-<div id="install-applications-that-use-porte.g.-mysql-mariadb" class="section level2">
-<h2><span class="header-section-number">3.6</span> Install applications that use port(e.g. mysql, mariadb)</h2>
-<ol style="list-style-type: decimal">
-<li>You need to shutdown your local running copy of the same application before running your install script. Otherwise, it will get all kind of errors.</li>
-<li><p>After it is being installed in the chroot environment, then shut it down there too.</p>
-<pre><code># To shutdown MySQL server/ MariaDB
-mysqladmin -u root -p shutdown
-
-# Start mysql
-service mysql start
-
-# Stop mysql
-service mysql stop</code></pre></li>
-</ol>
-<ul>
-<li>https://lists.debian.org/debian-live/2011/06/msg00002.html</li>
-<li>https://mariadb.com/kb/en/mariadb/installing-vm-images-for-testing-deb-upgrade-between-versions/</li>
-</ul>
-</div>
 <div id="hostname-name-or-service-not-known" class="section level2">
-<h2><span class="header-section-number">3.7</span> hostname: Name or service not known</h2>
+<h2><span class="header-section-number">3.6</span> hostname: Name or service not known</h2>
 <pre><code>hostname --fqdn</code></pre>
 </div>
 <div id="disable-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">3.8</span> Disable debconf user interface</h2>
+<h2><span class="header-section-number">3.7</span> Disable debconf user interface</h2>
 <p>Don't use the following command line to disable debconf user interface:</p>
 <pre><code>export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true</code></pre>
 <p>If your preseed file answer all questions, then the user interface shouldn't pop up.</p>
 </div>
 <div id="debug-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">3.9</span> Debug debconf user interface</h2>
+<h2><span class="header-section-number">3.8</span> Debug debconf user interface</h2>
 <pre><code># List all questions and debug information on the command prompt.
 export DEBCONF_DEBUG=developer
 
 # Press Alt-F4 to switch from the debconf user interface to the command prompt. </code></pre>
+</div>
+<div id="debian-apt" class="section level2">
+<h2><span class="header-section-number">3.9</span> Debian APT</h2>
+<pre><code># Check available package versions
+apt-cache policy &lt;package&gt;</code></pre>
 </div>
 <div id="dump" class="section level2">
 <h2><span class="header-section-number">3.10</span> Dump</h2>
