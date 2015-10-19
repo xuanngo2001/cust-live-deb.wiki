@@ -130,10 +130,10 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     # Reboot for the persistence process to take effect.
 
 
-* Disable persistence:
-    * Ensure there is no `persistence` image file on the root path of any partitions. Or,
-    * On **Boot Menu**, press `Tab` key and delete `persistence` word. Or,
-    * When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `../binary/isolinux/isolinux.cfg` file. 
+##  Disable persistence
+* Ensure there is no `persistence` image file on the root path of any partitions. Or,
+* On **Boot Menu**, press `Tab` key and delete `persistence` word. Or,
+* When you [remastered the whole live system](#remaster-live-system), remove `persistence` words from `.../binary/isolinux/isolinux.cfg` file. 
 
 # Remaster live system
 
