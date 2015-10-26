@@ -474,7 +474,9 @@
 </ul></li>
 <li><a href="#install-new-applications"><span class="toc-section-number">2.4</span> Install new applications</a></li>
 </ul></li>
-<li><a href="#persistence"><span class="toc-section-number">3</span> Persistence</a></li>
+<li><a href="#persistence"><span class="toc-section-number">3</span> Persistence</a><ul>
+<li><a href="#disable-persistence"><span class="toc-section-number">3.1</span> Disable persistence</a></li>
+</ul></li>
 <li><a href="#remaster-live-system"><span class="toc-section-number">4</span> Remaster live system</a><ul>
 <li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
@@ -701,14 +703,14 @@ cld-persistence.sh 2048
 cp persistence /path/to/some_partition/
 
 # Reboot for the persistence process to take effect.</code></pre>
-<ul>
-<li>Disable persistence:
+<div id="disable-persistence" class="section level2">
+<h2><span class="header-section-number">3.1</span> Disable persistence</h2>
 <ul>
 <li>Ensure there is no <code>persistence</code> image file on the root path of any partitions. Or,</li>
 <li>On <strong>Boot Menu</strong>, press <code>Tab</code> key and delete <code>persistence</code> word. Or,</li>
-<li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>../binary/isolinux/isolinux.cfg</code> file.</li>
-</ul></li>
+<li>When you <a href="#remaster-live-system">remastered the whole live system</a>, remove <code>persistence</code> words from <code>.../binary/isolinux/isolinux.cfg</code> file.</li>
 </ul>
+</div>
 </div>
 <div id="remaster-live-system" class="section level1">
 <h1><span class="header-section-number">4</span> Remaster live system</h1>
