@@ -42,8 +42,8 @@ Installation scripts are residing in `./scripts/repository/` directory.
 To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
 
 ## Sources.list
-    # cat sources-PACKAGE_NAME.lst >> /etc/apt/sources.list
-    cat sources-aptly.lst >> /etc/apt/sources.list
+    # cat sources-PACKAGE_NAME.list >> "${GV_SOURCES_LIST}"
+    cat sources-aptly.list >> "${GV_SOURCES_LIST}"
 
 # Help
 ## Get version of zfs

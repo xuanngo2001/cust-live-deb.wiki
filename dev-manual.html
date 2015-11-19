@@ -469,6 +469,7 @@
 <li><a href="#script-name-nomenclature"><span class="toc-section-number">2.1</span> Script name nomenclature</a></li>
 <li><a href="#add-new-script"><span class="toc-section-number">2.2</span> Add new script</a></li>
 <li><a href="#scripts-to-exclude"><span class="toc-section-number">2.3</span> Scripts to exclude</a></li>
+<li><a href="#sources.list"><span class="toc-section-number">2.4</span> Sources.list</a></li>
 </ul></li>
 <li><a href="#help"><span class="toc-section-number">3</span> Help</a><ul>
 <li><a href="#get-version-of-zfs"><span class="toc-section-number">3.1</span> Get version of zfs</a></li>
@@ -536,6 +537,11 @@
 <div id="scripts-to-exclude" class="section level2">
 <h2><span class="header-section-number">2.3</span> Scripts to exclude</h2>
 <p>To exclude a specific script from the installation, add its name in <code>./scripts/scripts-ex.lst</code>, 1 per line.</p>
+</div>
+<div id="sources.list" class="section level2">
+<h2><span class="header-section-number">2.4</span> Sources.list</h2>
+<pre><code># cat sources-PACKAGE_NAME.lst &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;
+cat sources-aptly.list &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;</code></pre>
 </div>
 </div>
 <div id="help" class="section level1">
