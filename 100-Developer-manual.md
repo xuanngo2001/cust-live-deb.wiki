@@ -41,6 +41,10 @@ Installation scripts are residing in `./scripts/repository/` directory.
 ## Scripts to exclude
 To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
 
+## Sources.list
+    # cat sources-PACKAGE_NAME.lst >> /etc/apt/sources.list
+    cat sources-aptly.lst >> /etc/apt/sources.list
+
 # Help
 ## Get version of zfs
     dkms status
