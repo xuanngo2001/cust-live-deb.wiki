@@ -27,7 +27,7 @@ Installation scripts are residing in `./scripts/repository/` directory.
     * `-xtra-`: Extra, no required for the system to work properly.
     * `-std-`: Standard system.
     * `-zclean-`: Clean up scripts that will run at the end.
-*  Suffix `-bpo` if your script is using the backports.
+*  Suffix `-bpo` if your script is using the backports repository(e.g. `deb http://http.debian.net/debian jessie-backports main`).
 
 
 ## Add new script
