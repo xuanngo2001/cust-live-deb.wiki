@@ -470,6 +470,7 @@
 <li><a href="#add-new-script"><span class="toc-section-number">2.2</span> Add new script</a></li>
 <li><a href="#scripts-to-exclude"><span class="toc-section-number">2.3</span> Scripts to exclude</a></li>
 <li><a href="#sources.list"><span class="toc-section-number">2.4</span> Sources.list</a></li>
+<li><a href="#application-association-with-file-extension"><span class="toc-section-number">2.5</span> Application association with file extension</a></li>
 </ul></li>
 <li><a href="#help"><span class="toc-section-number">3</span> Help</a><ul>
 <li><a href="#get-version-of-zfs"><span class="toc-section-number">3.1</span> Get version of zfs</a></li>
@@ -543,6 +544,15 @@
 <h2><span class="header-section-number">2.4</span> Sources.list</h2>
 <pre><code># cat sources-PACKAGE_NAME.list &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;
 cat sources-aptly.list &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;</code></pre>
+</div>
+<div id="application-association-with-file-extension" class="section level2">
+<h2><span class="header-section-number">2.5</span> Application association with file extension</h2>
+<p>https://wiki.debian.org/MIME#Application_association</p>
+<p>The system-wide association between MIME types and applications is generated from the *.desktop files provided by the packages. The <code>.desktop</code> files are stored in the <code>/usr/share/applications/</code> directory and subdirectories, and the <code>update-desktop-database</code> parses their information and generates the <code>/usr/share/applications/mimeinfo.cache</code> file, that specifies for each MIME type the valid <code>.desktop</code> files (hence applications).</p>
+<p>The <code>mimeinfo.cache</code> is basically a raw reverse cache for the <code>.desktop</code> information. There is no way to define priorities in it. To be able to specify default applications, a <code>mimeapps.list</code> file (previously named <code>defaults.list</code> up to debian 5) must be created. It can be system-wide (in <code>/usr/share/applications</code> or a subdirectory) or user-specific (in <code>$HOME/.local/share/applications</code>). A heuristic is used by glib (FIXME: what about KDE?) to use the appropriate <code>mimeapps.list</code> file according to the user environment (Gnome evince vs. KDE Okular for PDF files for instance). The <code>mimeapps.list</code> file follows the same syntax as <code>mimeinfo.cache</code>, i.e:</p>
+<pre><code>[Default Applications]
+application/pdf=evince.desktop
+image/png=eog.desktop</code></pre>
 </div>
 </div>
 <div id="help" class="section level1">
