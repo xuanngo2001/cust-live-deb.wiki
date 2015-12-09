@@ -57,11 +57,11 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
     application/pdf=evince.desktop
     image/png=eog.desktop
 
-1. Find your application's `*.desktop` in `/usr/share/applications/` and copy the `MimeType` value.
+1. Find your application's `*.desktop` in `/usr/share/applications/` and copy the **MimeType** value.
 1. In `$HOME/.local/share/applications/mimeapps.list`, paste **MimeType** value under **[Default Applications]** section.
 
-    [Default Applications]
-    text/plain=SciTE.desktop
+        [Default Applications]
+        text/plain=SciTE.desktop
 
 # Help
 ## Get version of zfs
