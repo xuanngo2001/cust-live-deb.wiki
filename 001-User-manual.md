@@ -235,4 +235,20 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
 # Change: /dev/sdb1 /media/critical ext4  defaults  0 0
 #  to
 UUID="81917b82-6a0f-4493-a657-6a0aa127bf41" /media/critical ext4  defaults  0 0
-```    
+```
+
+## Character encodings
+`more`, `cat`, `less`, `grep`, etc commands don't display the characters correctly(e.g. accents).
+They displays `�`. Your shell is using UTF-8 whereas your file is using another encoding.
+
+    # Your shell encoding.
+    echo $LANG
+    
+    # You file encoding.
+    file YOUR_FILE
+
+    # Convert your file to UTF-8.
+    iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8
+    
+    
+For more details, see http://unix.stackexchange.com/a/78782   
