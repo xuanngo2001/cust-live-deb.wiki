@@ -47,7 +47,7 @@ To exclude a specific script from the installation, add its name in `./scripts/s
     cat sources-aptly.list >> "${GV_SOURCES_LIST}"
 
 ## Application association with file extension
-https://wiki.debian.org/MIME#Application_association
+Source: https://wiki.debian.org/MIME#Application_association
 
 The system-wide association between MIME types and applications is generated from the *.desktop files provided by the packages. The `.desktop` files are stored in the `/usr/share/applications/` directory and subdirectories, and the `update-desktop-database` parses their information and generates the `/usr/share/applications/mimeinfo.cache` file, that specifies for each MIME type the valid `.desktop` files (hence applications).
 
