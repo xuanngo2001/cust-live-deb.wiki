@@ -58,6 +58,7 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
     image/png=eog.desktop
 
 1. Find your application's `*.desktop` in `/usr/share/applications/` and copy the **MimeType** value.
+1. Ensure that your application mine type is the same as your file mine type.(`file --mime-type YOUR_FILE`).
 1. In `$HOME/.local/share/applications/mimeapps.list`, paste **MimeType** value under **[Default Applications]** section.
 
         [Default Applications]

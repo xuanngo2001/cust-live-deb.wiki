@@ -554,9 +554,11 @@ cat sources-aptly.list &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;</code></pre>
 application/pdf=evince.desktop
 image/png=eog.desktop</code></pre>
 <ol style="list-style-type: decimal">
-<li>Find your application's <code>*.desktop</code> in <code>/usr/share/applications/</code> and copy the <code>MimeType</code> value.</li>
+<li>Find your application's <code>*.desktop</code> in <code>/usr/share/applications/</code> and copy the <strong>MimeType</strong> value.</li>
+<li>Ensure that your application mine type is the same as your file mine type.(<code>file --mime-type YOUR_FILE</code>).</li>
 <li><p>In <code>$HOME/.local/share/applications/mimeapps.list</code>, paste <strong>MimeType</strong> value under <strong>[Default Applications]</strong> section.</p>
-<p>[Default Applications] text/plain=SciTE.desktop</p></li>
+<pre><code>[Default Applications]
+text/plain=SciTE.desktop</code></pre></li>
 </ol>
 </div>
 </div>
