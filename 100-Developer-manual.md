@@ -49,7 +49,7 @@ To exclude a specific script from the installation, add its name in `./scripts/s
 ## Application association with file extension
 Source: https://wiki.debian.org/MIME#Application_association
 
-The system-wide association between MIME types and applications is generated from the *.desktop files provided by the packages. The `.desktop` files are stored in the `/usr/share/applications/` directory and subdirectories, and the `update-desktop-database` parses their information and generates the `/usr/share/applications/mimeinfo.cache` file, that specifies for each MIME type the valid `.desktop` files (hence applications).
+The system-wide association between MIME types and applications is generated from the `*.desktop` files provided by the packages. The `.desktop` files are stored in the `/usr/share/applications/` directory and subdirectories, and the `update-desktop-database` parses their information and generates the `/usr/share/applications/mimeinfo.cache` file, that specifies for each MIME type the valid `.desktop` files (hence applications).
 
 The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` information. There is no way to define priorities in it. To be able to specify default applications, a `mimeapps.list` file (previously named `defaults.list` up to debian 5) must be created. It can be system-wide (in `/usr/share/applications` or a subdirectory) or user-specific (in `$HOME/.local/share/applications`). A heuristic is used by glib (FIXME: what about KDE?) to use the appropriate `mimeapps.list` file according to the user environment (Gnome evince vs. KDE Okular for PDF files for instance). The `mimeapps.list` file follows the same syntax as `mimeinfo.cache`, i.e:
 
@@ -57,7 +57,11 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
     application/pdf=evince.desktop
     image/png=eog.desktop
 
+1. Find your application's `*.desktop` in `/usr/share/applications/` and copy the `MimeType` value.
+1. In `$HOME/.local/share/applications/mimeapps.list`, paste **MimeType** value under **[Default Applications]** section.
 
+    [Default Applications]
+    text/plain=SciTE.desktop
 
 # Help
 ## Get version of zfs

@@ -521,7 +521,7 @@
 <li><code>-std-</code>: Standard system.</li>
 <li><code>-zclean-</code>: Clean up scripts that will run at the end.</li>
 </ul></li>
-<li>Suffix <code>-bpo</code> if your script is using the backports.</li>
+<li>Suffix <code>-bpo</code> if your script is using the backports repository(e.g. <code>deb http://http.debian.net/debian jessie-backports main</code>).</li>
 </ul>
 </div>
 <div id="add-new-script" class="section level2">
@@ -547,12 +547,17 @@ cat sources-aptly.list &gt;&gt; &quot;${GV_SOURCES_LIST}&quot;</code></pre>
 </div>
 <div id="application-association-with-file-extension" class="section level2">
 <h2><span class="header-section-number">2.5</span> Application association with file extension</h2>
-<p>https://wiki.debian.org/MIME#Application_association</p>
-<p>The system-wide association between MIME types and applications is generated from the *.desktop files provided by the packages. The <code>.desktop</code> files are stored in the <code>/usr/share/applications/</code> directory and subdirectories, and the <code>update-desktop-database</code> parses their information and generates the <code>/usr/share/applications/mimeinfo.cache</code> file, that specifies for each MIME type the valid <code>.desktop</code> files (hence applications).</p>
+<p>Source: https://wiki.debian.org/MIME#Application_association</p>
+<p>The system-wide association between MIME types and applications is generated from the <code>*.desktop</code> files provided by the packages. The <code>.desktop</code> files are stored in the <code>/usr/share/applications/</code> directory and subdirectories, and the <code>update-desktop-database</code> parses their information and generates the <code>/usr/share/applications/mimeinfo.cache</code> file, that specifies for each MIME type the valid <code>.desktop</code> files (hence applications).</p>
 <p>The <code>mimeinfo.cache</code> is basically a raw reverse cache for the <code>.desktop</code> information. There is no way to define priorities in it. To be able to specify default applications, a <code>mimeapps.list</code> file (previously named <code>defaults.list</code> up to debian 5) must be created. It can be system-wide (in <code>/usr/share/applications</code> or a subdirectory) or user-specific (in <code>$HOME/.local/share/applications</code>). A heuristic is used by glib (FIXME: what about KDE?) to use the appropriate <code>mimeapps.list</code> file according to the user environment (Gnome evince vs. KDE Okular for PDF files for instance). The <code>mimeapps.list</code> file follows the same syntax as <code>mimeinfo.cache</code>, i.e:</p>
 <pre><code>[Default Applications]
 application/pdf=evince.desktop
 image/png=eog.desktop</code></pre>
+<ol style="list-style-type: decimal">
+<li>Find your application's <code>*.desktop</code> in <code>/usr/share/applications/</code> and copy the <code>MimeType</code> value.</li>
+<li><p>In <code>$HOME/.local/share/applications/mimeapps.list</code>, paste <strong>MimeType</strong> value under <strong>[Default Applications]</strong> section.</p>
+<p>[Default Applications] text/plain=SciTE.desktop</p></li>
+</ol>
 </div>
 </div>
 <div id="help" class="section level1">
