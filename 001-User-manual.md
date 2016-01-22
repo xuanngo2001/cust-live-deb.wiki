@@ -195,7 +195,15 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
     
     # /etc/init.d/networking restart
 
-## Test sound
+## Setup sound
+    # Check if your sound card is detected.
+    lspci | grep audio
+    
+    # Use Alsamixer to select the correct sound card.
+    alsamixer
+    (Press F6 to select your sound card)
+      # Save your settings.
+      alsactl store
     
     # Play all possible sounds.
     aplay /usr/share/sounds/alsa/*
