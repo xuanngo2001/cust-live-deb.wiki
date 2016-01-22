@@ -120,8 +120,9 @@ Winner: File Roller
 ## Calculator
 Candidates:
 * [galculator](http://galculator.sourceforge.net/)
+* [xcalc]
 
-Winner: galculator
+Winner: galculator???
 
 ## Text Editor
 Candidates:
