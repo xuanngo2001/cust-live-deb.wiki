@@ -54,7 +54,7 @@ title: User manual - Standard system
 | Name        | Path                              | Description             |
 |-------------|-----------------------------------|-------------------------|
 | gpicview    | Menu->Accessories->Image Viewer   | Image viewer            |
-| galculator  | Menu->Accessories->Calculator     | Calculator              |
+| speedcrunch | Menu->Accessories->Calculator     | Calculator              |
 | scite       | Menu->Accessories->SciTE          | Text editor             |
 | thunar      | Menu->Accessories->Thunar         | File explorer           |
 | firefox     | Menu->Internet->Iceweasel         | Internet browser        |

@@ -486,7 +486,7 @@
 <li><a href="#help"><span class="toc-section-number">6</span> Help</a><ul>
 <li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.1</span> Find what video card am I using?</a></li>
 <li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
-<li><a href="#test-sound"><span class="toc-section-number">6.3</span> Test sound</a></li>
+<li><a href="#setup-sound"><span class="toc-section-number">6.3</span> Setup sound</a></li>
 <li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.4</span> Sync your BIOS clock to UTC or local time</a></li>
 <li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.5</span> Use UUID in fstab</a></li>
 <li><a href="#character-encodings"><span class="toc-section-number">6.6</span> Character encodings</a></li>
@@ -771,9 +771,18 @@ iwlist wlan0 scan
 
 # /etc/init.d/networking restart</code></pre>
 </div>
-<div id="test-sound" class="section level2">
-<h2><span class="header-section-number">6.3</span> Test sound</h2>
-<pre><code># Play all possible sounds.
+<div id="setup-sound" class="section level2">
+<h2><span class="header-section-number">6.3</span> Setup sound</h2>
+<pre><code># Check if your sound card is detected.
+lspci | grep audio
+
+# Use Alsamixer to select the correct sound card.
+alsamixer
+(Press F6 to select your sound card)
+  # Save your settings.
+  alsactl store
+
+# Play all possible sounds.
 aplay /usr/share/sounds/alsa/*
 
 # Default test for front left and right speaker:
