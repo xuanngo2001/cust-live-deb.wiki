@@ -180,8 +180,10 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
 # Help
 
 ## Find what video card am I using?
-
+    
+    # Get the video card line.
     lspci | grep -iE 'vga|3d|2d'
+    # Get more informations about the device using option -s.
     lspci -v -s 01:00.0
 
     # Line 'Memory at d0000000' show the total video memory size.
