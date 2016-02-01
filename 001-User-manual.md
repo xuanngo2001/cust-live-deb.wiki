@@ -261,4 +261,9 @@ They displays `�`. Your shell is using UTF-8 whereas your file is using anothe
     iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8
     
     
-For more details, see http://unix.stackexchange.com/a/78782   
+For more details, see http://unix.stackexchange.com/a/78782
+
+## Port numbers opened
+    
+    netstat -tnlp
+    # Reference: http://unix.stackexchange.com/a/108886
