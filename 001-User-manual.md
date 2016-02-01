@@ -189,7 +189,9 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
     # Line 'Memory at d0000000' show the total video memory size.
 
 ## Turn on wlan0 network interface
-
+    # Check network interfaces available.
+    ls /sys/class/net
+    
     ip link set wlan0 up
     
     # Scan wireless networks available.
