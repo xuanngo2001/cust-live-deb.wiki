@@ -490,6 +490,7 @@
 <li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.4</span> Sync your BIOS clock to UTC or local time</a></li>
 <li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.5</span> Use UUID in fstab</a></li>
 <li><a href="#character-encodings"><span class="toc-section-number">6.6</span> Character encodings</a></li>
+<li><a href="#port-numbers-opened"><span class="toc-section-number">6.7</span> Port numbers opened</a></li>
 </ul></li>
 </ul>
 </div>
@@ -766,7 +767,10 @@ lspci -v -s 01:00.0
 </div>
 <div id="turn-on-wlan0-network-interface" class="section level2">
 <h2><span class="header-section-number">6.2</span> Turn on wlan0 network interface</h2>
-<pre><code>ip link set wlan0 up
+<pre><code># Check network interfaces available.
+ls /sys/class/net
+
+ip link set wlan0 up
 
 # Scan wireless networks available.
 iwlist wlan0 scan
@@ -836,6 +840,11 @@ file YOUR_FILE
 # Convert your file to UTF-8.
 iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8</code></pre>
 <p>For more details, see http://unix.stackexchange.com/a/78782</p>
+</div>
+<div id="port-numbers-opened" class="section level2">
+<h2><span class="header-section-number">6.7</span> Port numbers opened</h2>
+<pre><code>netstat -tnlp
+# Reference: http://unix.stackexchange.com/a/108886</code></pre>
 </div>
 </div>
 </body>
