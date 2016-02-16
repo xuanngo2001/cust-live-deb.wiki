@@ -64,6 +64,9 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
         [Default Applications]
         text/plain=SciTE.desktop
 
+
+Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux
+
 # Help
 ## Get version of zfs
     dkms status
