@@ -179,6 +179,12 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
 
 # Help
 
+## Downloading Files From an Android via MTP
+    mtp-detect
+    mtp-connect
+    mtp-files > contents.txt    
+    mtp-connect --getfile FILENUMBER FILENAME
+
 ## Find what video card am I using?
     
     # Get the video card line.
