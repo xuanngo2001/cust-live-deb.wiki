@@ -179,11 +179,12 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
 
 # Help
 
-## Downloading Files From an Android via MTP
-    mtp-detect
-    mtp-connect
-    mtp-files > contents.txt    
-    mtp-connect --getfile FILENUMBER FILENAME
+## Access files of your smartphones that use Media Transfer Protocol (MTP)
+    # Connect your smartphone.
+    mkdir /path/to/your/mount/directory/
+    jmtpfs -o allow_other /path/to/your/mount/directory/
+    # Enter your PIN to unlock your smartphone.
+    cd /path/to/your/mount/directory/
 
 ## Find what video card am I using?
     
