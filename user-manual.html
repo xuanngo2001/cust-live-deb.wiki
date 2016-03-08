@@ -484,13 +484,14 @@
 <li><a href="#cant-upgrade-kernelnot-yet-i-update-initramfs-is-disabled-live-system-is-running-on-read-only-media."><span class="toc-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</a></li>
 </ul></li>
 <li><a href="#help"><span class="toc-section-number">6</span> Help</a><ul>
-<li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.1</span> Find what video card am I using?</a></li>
-<li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.2</span> Turn on wlan0 network interface</a></li>
-<li><a href="#setup-sound"><span class="toc-section-number">6.3</span> Setup sound</a></li>
-<li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.4</span> Sync your BIOS clock to UTC or local time</a></li>
-<li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.5</span> Use UUID in fstab</a></li>
-<li><a href="#character-encodings"><span class="toc-section-number">6.6</span> Character encodings</a></li>
-<li><a href="#port-numbers-opened"><span class="toc-section-number">6.7</span> Port numbers opened</a></li>
+<li><a href="#access-files-of-your-smartphones-that-use-media-transfer-protocol-mtp"><span class="toc-section-number">6.1</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</a></li>
+<li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">6.2</span> Find what video card am I using?</a></li>
+<li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">6.3</span> Turn on wlan0 network interface</a></li>
+<li><a href="#setup-sound"><span class="toc-section-number">6.4</span> Setup sound</a></li>
+<li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">6.5</span> Sync your BIOS clock to UTC or local time</a></li>
+<li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.6</span> Use UUID in fstab</a></li>
+<li><a href="#character-encodings"><span class="toc-section-number">6.7</span> Character encodings</a></li>
+<li><a href="#port-numbers-opened"><span class="toc-section-number">6.8</span> Port numbers opened</a></li>
 </ul></li>
 </ul>
 </div>
@@ -756,8 +757,16 @@ apt-get -y --force-yes dist-upgrade</code></pre>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">6</span> Help</h1>
+<div id="access-files-of-your-smartphones-that-use-media-transfer-protocol-mtp" class="section level2">
+<h2><span class="header-section-number">6.1</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</h2>
+<pre><code># Connect your smartphone.
+mkdir /path/to/your/mount/directory/
+jmtpfs -o allow_other /path/to/your/mount/directory/
+# Enter your PIN to unlock your smartphone.
+cd /path/to/your/mount/directory/</code></pre>
+</div>
 <div id="find-what-video-card-am-i-using" class="section level2">
-<h2><span class="header-section-number">6.1</span> Find what video card am I using?</h2>
+<h2><span class="header-section-number">6.2</span> Find what video card am I using?</h2>
 <pre><code># Get the video card line.
 lspci | grep -iE &#39;vga|3d|2d&#39;
 # Get more informations about the device using option -s.
@@ -766,7 +775,7 @@ lspci -v -s 01:00.0
 # Line &#39;Memory at d0000000&#39; show the total video memory size.</code></pre>
 </div>
 <div id="turn-on-wlan0-network-interface" class="section level2">
-<h2><span class="header-section-number">6.2</span> Turn on wlan0 network interface</h2>
+<h2><span class="header-section-number">6.3</span> Turn on wlan0 network interface</h2>
 <pre><code># Check network interfaces available.
 ls /sys/class/net
 
@@ -778,7 +787,7 @@ iwlist wlan0 scan
 # /etc/init.d/networking restart</code></pre>
 </div>
 <div id="setup-sound" class="section level2">
-<h2><span class="header-section-number">6.3</span> Setup sound</h2>
+<h2><span class="header-section-number">6.4</span> Setup sound</h2>
 <pre><code># Check if your sound card is detected.
 lspci | grep audio
 
@@ -804,7 +813,7 @@ speaker-test -twav -l1 -Dplug:surround51 -c6
 speaker-test -twav -l1 -Dplug:surround71 -c8</code></pre>
 </div>
 <div id="sync-your-bios-clock-to-utc-or-local-time" class="section level2">
-<h2><span class="header-section-number">6.4</span> Sync your BIOS clock to UTC or local time</h2>
+<h2><span class="header-section-number">6.5</span> Sync your BIOS clock to UTC or local time</h2>
 <pre><code># Sync your system time.
 ntpd -gqc pool.ntp.org
 sntp -s pool.ntp.org
@@ -819,7 +828,7 @@ hwclock --systohc --localtime
 date -u</code></pre>
 </div>
 <div id="use-uuid-in-fstab" class="section level2">
-<h2><span class="header-section-number">6.5</span> Use UUID in fstab</h2>
+<h2><span class="header-section-number">6.6</span> Use UUID in fstab</h2>
 <ol style="list-style-type: decimal">
 <li>Find UUID of your hard drive by running <code>blkid</code>.</li>
 <li>Change device path to UUID in fstab as follows:</li>
@@ -829,7 +838,7 @@ date -u</code></pre>
 UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4  defaults  0 0</code></pre>
 </div>
 <div id="character-encodings" class="section level2">
-<h2><span class="header-section-number">6.6</span> Character encodings</h2>
+<h2><span class="header-section-number">6.7</span> Character encodings</h2>
 <p><code>more</code>, <code>cat</code>, <code>less</code>, <code>grep</code>, etc commands don't display the characters correctly(e.g. accents). They displays <code>�</code>. Your shell is using UTF-8 whereas your file is using another encoding.</p>
 <pre><code># Your shell encoding.
 echo $LANG
@@ -842,7 +851,7 @@ iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8</co
 <p>For more details, see http://unix.stackexchange.com/a/78782</p>
 </div>
 <div id="port-numbers-opened" class="section level2">
-<h2><span class="header-section-number">6.7</span> Port numbers opened</h2>
+<h2><span class="header-section-number">6.8</span> Port numbers opened</h2>
 <pre><code>netstat -tnlp
 # Reference: http://unix.stackexchange.com/a/108886</code></pre>
 </div>

@@ -67,6 +67,11 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
 
 Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux
 
+# JWM startup script
+    JWM_START_SCRIPT=jwmrc-startup-alsa.sh
+    yes | cp -av "${JWM_START_SCRIPT}" "${GV_CLD_ROOT_DIR}"
+    echo "${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&" >> "${GV_CLD_ROOT_DIR}/jwmrc-startup.sh"
+
 # Help
 ## Get version of zfs
     dkms status
