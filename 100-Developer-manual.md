@@ -73,6 +73,7 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
     echo "${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&" >> "${GV_CLD_ROOT_DIR}/jwmrc-startup.sh"
 
 # JWM menu
+Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
     Terminal
     --------
     Miscellaneous applications
