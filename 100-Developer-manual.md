@@ -72,6 +72,17 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
     yes | cp -av "${JWM_START_SCRIPT}" "${GV_CLD_ROOT_DIR}"
     echo "${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&" >> "${GV_CLD_ROOT_DIR}/jwmrc-startup.sh"
 
+# JWM menu
+    Terminal
+    --------
+    Miscellaneous applications
+    --------
+    Administration applications
+    --------
+    Debian: Debian generated menu
+    --------
+    Shutdown
+
 # Help
 ## Get version of zfs
     dkms status
