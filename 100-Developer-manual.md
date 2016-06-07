@@ -84,6 +84,10 @@ Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
     --------
     Shutdown
 
+
+Icon per application can found in it menu definition file located at `/usr/share/menu`.
+
+
 # Help
 ## Get version of zfs
     dkms status
