@@ -89,6 +89,8 @@ Icon per application can found in it menu definition file located at `/usr/share
 
 
 # Help
+## List of fonts
+    fc-list
 ## Get version of zfs
     dkms status
     # OR
