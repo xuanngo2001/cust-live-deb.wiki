@@ -74,6 +74,7 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 
 # JWM menu
 Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
+
     Terminal
     --------
     Miscellaneous applications
