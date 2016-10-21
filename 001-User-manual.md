@@ -129,6 +129,17 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     
     # Reboot for the persistence process to take effect.
 
+You will know that persistence is working when you executed `df` and see something like:
+
+    Filesystem      Size  Used Avail Use% Mounted on
+    udev             10M     0   10M   0% /dev
+    tmpfs           603M  8.1M  595M   2% /run
+    /dev/shm        891M  849M   43M  96% /lib/live/mount/medium
+    /dev/loop0      816M  816M     0 100% /lib/live/mount/rootfs/filesystem.squashfs
+    tmpfs           1.5G     0  1.5G   0% /lib/live/mount/overlay
+    /dev/sdb        2.4G  335M  2.0G  15% /lib/live/mount/persistence/sdb
+    /dev/loop1      2.0G  285M  1.6G  16% /lib/live/mount/persistence/loop1
+  
 
 ##  Disable persistence
 * Ensure there is no `persistence` image file on the root path of any partitions. Or,
