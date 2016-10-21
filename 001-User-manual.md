@@ -170,9 +170,7 @@ You will know that persistence is working when you executed `df` and see somethi
 ## Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).
 
 1. Enable persistence and persistence file is big enough.
-1. `apt-get -y --force-yes dist-upgrade`
- 
-http://forums.debian.net/viewtopic.php?f=5&t=106563
+1. http://forums.debian.net/viewtopic.php?f=5&t=106563
     
     # Ensure you have enough space(i.e memory): 
     #   packages download and extraction, creation of new image.
@@ -183,10 +181,18 @@ http://forums.debian.net/viewtopic.php?f=5&t=106563
     apt-get -y --force-yes dist-upgrade
     
     # Force initramfs update.
-    /usr/sbin/update-initramfs.orig.initramfs-tools -u -t 
+    /usr/sbin/update-initramfs -u -t 
 
     # Dist-upgrade again.
     apt-get -y --force-yes dist-upgrade
+
+## How to upgrade kernel
+1. Run ./cld.sh kernel-upgrade http://localhost/aptly-repo/jessie-main
+1. Boot virtualbox with ISO created.
+1. Attach VBboxGuestAdditions.ISO
+1. Run inst-xtra-virtualbox-guest-iso.sh
+1. Load common dev environment from shared_folder.
+1. Build new ISO: ./cld.sh work http://localhost/aptly-repo/jessie-main
 
 # Help
 
