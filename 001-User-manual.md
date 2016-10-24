@@ -129,7 +129,7 @@ By default, `Cust-Live-Deb` supports [persistence](http://live.debian.net/manual
     
     # Reboot for the persistence process to take effect.
 
-You will know that persistence is working when you executed `df` and see something like:
+You will know that persistence is working when you executed `df` and see something like the followings:
 
     Filesystem      Size  Used Avail Use% Mounted on
     udev             10M     0   10M   0% /dev
@@ -140,6 +140,7 @@ You will know that persistence is working when you executed `df` and see somethi
     /dev/sdb        2.4G  335M  2.0G  15% /lib/live/mount/persistence/sdb
     /dev/loop1      2.0G  285M  1.6G  16% /lib/live/mount/persistence/loop1
   
+Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due to bad format of your partition. You can remedy by reformatting: `mkfs.ext4 /dev/sdX`(Use different command for different filesystem).
 
 ##  Disable persistence
 * Ensure there is no `persistence` image file on the root path of any partitions. Or,
