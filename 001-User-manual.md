@@ -187,13 +187,6 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
     # Dist-upgrade again.
     apt-get -y --force-yes dist-upgrade
 
-## How to upgrade kernel
-1. Run ./cld.sh kernel-upgrade http://localhost/aptly-repo/jessie-main
-1. Boot virtualbox with ISO created.
-1. Attach VBboxGuestAdditions.ISO
-1. Run inst-xtra-virtualbox-guest-iso.sh
-1. Load common dev environment from shared_folder.
-1. Build new ISO: ./cld.sh work http://localhost/aptly-repo/jessie-main
 
 # Help
 
