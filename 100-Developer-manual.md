@@ -67,6 +67,27 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
 
 Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux
 
+# How to upgrade kernel
+1. Add `zfs` and `virtualbox` in `./scripts/scripts-ex.lst`.
+1. Run ./cld.sh work http://localhost/aptly-repo/jessie-main
+1. Boot virtual machine with ISO created.
+1. Run
+
+    apt-get update
+
+    KERNEL_VERSION=$(dpkg-query -W -f='${binary:Package}\n' linux-image-* | head -n 1 | sed 's/linux-image-//')
+    apt-get -y --force-yes install dkms libc6-dev build-essential module-assistant linux-headers-${KERNEL_VERSION}
+
+1. Attach VBboxGuestAdditions.ISO
+1. Run
+
+    cd /media/VBOXADDITIONS_X.X.XX/
+    sh sh VBoxLinuxAdditions.run
+    
+1. Load common dev environment from shared_folder.
+1. Remove `zfs` and `virtualbox` from `./scripts/scripts-ex.lst`.
+1. Build new ISO: `./cld.sh work http://localhost/aptly-repo/jessie-main`
+
 # JWM startup script
     JWM_START_SCRIPT=jwmrc-startup-alsa.sh
     yes | cp -av "${JWM_START_SCRIPT}" "${GV_CLD_ROOT_DIR}"
