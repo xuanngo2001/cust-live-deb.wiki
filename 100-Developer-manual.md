@@ -67,26 +67,39 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
 
 Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux
 
+## Debug installation script
+
+in-chroot /media/imdb/chroot
+cd /etc/apt/
+cp sources.list.tmp sources.list
+apt-get update
+~/scripts $ ./load-global-vars-funcs.sh
+remove failed installed packages.
+On another terminal, open your script and edit /media/imdb/chroot/root/scripts/repository>
+
+
 # How to upgrade kernel
-1. Add `zfs` and `virtualbox` in `./scripts/scripts-ex.lst`.
-1. Run ./cld.sh work http://localhost/aptly-repo/jessie-main
-1. Boot virtual machine with ISO created.
-1. Run
 
-    apt-get update
+1. Ensure `./cld-mkiso.sh "${SYSTEM}" "${CHROOT_DIR}" ignore` is in `cld.sh`. To forgo the following error:
 
-    KERNEL_VERSION=$(dpkg-query -W -f='${binary:Package}\n' linux-image-* | head -n 1 | sed 's/linux-image-//')
-    apt-get -y --force-yes install dkms libc6-dev build-essential module-assistant linux-headers-${KERNEL_VERSION}
+      libkmod: ERROR ../libkmod/libkmod.c:557 kmod_search_moddep: could not open moddep file '/lib/modules/4.6.0-0.bpo.1-amd64/modules.dep.bin'
+      modinfo: ERROR: Module alias vboxguest not found.
+            
+1. Run `./cld.sh work http://localhost/aptly-repo/jessie-main`. The log for zfs and virtualbox will show error when trying to fetch for the version but that is fine.
+1. Load the new ISO.
+1. Re-run `./cld.sh work http://localhost/aptly-repo/jessie-main`. The log for zfs and virtualbox should not show any error. The versions should be displayed.
 
-1. Attach VBboxGuestAdditions.ISO
-1. Run
 
-    cd /media/VBOXADDITIONS_X.X.XX/
-    sh sh VBoxLinuxAdditions.run
-    
-1. Load common dev environment from shared_folder.
-1. Remove `zfs` and `virtualbox` from `./scripts/scripts-ex.lst`.
-1. Build new ISO: `./cld.sh work http://localhost/aptly-repo/jessie-main`
+
+==========================
+
+update-initramfs -u
+dpkg-reconfigure linux-image-3.2.0-2-686-pae  =>https://kernel-handbook.alioth.debian.org/ch-initramfs.html
+
+
+* When using `update-initramfs`, specify the kernel version because the script use `uname -r` which is wrong if you upgrade from old to new kernel.
+* Use `update-initramfs` instead of `mkinitramfs`. `update-initramfs` does distro house keep for you.
+
 
 # JWM startup script
     JWM_START_SCRIPT=jwmrc-startup-alsa.sh
