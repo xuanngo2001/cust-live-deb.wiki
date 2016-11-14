@@ -471,20 +471,25 @@
 <li><a href="#scripts-to-exclude"><span class="toc-section-number">2.3</span> Scripts to exclude</a></li>
 <li><a href="#sources.list"><span class="toc-section-number">2.4</span> Sources.list</a></li>
 <li><a href="#application-association-with-file-extension"><span class="toc-section-number">2.5</span> Application association with file extension</a></li>
+<li><a href="#debug-installation-script"><span class="toc-section-number">2.6</span> Debug installation script</a></li>
 </ul></li>
-<li><a href="#jwm-startup-script"><span class="toc-section-number">3</span> JWM startup script</a></li>
-<li><a href="#jwm-menu"><span class="toc-section-number">4</span> JWM menu</a></li>
-<li><a href="#help"><span class="toc-section-number">5</span> Help</a><ul>
-<li><a href="#get-version-of-zfs"><span class="toc-section-number">5.1</span> Get version of zfs</a></li>
-<li><a href="#manually-test-the-installation-script-within-chroot-environment"><span class="toc-section-number">5.2</span> Manually test the installation script within chroot environment</a></li>
-<li><a href="#find-keyboard-key-you-can-map-in-.jwmrc"><span class="toc-section-number">5.3</span> Find keyboard key you can map in .jwmrc</a></li>
-<li><a href="#debian-default-jwm-menu"><span class="toc-section-number">5.4</span> Debian default JWM menu</a></li>
-<li><a href="#preseed-debian-package-answers"><span class="toc-section-number">5.5</span> Preseed Debian package answers</a></li>
-<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">5.6</span> hostname: Name or service not known</a></li>
-<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">5.7</span> Disable debconf user interface</a></li>
-<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">5.8</span> Debug debconf user interface</a></li>
-<li><a href="#debian-apt"><span class="toc-section-number">5.9</span> Debian APT</a></li>
-<li><a href="#dump"><span class="toc-section-number">5.10</span> Dump</a></li>
+<li><a href="#how-to-upgrade-kernel"><span class="toc-section-number">3</span> How to upgrade kernel</a></li>
+<li><a href="#jwm-startup-script"><span class="toc-section-number">4</span> JWM startup script</a></li>
+<li><a href="#jwm-menu"><span class="toc-section-number">5</span> JWM menu</a><ul>
+<li><a href="#add-icon-in-jwm-menu"><span class="toc-section-number">5.1</span> Add icon in JWM menu</a></li>
+</ul></li>
+<li><a href="#help"><span class="toc-section-number">6</span> Help</a><ul>
+<li><a href="#list-of-fonts"><span class="toc-section-number">6.1</span> List of fonts</a></li>
+<li><a href="#get-version-of-zfs"><span class="toc-section-number">6.2</span> Get version of zfs</a></li>
+<li><a href="#manually-test-the-installation-script-within-chroot-environment"><span class="toc-section-number">6.3</span> Manually test the installation script within chroot environment</a></li>
+<li><a href="#find-keyboard-key-you-can-map-in-.jwmrc"><span class="toc-section-number">6.4</span> Find keyboard key you can map in .jwmrc</a></li>
+<li><a href="#debian-default-jwm-menu"><span class="toc-section-number">6.5</span> Debian default JWM menu</a></li>
+<li><a href="#preseed-debian-package-answers"><span class="toc-section-number">6.6</span> Preseed Debian package answers</a></li>
+<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">6.7</span> hostname: Name or service not known</a></li>
+<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">6.8</span> Disable debconf user interface</a></li>
+<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">6.9</span> Debug debconf user interface</a></li>
+<li><a href="#debian-apt"><span class="toc-section-number">6.10</span> Debian APT</a></li>
+<li><a href="#dump"><span class="toc-section-number">6.11</span> Dump</a></li>
 </ul></li>
 </ul>
 </div>
@@ -564,15 +569,36 @@ text/plain=SciTE.desktop</code></pre></li>
 </ol>
 <p>Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux</p>
 </div>
+<div id="debug-installation-script" class="section level2">
+<h2><span class="header-section-number">2.6</span> Debug installation script</h2>
+<p>in-chroot /media/imdb/chroot cd /etc/apt/ cp sources.list.tmp sources.list apt-get update ~/scripts $ ./load-global-vars-funcs.sh remove failed installed packages. On another terminal, open your script and edit /media/imdb/chroot/root/scripts/repository&gt;</p>
+</div>
+</div>
+<div id="how-to-upgrade-kernel" class="section level1">
+<h1><span class="header-section-number">3</span> How to upgrade kernel</h1>
+<ol style="list-style-type: decimal">
+<li><p>Ensure <code>./cld-mkiso.sh &quot;${SYSTEM}&quot; &quot;${CHROOT_DIR}&quot; ignore</code> is in <code>cld.sh</code>. To forgo the following error:</p>
+<p>libkmod: ERROR ../libkmod/libkmod.c:557 kmod_search_moddep: could not open moddep file '/lib/modules/4.6.0-0.bpo.1-amd64/modules.dep.bin' modinfo: ERROR: Module alias vboxguest not found.</p></li>
+<li>Run <code>./cld.sh work http://localhost/aptly-repo/jessie-main</code>. The log for zfs and virtualbox will show error when trying to fetch for the version but that is fine.</li>
+<li>Load the new ISO.</li>
+<li><p>Re-run <code>./cld.sh work http://localhost/aptly-repo/jessie-main</code>. The log for zfs and virtualbox should not show any error. The versions should be displayed.</p></li>
+</ol>
+<p>==========================</p>
+<p>update-initramfs -u dpkg-reconfigure linux-image-3.2.0-2-686-pae =&gt;https://kernel-handbook.alioth.debian.org/ch-initramfs.html</p>
+<ul>
+<li>When using <code>update-initramfs</code>, specify the kernel version because the script use <code>uname -r</code> which is wrong if you upgrade from old to new kernel.</li>
+<li>Use <code>update-initramfs</code> instead of <code>mkinitramfs</code>. <code>update-initramfs</code> does distro house keep for you.</li>
+</ul>
 </div>
 <div id="jwm-startup-script" class="section level1">
-<h1><span class="header-section-number">3</span> JWM startup script</h1>
+<h1><span class="header-section-number">4</span> JWM startup script</h1>
 <pre><code>JWM_START_SCRIPT=jwmrc-startup-alsa.sh
 yes | cp -av &quot;${JWM_START_SCRIPT}&quot; &quot;${GV_CLD_ROOT_DIR}&quot;
 echo &quot;${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&amp;&quot; &gt;&gt; &quot;${GV_CLD_ROOT_DIR}/jwmrc-startup.sh&quot;</code></pre>
 </div>
 <div id="jwm-menu" class="section level1">
-<h1><span class="header-section-number">4</span> JWM menu</h1>
+<h1><span class="header-section-number">5</span> JWM menu</h1>
+<p>Check https://specifications.freedesktop.org/menu-spec/latest/apa.html</p>
 <pre><code>Terminal
 --------
 Miscellaneous applications
@@ -582,18 +608,35 @@ Administration applications
 Debian: Debian generated menu
 --------
 Shutdown</code></pre>
+<p>Icon per application can found in it menu definition file located at <code>/usr/share/menu</code>.</p>
+<div id="add-icon-in-jwm-menu" class="section level2">
+<h2><span class="header-section-number">5.1</span> Add icon in JWM menu</h2>
+<p>Use <code>inst-std-accessories-scite</code> as reference.</p>
+<ol style="list-style-type: decimal">
+<li>Find menu file in <code>/usr/share/menu/</code></li>
+<li>Copy jwmrc-menus-acc-scite.xml to jwmrc-menus-<category>-<packagename>.xml</li>
+<li>Edit jwmrc-menus-<category>-<packagename>.xml with info found in menu file.</li>
+<li><p>Edit install script.</p>
+<h1><span class="header-section-number">5.1</span> Insert Blender 3D menu in Graphics</h1>
+<p>sed -i &quot;/Graphics&quot;&gt;/ r jwmrc-menus-graphics-blender.xml&quot; &quot;${GV_CLD_ROOT_DIR}/jwmrc-menus.xml&quot;</p></li>
+</ol>
+</div>
 </div>
 <div id="help" class="section level1">
-<h1><span class="header-section-number">5</span> Help</h1>
+<h1><span class="header-section-number">6</span> Help</h1>
+<div id="list-of-fonts" class="section level2">
+<h2><span class="header-section-number">6.1</span> List of fonts</h2>
+<pre><code>fc-list</code></pre>
+</div>
 <div id="get-version-of-zfs" class="section level2">
-<h2><span class="header-section-number">5.1</span> Get version of zfs</h2>
+<h2><span class="header-section-number">6.2</span> Get version of zfs</h2>
 <pre><code>dkms status
 # OR
 ZFS_VERSION=$(modinfo zfs | grep ^version | tr -s &#39; &#39;)
 echo ${ZFS_VERSION}</code></pre>
 </div>
 <div id="manually-test-the-installation-script-within-chroot-environment" class="section level2">
-<h2><span class="header-section-number">5.2</span> Manually test the installation script within chroot environment</h2>
+<h2><span class="header-section-number">6.3</span> Manually test the installation script within chroot environment</h2>
 <pre><code>./in-chroot.sh
 apt-get update
 cd /root/scripts/
@@ -602,7 +645,7 @@ source load-global-vars-funcs.sh
 ./YOUR_SCRIPT.sh</code></pre>
 </div>
 <div id="find-keyboard-key-you-can-map-in-.jwmrc" class="section level2">
-<h2><span class="header-section-number">5.3</span> Find keyboard key you can map in .jwmrc</h2>
+<h2><span class="header-section-number">6.4</span> Find keyboard key you can map in .jwmrc</h2>
 <pre><code>~&gt;xmodmap -pke | grep -iE &#39;escape|return&#39;
 keycode   9 = Escape NoSymbol Escape
 keycode  36 = Return NoSymbol Return</code></pre>
@@ -613,11 +656,11 @@ keycode  36 = Return NoSymbol Return</code></pre>
 ...</code></pre>
 </div>
 <div id="debian-default-jwm-menu" class="section level2">
-<h2><span class="header-section-number">5.4</span> Debian default JWM menu</h2>
+<h2><span class="header-section-number">6.5</span> Debian default JWM menu</h2>
 <p>The default Debian JWM menu is located at <code>/etc/jwm/debian-menu</code>. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.</p>
 </div>
 <div id="preseed-debian-package-answers" class="section level2">
-<h2><span class="header-section-number">5.5</span> Preseed Debian package answers</h2>
+<h2><span class="header-section-number">6.6</span> Preseed Debian package answers</h2>
 <ol style="list-style-type: decimal">
 <li>Install the package and answer all the question manually.</li>
 <li>Get the answers by running <code>debconf-get-selections | grep &quot;YOUR_PACKAGE_NAME &gt; YOUR_ANSWERS.seed&quot;</code>. Note: Answers are not always good.</li>
@@ -627,29 +670,29 @@ keycode  36 = Return NoSymbol Return</code></pre>
 <p>https://wiki.debian.org/Multistrap/Environment</p>
 </div>
 <div id="hostname-name-or-service-not-known" class="section level2">
-<h2><span class="header-section-number">5.6</span> hostname: Name or service not known</h2>
+<h2><span class="header-section-number">6.7</span> hostname: Name or service not known</h2>
 <pre><code>hostname --fqdn</code></pre>
 </div>
 <div id="disable-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">5.7</span> Disable debconf user interface</h2>
+<h2><span class="header-section-number">6.8</span> Disable debconf user interface</h2>
 <p>Don't use the following command line to disable debconf user interface:</p>
 <pre><code>export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true</code></pre>
 <p>If your preseed file answer all questions, then the user interface shouldn't pop up.</p>
 </div>
 <div id="debug-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">5.8</span> Debug debconf user interface</h2>
+<h2><span class="header-section-number">6.9</span> Debug debconf user interface</h2>
 <pre><code># List all questions and debug information on the command prompt.
 export DEBCONF_DEBUG=developer
 
 # Press Alt-F4 to switch from the debconf user interface to the command prompt. </code></pre>
 </div>
 <div id="debian-apt" class="section level2">
-<h2><span class="header-section-number">5.9</span> Debian APT</h2>
+<h2><span class="header-section-number">6.10</span> Debian APT</h2>
 <pre><code># Check available package versions
 apt-cache policy &lt;package&gt;</code></pre>
 </div>
 <div id="dump" class="section level2">
-<h2><span class="header-section-number">5.10</span> Dump</h2>
+<h2><span class="header-section-number">6.11</span> Dump</h2>
 <pre><code># Set root password to empty string.
 echo &quot;
 USE mysql;

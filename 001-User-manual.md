@@ -287,3 +287,11 @@ For more details, see http://unix.stackexchange.com/a/78782
     
     netstat -tnlp
     # Reference: http://unix.stackexchange.com/a/108886
+    
+## Use keyboard to move mouse
+Reference: https://en.wikipedia.org/wiki/Mouse_keys
+
+1. Run `setxkbmap -option keypad:pointerkeys`.
+1. Press `Left Shift`+`NumLock`.
+1. Press on numpad keys to move the mouse.
+    

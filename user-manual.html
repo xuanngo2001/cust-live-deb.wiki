@@ -706,6 +706,16 @@ cld-persistence.sh 2048
 cp persistence /path/to/some_partition/
 
 # Reboot for the persistence process to take effect.</code></pre>
+<p>You will know that persistence is working when you executed <code>df</code> and see something like the followings:</p>
+<pre><code>Filesystem      Size  Used Avail Use% Mounted on
+udev             10M     0   10M   0% /dev
+tmpfs           603M  8.1M  595M   2% /run
+/dev/shm        891M  849M   43M  96% /lib/live/mount/medium
+/dev/loop0      816M  816M     0 100% /lib/live/mount/rootfs/filesystem.squashfs
+tmpfs           1.5G     0  1.5G   0% /lib/live/mount/overlay
+/dev/sdb        2.4G  335M  2.0G  15% /lib/live/mount/persistence/sdb
+/dev/loop1      2.0G  285M  1.6G  16% /lib/live/mount/persistence/loop1</code></pre>
+<p>Note: Sometime, persistence image file is not recognized by <code>Cust-Live-Deb</code> due to bad format of your partition. You can remedy by reformatting: <code>mkfs.ext4 /dev/sdX</code>(Use different command for different filesystem).</p>
 <div id="disable-persistence" class="section level2">
 <h2><span class="header-section-number">3.1</span> Disable persistence</h2>
 <ul>
@@ -737,22 +747,15 @@ ll /dev/disk/by-id/</code></pre>
 <h2><span class="header-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</h2>
 <ol style="list-style-type: decimal">
 <li>Enable persistence and persistence file is big enough.</li>
-<li><code>apt-get -y --force-yes dist-upgrade</code></li>
+<li><p>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</p>
+<h1><span class="header-section-number">5.1</span> Ensure you have enough space(i.e memory):</h1>
+<h1><span class="header-section-number">5.1</span> packages download and extraction, creation of new image.</h1>
+<p>apt-get update apt-get -y --force-yes install aufs-tools # Dist-upgrade will fail. apt-get -y --force-yes dist-upgrade</p>
+<h1><span class="header-section-number">5.1</span> Force initramfs update.</h1>
+<p>/usr/sbin/update-initramfs -u -t</p>
+<h1><span class="header-section-number">5.1</span> Dist-upgrade again.</h1>
+<p>apt-get -y --force-yes dist-upgrade</p></li>
 </ol>
-<p>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</p>
-<pre><code># Ensure you have enough space(i.e memory): 
-#   packages download and extraction, creation of new image.
-
-apt-get update
-apt-get -y --force-yes install aufs-tools
-# Dist-upgrade will fail.
-apt-get -y --force-yes dist-upgrade
-
-# Force initramfs update.
-/usr/sbin/update-initramfs.orig.initramfs-tools -u -t 
-
-# Dist-upgrade again.
-apt-get -y --force-yes dist-upgrade</code></pre>
 </div>
 </div>
 <div id="help" class="section level1">
