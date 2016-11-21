@@ -173,7 +173,7 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 1. Enable persistence and persistence file is big enough.
 1. http://forums.debian.net/viewtopic.php?f=5&t=106563:
 
-    
+```    
     # Ensure you have enough space(i.e memory): 
     #   packages download and extraction, creation of new image.
 
@@ -187,7 +187,7 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 
     # Dist-upgrade again.
     apt-get -y --force-yes dist-upgrade
-
+``` 
 
 # Help
 
