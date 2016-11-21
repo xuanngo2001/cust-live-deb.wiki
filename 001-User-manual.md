@@ -299,3 +299,4 @@ Reference: https://en.wikipedia.org/wiki/Mouse_keys
 ## Find and play video/music
 
     mpv $(ilocate 2016 | igrep funky | igrep music | sort)
+    mpv -playlist <(ilocate 2016 | igrep funky | igrep music | sort)
