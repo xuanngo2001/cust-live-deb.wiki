@@ -295,3 +295,7 @@ Reference: https://en.wikipedia.org/wiki/Mouse_keys
 1. Press `Left Shift`+`NumLock`.
 1. Press on numpad keys to move the mouse.
     
+    
+## Find and play video/music
+
+    mpv $(ilocate 2016 | igrep funky | igrep music | sort)
