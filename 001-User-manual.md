@@ -300,3 +300,5 @@ Reference: https://en.wikipedia.org/wiki/Mouse_keys
 
     mpv $(ilocate 2016 | igrep funky | igrep music | sort)
     mpv -playlist <(ilocate 2016 | igrep funky | igrep music | sort)
+    
+Reference: http://thinkmoult.com/tech-tip-2-mplayer-play-music-recursively-in-a-directory/
