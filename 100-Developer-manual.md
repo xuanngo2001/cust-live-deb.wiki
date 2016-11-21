@@ -67,6 +67,12 @@ The `mimeinfo.cache` is basically a raw reverse cache for the `.desktop` informa
 
 Register your own extension: http://stackoverflow.com/questions/30931/register-file-extensions-mime-types-in-linux
 
+## Preseed configuration values
+
+1. Manually configure interactively first.
+1. Get the configuration values: `debconf-get-selections | grep "zfs" > zfs-dkms.seed`
+1. Feed the configuration values in your install script: `debconf-set-selections -v zfs-dkms.seed`
+
 ## Debug installation script
 
 in-chroot /media/imdb/chroot
