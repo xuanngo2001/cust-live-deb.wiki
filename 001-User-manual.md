@@ -34,12 +34,8 @@ title: User manual - Standard system
     * Menu path: **Menu->Network->WICD**
 
 * Hard drive management:
-    * Application: `gparted`
-    * Menu path: **Menu->Administration->GNOME partition editor**
-
-* Mount partitions:
-    * Application: `disk-manager`
-    * Menu path: **Menu->Administration->Disk Manager**
+    * Application: `gnome-disks`
+    * Menu path: **Menu->Administration->Gnome Disk Utility**
 
 * Run applications on startup:
     * Add your scripts in `/root/jwmrc-startup.sh` if you want them to run **after** JWM window manager.
@@ -71,6 +67,15 @@ title: User manual - Standard system
 | mupdf     | PDF viewer         | mupdf pdf_file.pdf      |
 | feh-ss.sh | Photo slideshow    | feh-ss.sh filelist.txt  |
 
+## Useful commands
+```
+# Count lines
+ls -1 * | wc  -l
+
+# Find and delete
+
+# xargs -p
+```
 
 ## Hot keys
 
