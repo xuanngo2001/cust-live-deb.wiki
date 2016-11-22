@@ -34,8 +34,8 @@ title: User manual - Standard system
     * Menu path: **Menu->Network->WICD**
 
 * Hard drive management:
-    * Application: `gparted`
-    * Menu path: **Menu->Administration->GNOME partition editor**
+    * Application: `gnome-disks`
+    * Menu path: **Menu->Administration->Gnome Disk Utility**
 
 * Mount partitions:
     * Application: `disk-manager`
