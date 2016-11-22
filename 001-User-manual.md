@@ -75,6 +75,9 @@ ls -1 * | wc  -l
 # Find and delete
 
 # xargs -p
+
+# List partitions and size
+lsblk /dev/sdX
 ```
 
 ## Hot keys
