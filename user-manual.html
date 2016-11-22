@@ -492,6 +492,8 @@
 <li><a href="#use-uuid-in-fstab"><span class="toc-section-number">6.6</span> Use UUID in fstab</a></li>
 <li><a href="#character-encodings"><span class="toc-section-number">6.7</span> Character encodings</a></li>
 <li><a href="#port-numbers-opened"><span class="toc-section-number">6.8</span> Port numbers opened</a></li>
+<li><a href="#use-keyboard-to-move-mouse"><span class="toc-section-number">6.9</span> Use keyboard to move mouse</a></li>
+<li><a href="#find-and-play-videomusic"><span class="toc-section-number">6.10</span> Find and play video/music</a></li>
 </ul></li>
 </ul>
 </div>
@@ -747,15 +749,21 @@ ll /dev/disk/by-id/</code></pre>
 <h2><span class="header-section-number">5.1</span> Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).</h2>
 <ol style="list-style-type: decimal">
 <li>Enable persistence and persistence file is big enough.</li>
-<li><p>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563</p>
-<h1><span class="header-section-number">5.1</span> Ensure you have enough space(i.e memory):</h1>
-<h1><span class="header-section-number">5.1</span> packages download and extraction, creation of new image.</h1>
-<p>apt-get update apt-get -y --force-yes install aufs-tools # Dist-upgrade will fail. apt-get -y --force-yes dist-upgrade</p>
-<h1><span class="header-section-number">5.1</span> Force initramfs update.</h1>
-<p>/usr/sbin/update-initramfs -u -t</p>
-<h1><span class="header-section-number">5.1</span> Dist-upgrade again.</h1>
-<p>apt-get -y --force-yes dist-upgrade</p></li>
+<li>http://forums.debian.net/viewtopic.php?f=5&amp;t=106563:</li>
 </ol>
+<pre><code>    # Ensure you have enough space(i.e memory): 
+    #   packages download and extraction, creation of new image.
+
+    apt-get update
+    apt-get -y --force-yes install aufs-tools
+    # Dist-upgrade will fail.
+    apt-get -y --force-yes dist-upgrade
+    
+    # Force initramfs update.
+    /usr/sbin/update-initramfs -u -t 
+
+    # Dist-upgrade again.
+    apt-get -y --force-yes dist-upgrade</code></pre>
 </div>
 </div>
 <div id="help" class="section level1">
@@ -857,6 +865,21 @@ iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8</co
 <h2><span class="header-section-number">6.8</span> Port numbers opened</h2>
 <pre><code>netstat -tnlp
 # Reference: http://unix.stackexchange.com/a/108886</code></pre>
+</div>
+<div id="use-keyboard-to-move-mouse" class="section level2">
+<h2><span class="header-section-number">6.9</span> Use keyboard to move mouse</h2>
+<p>Reference: https://en.wikipedia.org/wiki/Mouse_keys</p>
+<ol style="list-style-type: decimal">
+<li>Run <code>setxkbmap -option keypad:pointerkeys</code>.</li>
+<li>Press <code>Left Shift</code>+<code>NumLock</code>.</li>
+<li>Press on numpad keys to move the mouse.</li>
+</ol>
+</div>
+<div id="find-and-play-videomusic" class="section level2">
+<h2><span class="header-section-number">6.10</span> Find and play video/music</h2>
+<pre><code>mpv $(ilocate 2016 | igrep funky | igrep music | sort)
+mpv -playlist &lt;(ilocate 2016 | igrep funky | igrep music | sort)</code></pre>
+<p>Reference: http://thinkmoult.com/tech-tip-2-mplayer-play-music-recursively-in-a-directory/</p>
 </div>
 </div>
 </body>
