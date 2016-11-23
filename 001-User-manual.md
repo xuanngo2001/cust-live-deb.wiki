@@ -78,7 +78,7 @@ title: User manual - Standard system
 
     # List partitions and size
     lsblk /dev/sdX
-
+    
 
 ## Hot keys
 
