@@ -468,11 +468,12 @@
 <li><a href="#applications"><span class="toc-section-number">2</span> Applications</a><ul>
 <li><a href="#application-on-the-menu"><span class="toc-section-number">2.1</span> Application on the Menu</a></li>
 <li><a href="#command-line-applications"><span class="toc-section-number">2.2</span> Command line applications</a></li>
-<li><a href="#hot-keys"><span class="toc-section-number">2.3</span> Hot keys</a><ul>
-<li><a href="#main-operations"><span class="toc-section-number">2.3.1</span> Main operations</a></li>
-<li><a href="#operations-on-window"><span class="toc-section-number">2.3.2</span> Operations on window</a></li>
+<li><a href="#useful-commands"><span class="toc-section-number">2.3</span> Useful commands</a></li>
+<li><a href="#hot-keys"><span class="toc-section-number">2.4</span> Hot keys</a><ul>
+<li><a href="#main-operations"><span class="toc-section-number">2.4.1</span> Main operations</a></li>
+<li><a href="#operations-on-window"><span class="toc-section-number">2.4.2</span> Operations on window</a></li>
 </ul></li>
-<li><a href="#install-new-applications"><span class="toc-section-number">2.4</span> Install new applications</a></li>
+<li><a href="#install-new-applications"><span class="toc-section-number">2.5</span> Install new applications</a></li>
 </ul></li>
 <li><a href="#persistence"><span class="toc-section-number">3</span> Persistence</a><ul>
 <li><a href="#disable-persistence"><span class="toc-section-number">3.1</span> Disable persistence</a></li>
@@ -539,13 +540,8 @@
 </ul></li>
 <li>Hard drive management:
 <ul>
-<li>Application: <code>gparted</code></li>
-<li>Menu path: <strong>Menu-&gt;Administration-&gt;GNOME partition editor</strong></li>
-</ul></li>
-<li>Mount partitions:
-<ul>
-<li>Application: <code>disk-manager</code></li>
-<li>Menu path: <strong>Menu-&gt;Administration-&gt;Disk Manager</strong></li>
+<li>Application: <code>gnome-disks</code></li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Gnome Disk Utility</strong></li>
 </ul></li>
 <li>Run applications on startup:
 <ul>
@@ -644,10 +640,19 @@
 </tbody>
 </table>
 </div>
+<div id="useful-commands" class="section level2">
+<h2><span class="header-section-number">2.3</span> Useful commands</h2>
+<pre><code># Count lines
+ls -1 * | wc  -l
+
+# Find and delete
+
+# xargs -p</code></pre>
+</div>
 <div id="hot-keys" class="section level2">
-<h2><span class="header-section-number">2.3</span> Hot keys</h2>
+<h2><span class="header-section-number">2.4</span> Hot keys</h2>
 <div id="main-operations" class="section level3">
-<h3><span class="header-section-number">2.3.1</span> Main operations</h3>
+<h3><span class="header-section-number">2.4.1</span> Main operations</h3>
 <ul>
 <li><code>Alt + Ctrl + Del</code>: Reboot.</li>
 <li><code>Alt + Tab</code>: Switch focus to the next application.</li>
@@ -657,7 +662,7 @@
 </ul>
 </div>
 <div id="operations-on-window" class="section level3">
-<h3><span class="header-section-number">2.3.2</span> Operations on window</h3>
+<h3><span class="header-section-number">2.4.2</span> Operations on window</h3>
 <ul>
 <li><code>Alt + F4</code>: Close current application.</li>
 <li><code>Alt + F2</code>: Open the menu of the current application.</li>
@@ -668,7 +673,7 @@
 <li><code>Ctrl + Alt + Down</code> : Maximize active window to the bottom half section of the screen.</li>
 </ul>
 <div id="move-active-window" class="section level4">
-<h4><span class="header-section-number">2.3.2.1</span> Move active window</h4>
+<h4><span class="header-section-number">2.4.2.1</span> Move active window</h4>
 <pre><code>Screen section layout
 +-----------+
 | 7 | 8 | 9 |
@@ -692,7 +697,7 @@
 </div>
 </div>
 <div id="install-new-applications" class="section level2">
-<h2><span class="header-section-number">2.4</span> Install new applications</h2>
+<h2><span class="header-section-number">2.5</span> Install new applications</h2>
 <p><code>Cust-Live-Deb</code> is a Debian system. <a href="https://www.debian.org/distrib/packages">Therefore, all softwares available for Debian can be installed</a>.</p>
 <pre><code>apt-get update
 apt-get install PACKAGE_NAME</code></pre>

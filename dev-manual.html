@@ -626,8 +626,8 @@ Shutdown</code></pre>
 <li>Copy jwmrc-menus-acc-scite.xml to jwmrc-menus-<category>-<packagename>.xml</li>
 <li>Edit jwmrc-menus-<category>-<packagename>.xml with info found in menu file.</li>
 <li><p>Edit install script. E.g.:</p>
-<h1><span class="header-section-number">5.1</span> Insert Blender 3D menu in Graphics</h1>
-<p>sed -i &quot;/Graphics&quot;&gt;/ r jwmrc-menus-graphics-blender.xml&quot; &quot;${GV_CLD_ROOT_DIR}/jwmrc-menus.xml&quot;</p></li>
+<pre><code># Insert Blender 3D menu in Graphics
+sed -i &quot;/Graphics\&quot;&gt;/ r jwmrc-menus-graphics-blender.xml&quot; &quot;${GV_CLD_ROOT_DIR}/jwmrc-menus.xml&quot;</code></pre></li>
 </ol>
 </div>
 </div>
