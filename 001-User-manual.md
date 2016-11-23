@@ -77,7 +77,7 @@ title: User manual - Standard system
     # xargs -p
 
     # List partitions and size
-    lsblk /dev/sdX    
+    lsblk /dev/sdX
 
 
 ## Hot keys
