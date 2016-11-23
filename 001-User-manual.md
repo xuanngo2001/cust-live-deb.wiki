@@ -76,9 +76,17 @@ title: User manual - Standard system
     
     # xargs -p
 
+<<<<<<< HEAD
     # List partitions and size
     lsblk /dev/sdX
     
+=======
+# xargs -p
+
+# List partitions and size
+lsblk /dev/sdX
+```
+>>>>>>> refs/remotes/origin/master
 
 ## Hot keys
 
