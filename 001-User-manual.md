@@ -68,14 +68,14 @@ title: User manual - Standard system
 | feh-ss.sh | Photo slideshow    | feh-ss.sh filelist.txt  |
 
 ## Useful commands
-```
-# Count lines
-ls -1 * | wc  -l
 
-# Find and delete
+    # Count lines
+    ls -1 * | wc  -l
+    
+    # Find and delete
+    
+    # xargs -p
 
-# xargs -p
-```
 
 ## Hot keys
 
