@@ -288,3 +288,15 @@ Reference: https://en.wikipedia.org/wiki/Mouse_keys
     mpv -playlist <(ilocate 2016 | igrep funky | igrep music | sort)
     
 Reference: http://thinkmoult.com/tech-tip-2-mplayer-play-music-recursively-in-a-directory/
+
+## Boot logs
+https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
+    
+    # Display logs from the current boot.
+    journalctl -b
+    
+    # Display boot errors.
+    journalctl -p err -b
+
+    # Display all without paging.
+    journalclt --no-pager
