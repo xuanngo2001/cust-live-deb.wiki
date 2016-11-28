@@ -175,28 +175,6 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 
 
 
-# Limitations
-## Can't upgrade kernel(not yet): I: update-initramfs is disabled (live system is running on read-only media).
-
-1. Enable persistence and persistence file is big enough.
-1. http://forums.debian.net/viewtopic.php?f=5&t=106563:
-
-```    
-    # Ensure you have enough space(i.e memory): 
-    #   packages download and extraction, creation of new image.
-
-    apt-get update
-    apt-get -y --force-yes install aufs-tools
-    # Dist-upgrade will fail.
-    apt-get -y --force-yes dist-upgrade
-    
-    # Force initramfs update.
-    /usr/sbin/update-initramfs -u -t 
-
-    # Dist-upgrade again.
-    apt-get -y --force-yes dist-upgrade
-``` 
-
 # Help
 
 ## Access files of your smartphones that use Media Transfer Protocol (MTP)
