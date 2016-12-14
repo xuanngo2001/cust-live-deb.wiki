@@ -182,7 +182,10 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
     
     feh --bg-scale /path/to/your/image/background.jpg
 
-
+## Set keyboard
+    # Set keymap to English
+    setxkbmap en
+    
 ## Access files of your smartphones that use Media Transfer Protocol (MTP)
 
     # Connect your smartphone.
