@@ -251,9 +251,9 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 1. Change device path to UUID in fstab as follows:
 
 
-      # Change: /dev/sdb1 /media/critical ext4  defaults  0 0
-      #  to
-      UUID="81917b82-6a0f-4493-a657-6a0aa127bf41" /media/critical ext4  defaults  0 0
+        # Change: /dev/sdb1 /media/critical ext4  defaults  0 0
+        #  to
+        UUID="81917b82-6a0f-4493-a657-6a0aa127bf41" /media/critical ext4  defaults  0 0
 
 ## Character encodings
 `more`, `cat`, `less`, `grep`, etc commands don't display the characters correctly(e.g. accents).
