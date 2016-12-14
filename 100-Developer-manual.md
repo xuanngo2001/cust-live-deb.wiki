@@ -88,8 +88,8 @@ On another terminal, open your script and edit /media/imdb/chroot/root/scripts/r
 
 1. Ensure `./cld-mkiso.sh "${SYSTEM}" "${CHROOT_DIR}" ignore` is in `cld.sh`. To forgo the following error:
 
-          libkmod: ERROR ../libkmod/libkmod.c:557 kmod_search_moddep: could not open moddep file '/lib/modules/4.6.0-0.bpo.1-amd64/modules.dep.bin'
-          modinfo: ERROR: Module alias vboxguest not found.
+        libkmod: ERROR ../libkmod/libkmod.c:557 kmod_search_moddep: could not open moddep file '/lib/modules/4.6.0-0.bpo.1-amd64/modules.dep.bin'
+        modinfo: ERROR: Module alias vboxguest not found.
             
 1. Run `./cld.sh work http://localhost/aptly-repo/jessie-main`. The log for zfs and virtualbox will show error when trying to fetch for the version but that is fine.
 1. Load the new ISO.
