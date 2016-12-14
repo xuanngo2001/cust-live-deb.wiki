@@ -129,6 +129,8 @@ Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
 Icon per application can found in it menu definition file located at `/usr/share/menu`.
 
 ## Add icon in JWM menu
+Size of icons should be 32x32.
+
 Use `inst-std-accessories-scite` as reference.
 
 1. Find menu file in `/usr/share/menu/`
@@ -138,6 +140,13 @@ Use `inst-std-accessories-scite` as reference.
 
         # Insert Blender 3D menu in Graphics
         sed -i "/Graphics\">/ r jwmrc-menus-graphics-blender.xml" "${GV_CLD_ROOT_DIR}/jwmrc-menus.xml"
+
+
+Paths where you can find more icons:
+    
+    /usr/share/icons/
+    /usr/share/pixmaps/
+    
 
 # Help
 ## List of fonts
