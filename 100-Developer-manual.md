@@ -141,7 +141,13 @@ Use `inst-std-accessories-scite` as reference.
 
 # Help
 ## List of fonts
+https://wiki.debian.org/Fonts
+
+    # List all fonts available.
     fc-list
+    
+    
+    
 ## Get version of zfs
     dkms status
     # OR
