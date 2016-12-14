@@ -658,6 +658,7 @@ lsblk /dev/sdX</code></pre>
 <li><code>Alt + Ctrl + Del</code>: Reboot.</li>
 <li><code>Alt + Tab</code>: Switch focus to the next application.</li>
 <li><code>Alt + #</code>: Switch desktop. # is a number between 1 and 4.</li>
+<li><code>Alt + -&gt;</code>: Switch desktop.</li>
 <li><code>⌘ + d</code>: Minimize all applications.</li>
 <li><code>⌘ + Esc</code>: Open main menu.</li>
 </ul>
@@ -826,9 +827,9 @@ date -u</code></pre>
 <ol style="list-style-type: decimal">
 <li>Find UUID of your hard drive by running <code>blkid</code>.</li>
 <li><p>Change device path to UUID in fstab as follows:</p>
-<h1><span class="header-section-number">5.6</span> Change: /dev/sdb1 /media/critical ext4 defaults 0 0</h1>
-<h1><span class="header-section-number">5.6</span> to</h1>
-<p>UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4 defaults 0 0</p></li>
+<pre><code># Change: /dev/sdb1 /media/critical ext4  defaults  0 0
+#  to
+UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4  defaults  0 0</code></pre></li>
 </ol>
 </div>
 <div id="character-encodings" class="section level2">
