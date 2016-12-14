@@ -178,6 +178,11 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 
 # Help
 
+## Set desktop background / wallpaper
+    
+    feh --bg-scale /path/to/your/image/background.jpg
+
+
 ## Access files of your smartphones that use Media Transfer Protocol (MTP)
 
     # Connect your smartphone.
