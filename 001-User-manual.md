@@ -174,7 +174,16 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
     # List USB key device available.
     ll /dev/disk/by-id/
 
-
+# Cust-Live-Deb hangs
+## Memory is max out
+When you got the following symptoms, check your memory usage(i.e. Conky on your desktop): 
+* Google Chrome/Firefox hangs when opening a lot of tabs.
+* In Eclipse, code is not highlighted. Or, when closing tab, Cancel/Save/Ok buttons are not shown.
+If your memory is near max out, then the issues will be resolved by:
+* Add more physical memory. Or,
+* Add a swap partition:
+      mkswap /dev/sdXX
+      swapon /dev/sdXX
 
 # Help
 
