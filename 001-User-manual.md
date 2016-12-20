@@ -178,7 +178,7 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 ## Memory is max out
 When you got the following symptoms, check your memory usage(i.e. Conky on your desktop): 
 * Google Chrome/Firefox hangs when opening a lot of tabs.
-* In Eclipse, code is not highlighted. Or, when closing tab, Cancel/Save/Ok buttons are not shown.
+* Eclipse is working fine and then suddenly, code is not highlighted. Or, when closing tab, Cancel/Save/Ok buttons are not shown.
 
 If your memory is near max out, then the issues will be resolved by:
 * Add more physical memory. Or,
