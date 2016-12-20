@@ -183,6 +183,7 @@ When you got the following symptoms, check your memory usage(i.e. Conky on your 
 If your memory is near max out, then the issues will be resolved by:
 * Add more physical memory. Or,
 * Add a swap partition:
+
         mkswap /dev/sdXX
         swapon /dev/sdXX
 
