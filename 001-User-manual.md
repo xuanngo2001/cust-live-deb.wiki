@@ -74,7 +74,11 @@ title: User manual - Standard system
     
     # Find and delete
     
-    # xargs -p
+    # Play videos found
+    mpv -playlist <(locate somepattern | grep otherpattern)
+
+    # Debug xargs
+    xargs -p
 
     # List partitions and size
     lsblk /dev/sdX
