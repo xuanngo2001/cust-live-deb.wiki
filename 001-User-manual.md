@@ -77,6 +77,11 @@ title: User manual - Standard system
     # Play videos found
     mpv -playlist <(locate somepattern | grep otherpattern)
 
+    # Find and unrar
+    #  http://superuser.com/questions/410972/recursive-unrar-of-several-folders
+    #  http://stackoverflow.com/questions/22730756/unrar-all-file-in-directory-without-prompting
+    find . -name '*.rar' -execdir rar x -pPASSWORD {} \;
+
     # Debug xargs
     xargs -p
 
