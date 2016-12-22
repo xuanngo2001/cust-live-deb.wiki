@@ -148,6 +148,14 @@ Paths where you can find more icons:
     /usr/share/pixmaps/
     
 
+# Systemd
+https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units
+    
+    systemctl list-unit-files --no-page | grep swap
+    systemctl cat swap.target
+
+Unit files located at /etc/systemd/system.
+    
 # Help
 ## List of fonts
 https://wiki.debian.org/Fonts
