@@ -80,7 +80,6 @@ title: User manual - Standard system
     # Find and unrar
     #  http://superuser.com/questions/410972/recursive-unrar-of-several-folders
     #  http://stackoverflow.com/questions/22730756/unrar-all-file-in-directory-without-prompting
-    #  http://stackoverflow.com/questions/22730756/unrar-all-file-in-directory-without-prompting
     find . -name '*.rar' -execdir rar x -pPASSWORD -o+ {} \;
 
     # Debug xargs
