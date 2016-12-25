@@ -86,6 +86,9 @@ title: User manual - Standard system
     # Debug xargs
     xargs -p
 
+    # List command history 5 lines before and after COMMAND_PATTERN
+    history | grep -C 5 COMMAND_PATTERN
+
     # List partitions and size
     lsblk /dev/sdX
     
