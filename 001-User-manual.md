@@ -72,8 +72,6 @@ title: User manual - Standard system
     # Count lines
     ls -1 * | wc  -l
     
-    # Find and delete
-    
     # Play videos found
     mpv -playlist <(locate somepattern | grep otherpattern)
 
@@ -198,6 +196,14 @@ If your memory is near max out, then the issues will be resolved by:
       
       mkswap /dev/sdXX
       swapon /dev/sdXX
+
+
+# Boot sequence
+
+    ~>cat /root/cld/boot-sequence.txt 
+    /root/cld/systemd/cld-systemd-after-boot.sh: Mon Jan  9 14:14:25 EST 2017
+    /root/cld/jwmrc-startup.sh: Tue Jan 10 00:14:35 UTC 2017
+    /root/cld/systemd/cld-systemd-before-shutdown-halt-reboot.sh: Mon Jan  9 19:15:50 EST 2017
 
 # Help
 
