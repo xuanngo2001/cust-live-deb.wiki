@@ -155,6 +155,9 @@ https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-
     systemctl cat swap.target
 
 Unit files located at /etc/systemd/system.
+
+# Virtual packages
+* https://www.debian.org/doc/packaging-manuals/virtual-package-names-list.txt
     
 # Help
 ## List of fonts
