@@ -655,7 +655,7 @@ mpv -playlist &lt;(locate somepattern | grep otherpattern)
 # Find and unrar
 #  http://superuser.com/questions/410972/recursive-unrar-of-several-folders
 #  http://stackoverflow.com/questions/22730756/unrar-all-file-in-directory-without-prompting
-find . -maxdepth 1 -name &#39;*.rar&#39; -execdir rar x -pPASSWORD -o+ {} \;
+find . -maxdepth 1 -name &#39;*.rar&#39; -execdir rar x -phef -o+ {} \; -execdir rm -f {} \;
 
 # Debug xargs
 xargs -p

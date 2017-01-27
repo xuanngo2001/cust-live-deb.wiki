@@ -162,6 +162,8 @@ Unit files located at /etc/systemd/system.
 # Useful commands
 
     dpkg --print-architecture
+    dpkg --print-foreign-architectures
+    apt list --upgradable
     
 # Help
 ## List of fonts
