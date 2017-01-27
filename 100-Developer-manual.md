@@ -158,6 +158,10 @@ Unit files located at /etc/systemd/system.
 
 # Virtual packages
 * https://www.debian.org/doc/packaging-manuals/virtual-package-names-list.txt
+
+# Useful commands
+
+    dpkg --print-architecture
     
 # Help
 ## List of fonts

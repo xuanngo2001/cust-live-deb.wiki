@@ -480,18 +480,19 @@
 <li><a href="#add-icon-in-jwm-menu"><span class="toc-section-number">5.1</span> Add icon in JWM menu</a></li>
 </ul></li>
 <li><a href="#systemd"><span class="toc-section-number">6</span> Systemd</a></li>
-<li><a href="#help"><span class="toc-section-number">7</span> Help</a><ul>
-<li><a href="#list-of-fonts"><span class="toc-section-number">7.1</span> List of fonts</a></li>
-<li><a href="#get-version-of-zfs"><span class="toc-section-number">7.2</span> Get version of zfs</a></li>
-<li><a href="#manually-test-the-installation-script-within-chroot-environment"><span class="toc-section-number">7.3</span> Manually test the installation script within chroot environment</a></li>
-<li><a href="#find-keyboard-key-you-can-map-in-.jwmrc"><span class="toc-section-number">7.4</span> Find keyboard key you can map in .jwmrc</a></li>
-<li><a href="#debian-default-jwm-menu"><span class="toc-section-number">7.5</span> Debian default JWM menu</a></li>
-<li><a href="#preseed-debian-package-answers"><span class="toc-section-number">7.6</span> Preseed Debian package answers</a></li>
-<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">7.7</span> hostname: Name or service not known</a></li>
-<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">7.8</span> Disable debconf user interface</a></li>
-<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">7.9</span> Debug debconf user interface</a></li>
-<li><a href="#debian-apt"><span class="toc-section-number">7.10</span> Debian APT</a></li>
-<li><a href="#dump"><span class="toc-section-number">7.11</span> Dump</a></li>
+<li><a href="#virtual-packages"><span class="toc-section-number">7</span> Virtual packages</a></li>
+<li><a href="#help"><span class="toc-section-number">8</span> Help</a><ul>
+<li><a href="#list-of-fonts"><span class="toc-section-number">8.1</span> List of fonts</a></li>
+<li><a href="#get-version-of-zfs"><span class="toc-section-number">8.2</span> Get version of zfs</a></li>
+<li><a href="#manually-test-the-installation-script-within-chroot-environment"><span class="toc-section-number">8.3</span> Manually test the installation script within chroot environment</a></li>
+<li><a href="#find-keyboard-key-you-can-map-in-.jwmrc"><span class="toc-section-number">8.4</span> Find keyboard key you can map in .jwmrc</a></li>
+<li><a href="#debian-default-jwm-menu"><span class="toc-section-number">8.5</span> Debian default JWM menu</a></li>
+<li><a href="#preseed-debian-package-answers"><span class="toc-section-number">8.6</span> Preseed Debian package answers</a></li>
+<li><a href="#hostname-name-or-service-not-known"><span class="toc-section-number">8.7</span> hostname: Name or service not known</a></li>
+<li><a href="#disable-debconf-user-interface"><span class="toc-section-number">8.8</span> Disable debconf user interface</a></li>
+<li><a href="#debug-debconf-user-interface"><span class="toc-section-number">8.9</span> Debug debconf user interface</a></li>
+<li><a href="#debian-apt"><span class="toc-section-number">8.10</span> Debian APT</a></li>
+<li><a href="#dump"><span class="toc-section-number">8.11</span> Dump</a></li>
 </ul></li>
 </ul>
 </div>
@@ -644,23 +645,29 @@ sed -i &quot;/Graphics\&quot;&gt;/ r jwmrc-menus-graphics-blender.xml&quot; &quo
 systemctl cat swap.target</code></pre>
 <p>Unit files located at /etc/systemd/system.</p>
 </div>
+<div id="virtual-packages" class="section level1">
+<h1><span class="header-section-number">7</span> Virtual packages</h1>
+<ul>
+<li>https://www.debian.org/doc/packaging-manuals/virtual-package-names-list.txt</li>
+</ul>
+</div>
 <div id="help" class="section level1">
-<h1><span class="header-section-number">7</span> Help</h1>
+<h1><span class="header-section-number">8</span> Help</h1>
 <div id="list-of-fonts" class="section level2">
-<h2><span class="header-section-number">7.1</span> List of fonts</h2>
+<h2><span class="header-section-number">8.1</span> List of fonts</h2>
 <p>https://wiki.debian.org/Fonts</p>
 <pre><code># List all fonts available.
 fc-list</code></pre>
 </div>
 <div id="get-version-of-zfs" class="section level2">
-<h2><span class="header-section-number">7.2</span> Get version of zfs</h2>
+<h2><span class="header-section-number">8.2</span> Get version of zfs</h2>
 <pre><code>dkms status
 # OR
 ZFS_VERSION=$(modinfo zfs | grep ^version | tr -s &#39; &#39;)
 echo ${ZFS_VERSION}</code></pre>
 </div>
 <div id="manually-test-the-installation-script-within-chroot-environment" class="section level2">
-<h2><span class="header-section-number">7.3</span> Manually test the installation script within chroot environment</h2>
+<h2><span class="header-section-number">8.3</span> Manually test the installation script within chroot environment</h2>
 <pre><code>./in-chroot.sh
 apt-get update
 cd /root/scripts/
@@ -669,7 +676,7 @@ source load-global-vars-funcs.sh
 ./YOUR_SCRIPT.sh</code></pre>
 </div>
 <div id="find-keyboard-key-you-can-map-in-.jwmrc" class="section level2">
-<h2><span class="header-section-number">7.4</span> Find keyboard key you can map in .jwmrc</h2>
+<h2><span class="header-section-number">8.4</span> Find keyboard key you can map in .jwmrc</h2>
 <pre><code>~&gt;xmodmap -pke | grep -iE &#39;escape|return&#39;
 keycode   9 = Escape NoSymbol Escape
 keycode  36 = Return NoSymbol Return</code></pre>
@@ -680,11 +687,11 @@ keycode  36 = Return NoSymbol Return</code></pre>
 ...</code></pre>
 </div>
 <div id="debian-default-jwm-menu" class="section level2">
-<h2><span class="header-section-number">7.5</span> Debian default JWM menu</h2>
+<h2><span class="header-section-number">8.5</span> Debian default JWM menu</h2>
 <p>The default Debian JWM menu is located at <code>/etc/jwm/debian-menu</code>. It is auto-generated when you add a new application. You can copy the execution command line and add it in your installation script.</p>
 </div>
 <div id="preseed-debian-package-answers" class="section level2">
-<h2><span class="header-section-number">7.6</span> Preseed Debian package answers</h2>
+<h2><span class="header-section-number">8.6</span> Preseed Debian package answers</h2>
 <ol style="list-style-type: decimal">
 <li>Install the package and answer all the question manually.</li>
 <li>Get the answers by running <code>debconf-get-selections | grep &quot;YOUR_PACKAGE_NAME &gt; YOUR_ANSWERS.seed&quot;</code>. Note: Answers are not always good.</li>
@@ -694,29 +701,29 @@ keycode  36 = Return NoSymbol Return</code></pre>
 <p>https://wiki.debian.org/Multistrap/Environment</p>
 </div>
 <div id="hostname-name-or-service-not-known" class="section level2">
-<h2><span class="header-section-number">7.7</span> hostname: Name or service not known</h2>
+<h2><span class="header-section-number">8.7</span> hostname: Name or service not known</h2>
 <pre><code>hostname --fqdn</code></pre>
 </div>
 <div id="disable-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">7.8</span> Disable debconf user interface</h2>
+<h2><span class="header-section-number">8.8</span> Disable debconf user interface</h2>
 <p>Don't use the following command line to disable debconf user interface:</p>
 <pre><code>export DEBIAN_FRONTEND=noninteractive DEBCONF_NONINTERACTIVE_SEEN=true</code></pre>
 <p>If your preseed file answer all questions, then the user interface shouldn't pop up.</p>
 </div>
 <div id="debug-debconf-user-interface" class="section level2">
-<h2><span class="header-section-number">7.9</span> Debug debconf user interface</h2>
+<h2><span class="header-section-number">8.9</span> Debug debconf user interface</h2>
 <pre><code># List all questions and debug information on the command prompt.
 export DEBCONF_DEBUG=developer
 
 # Press Alt-F4 to switch from the debconf user interface to the command prompt. </code></pre>
 </div>
 <div id="debian-apt" class="section level2">
-<h2><span class="header-section-number">7.10</span> Debian APT</h2>
+<h2><span class="header-section-number">8.10</span> Debian APT</h2>
 <pre><code># Check available package versions
 apt-cache policy &lt;package&gt;</code></pre>
 </div>
 <div id="dump" class="section level2">
-<h2><span class="header-section-number">7.11</span> Dump</h2>
+<h2><span class="header-section-number">8.11</span> Dump</h2>
 <pre><code># Set root password to empty string.
 echo &quot;
 USE mysql;
