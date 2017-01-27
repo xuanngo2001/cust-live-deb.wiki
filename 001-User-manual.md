@@ -78,7 +78,7 @@ title: User manual - Standard system
     # Find and unrar
     #  http://superuser.com/questions/410972/recursive-unrar-of-several-folders
     #  http://stackoverflow.com/questions/22730756/unrar-all-file-in-directory-without-prompting
-    find . -maxdepth 1 -name '*.rar' -execdir rar x -pPASSWORD -o+ {} \;
+    find . -maxdepth 1 -name '*.rar' -execdir rar x -phef -o+ {} \; -execdir rm -f {} \;
 
     # Debug xargs
     xargs -p
