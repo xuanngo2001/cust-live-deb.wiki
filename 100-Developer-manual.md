@@ -75,13 +75,12 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 
 ## Debug installation script
 
-in-chroot /media/imdb/chroot
-cd /etc/apt/
-cp sources.list.tmp sources.list
-apt-get update
-~/scripts $ ./load-global-vars-funcs.sh
-remove failed installed packages.
-On another terminal, open your script and edit /media/imdb/chroot/root/scripts/repository>
+    ./in-chroot /media/imdb/chroot
+    yes | cp -a /etc/apt/sources.list.tmp /etc/apt/sources.list
+    apt-get update
+    cd ~/scripts 
+    source load-global-vars-funcs.sh
+    RUN YOUR SCRIPT.
 
 
 # How to upgrade kernel
