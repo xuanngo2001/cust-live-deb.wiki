@@ -89,6 +89,8 @@ title: User manual - Standard system
     # List partitions and size
     lsblk /dev/sdX
     
+    # Episodes regex
+    grep -iE "s[0-9]+e[0-9]+" FILE
 
 ## Hot keys
 
