@@ -583,7 +583,12 @@ text/plain=SciTE.desktop</code></pre></li>
 </div>
 <div id="debug-installation-script" class="section level2">
 <h2><span class="header-section-number">2.7</span> Debug installation script</h2>
-<p>in-chroot /media/imdb/chroot cd /etc/apt/ cp sources.list.tmp sources.list apt-get update ~/scripts $ ./load-global-vars-funcs.sh remove failed installed packages. On another terminal, open your script and edit /media/imdb/chroot/root/scripts/repository&gt;</p>
+<pre><code>./in-chroot /media/imdb/chroot
+yes | cp -a /etc/apt/sources.list.tmp /etc/apt/sources.list
+apt-get update
+cd ~/scripts 
+source load-global-vars-funcs.sh
+RUN YOUR SCRIPT.</code></pre>
 </div>
 </div>
 <div id="how-to-upgrade-kernel" class="section level1">
@@ -655,7 +660,8 @@ systemctl cat swap.target</code></pre>
 <div id="useful-commands" class="section level1">
 <h1><span class="header-section-number">8</span> Useful commands</h1>
 <pre><code>dpkg --print-architecture
-dpkg --print-foreign-architectures</code></pre>
+dpkg --print-foreign-architectures
+apt list --upgradable</code></pre>
 </div>
 <div id="help" class="section level1">
 <h1><span class="header-section-number">9</span> Help</h1>

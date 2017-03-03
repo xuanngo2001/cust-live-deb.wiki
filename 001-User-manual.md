@@ -91,6 +91,9 @@ title: User manual - Standard system
     
     # Episodes regex
     grep -iE "s[0-9]+e[0-9]+" FILE
+    
+    # View all and highlight pattern
+    grep --color -E 'pattern|$' file
 
 ## Hot keys
 
@@ -340,3 +343,10 @@ https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-a
 
     # Display all without paging.
     journalclt --no-pager
+
+## Mount failed: Structure needs cleaning
+    # Get the filesystem
+    blkid /dev/sdi5
+    
+    # Use fsck matching your filesystem
+    fsck.ext4 -y /dev/sdi5
