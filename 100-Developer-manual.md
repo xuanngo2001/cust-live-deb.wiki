@@ -82,6 +82,12 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
     source load-global-vars-funcs.sh
     RUN YOUR SCRIPT.
 
+# Cust-Live-Deb specific
+Put all Cust-Live-Deb specific codes in `/usr/local/cld/` so that all users can use it.
+    
+    /usr/local/cld/bin: All executables.
+    /usr/local/cld/bashrc:
+    /usr/local/cld/jwm:
 
 # How to upgrade kernel
 
