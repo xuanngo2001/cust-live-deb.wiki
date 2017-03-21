@@ -84,10 +84,16 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 
 # Cust-Live-Deb specific
 Put all Cust-Live-Deb specific codes in `/usr/local/cld/` so that all users can use it.
+The idea is to mirror the same structure of `/usr/local/cld/` within your install script folder, put your specialized files and then copy over `/usr/local/cld/`. This will make the process self-contain within the install script folder.
     
-    /usr/local/cld/bin: All executables.
-    /usr/local/cld/bashrc:
-    /usr/local/cld/jwm:
+    /usr/local/cld/app      
+    /usr/local/cld/bashrc.d : All *.sh will be sourced.
+    /usr/local/cld/bootstrap: All *.sh will run after startup.
+    /usr/local/cld/bin      : All executable scripts.
+    /usr/local/cld/doc      : All CLD documentation.
+    /usr/local/cld/log      : All logs, regardless of applications.
+    /usr/local/cld/systemd
+    
 
 # How to upgrade kernel
 

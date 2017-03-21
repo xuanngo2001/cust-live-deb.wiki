@@ -94,6 +94,11 @@ title: User manual - Standard system
     
     # View all and highlight pattern
     grep --color -E 'pattern|$' file
+    
+    # Download a single web page. In case robots.txt is disallowing, add -e robots=off
+    wget -E -H -k -K -p http://your-web-page.com/page1.html
+    
+    
 
 ## Hot keys
 
