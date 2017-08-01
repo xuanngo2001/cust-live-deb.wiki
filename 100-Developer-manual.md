@@ -117,7 +117,13 @@ dpkg-reconfigure linux-image-3.2.0-2-686-pae  =>https://kernel-handbook.alioth.d
 * When using `update-initramfs`, specify the kernel version because the script use `uname -r` which is wrong if you upgrade from old to new kernel.
 * Use `update-initramfs` instead of `mkinitramfs`. `update-initramfs` does distro house keep for you.
 
+# Distribution upgrade
 
+1. Update scripts at `/aptly/mirrors.d`
+1. Update `./inst-min-con-00-apt-custom-repository/sourceslist-live.sh`
+1. Update `./inst-min-con-00-apt-custom-repository/sourceslist-temporary.sh`
+1. Update `build-cld.sh`
+  
 # JWM startup script
     JWM_START_SCRIPT=jwmrc-startup-alsa.sh
     yes | cp -av "${JWM_START_SCRIPT}" "${GV_CLD_ROOT_DIR}"
