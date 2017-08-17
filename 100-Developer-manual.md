@@ -24,7 +24,7 @@ Installation scripts are residing in `./scripts/repository/` directory.
     * `-min-`: Minimum system.
     * `-min-con-`: Minimum console.
     * `-min-win-`: Require X window.
-    * `-xtra-`: Extra, no required for the system to work properly.
+    * `-xtra-`: Extra, not required for the system to work properly.
     * `-std-`: Standard system.
     * `-zclean-`: Clean up scripts that will run at the end.
 *  Suffix `-bpo` if your script is using the backports repository(e.g. `deb http://http.debian.net/debian jessie-backports main`).
@@ -123,6 +123,8 @@ dpkg-reconfigure linux-image-3.2.0-2-686-pae  =>https://kernel-handbook.alioth.d
 1. Update `./inst-min-con-00-apt-custom-repository/sourceslist-live.sh`
 1. Update `./inst-min-con-00-apt-custom-repository/sourceslist-temporary.sh`
 1. Update `build-cld.sh`
+1. Update line `debootstrap --no-check-gpg ...` from `cust-live-deb/cld-debootstrap.sh`.
+1. Find `'jessie-backports'` and replace with next distro name.
   
 # JWM startup script
     JWM_START_SCRIPT=jwmrc-startup-alsa.sh
