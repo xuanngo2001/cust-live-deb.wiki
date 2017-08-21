@@ -192,7 +192,7 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 ## Tips
 
     # List USB key device available.
-    ll /dev/disk/by-id/
+    ls -al /dev/disk/by-id/
 
 # Cust-Live-Deb hangs
 ## Memory is max out
