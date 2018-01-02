@@ -31,13 +31,12 @@ Installation scripts are residing in `./scripts/repository/` directory.
 
 
 ## Add new script
-- Copy the template script file `inst.template.sh` and rename it using the [nomenclature](#script-name-nomenclature) stated above.
+- `cd scripts/repository`
+- Add your package in `create-script-repo.txt`.
+- `./create-script-repo.sh` will create the corresponding directory and *.sh file.
 - Scripts are executed in alphabetically order.
 - Before any script is run, the whole `./scripts/` directory is copied to `/root/` of the chroot environment.
 - Write your script as if you are located at `/root/scripts/`.
-- Put your script file in `./scripts/repository/`. It will be copied from `./scripts/repository/inst-your-script.sh` to `/root/scripts/inst-your-script.sh` and then run from `/root/scripts/`.
-- Put your setting files in `./scripts/settings/`, if needed.
-- Put your binary files in `./scripts/settings/binary/`, if needed.
 
 ## Scripts to exclude
 To exclude a specific script from the installation, add its name in `./scripts/scripts-ex.lst`, 1 per line.
@@ -71,7 +70,7 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 
 1. Manually configure interactively first.
 1. Get the configuration values: `debconf-get-selections | grep "zfs" > zfs-dkms.seed`
-1. Feed the configuration values in your install script: `debconf-set-selections -v zfs-dkms.seed`
+1. Feed the configuration values in your install script, before the install line: `debconf-set-selections -v zfs-dkms.seed`
 
 ## Debug installation script
 
