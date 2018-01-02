@@ -194,6 +194,13 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
     # List USB key device available.
     ls -al /dev/disk/by-id/
 
+# Upgrade
+1. Boot without persistence.
+1. cld-dd-usb.sh ISO to the main usb key.
+1. Mount main usb key spare partition to /tmp/kkk.
+1. `cd /tmp/kkk && cld-persistence.sh 2048
+1. Reboot.
+
 # Cust-Live-Deb hangs
 ## Memory is max out
 When you got the following symptoms, check your memory usage(i.e. Conky on your desktop): 
