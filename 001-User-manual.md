@@ -53,7 +53,7 @@ title: User manual - Standard system
 | speedcrunch | Menu->Accessories->Calculator     | Calculator              |
 | scite       | Menu->Accessories->SciTE          | Text editor             |
 | thunar      | Menu->Accessories->Thunar         | File explorer           |
-| firefox     | Menu->Internet->Iceweasel         | Internet browser        |
+| firefox     | Menu->Internet->Firefox           | Internet browser        |
 | pinta       | Menu->Graphics->Pinta             | Image editor            |
 | libreoffice | Menu->Office->LibreOffice Calc    | Excel spreadsheet       |
 | libreoffice | Menu->Office->LibreOffice Impress | Powerpoint presentation |
