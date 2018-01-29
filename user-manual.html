@@ -481,25 +481,26 @@
 <li><a href="#remaster-live-system"><span class="toc-section-number">4</span> Remaster live system</a><ul>
 <li><a href="#tips"><span class="toc-section-number">4.1</span> Tips</a></li>
 </ul></li>
-<li><a href="#cust-live-deb-hangs"><span class="toc-section-number">5</span> Cust-Live-Deb hangs</a><ul>
-<li><a href="#memory-is-max-out"><span class="toc-section-number">5.1</span> Memory is max out</a></li>
+<li><a href="#upgrade"><span class="toc-section-number">5</span> Upgrade</a></li>
+<li><a href="#cust-live-deb-hangs"><span class="toc-section-number">6</span> Cust-Live-Deb hangs</a><ul>
+<li><a href="#memory-is-max-out"><span class="toc-section-number">6.1</span> Memory is max out</a></li>
 </ul></li>
-<li><a href="#boot-sequence"><span class="toc-section-number">6</span> Boot sequence</a></li>
-<li><a href="#help"><span class="toc-section-number">7</span> Help</a><ul>
-<li><a href="#set-desktop-background-wallpaper"><span class="toc-section-number">7.1</span> Set desktop background / wallpaper</a></li>
-<li><a href="#set-keyboard"><span class="toc-section-number">7.2</span> Set keyboard</a></li>
-<li><a href="#access-files-of-your-smartphones-that-use-media-transfer-protocol-mtp"><span class="toc-section-number">7.3</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</a></li>
-<li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">7.4</span> Find what video card am I using?</a></li>
-<li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">7.5</span> Turn on wlan0 network interface</a></li>
-<li><a href="#setup-sound"><span class="toc-section-number">7.6</span> Setup sound</a></li>
-<li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">7.7</span> Sync your BIOS clock to UTC or local time</a></li>
-<li><a href="#use-uuid-in-fstab"><span class="toc-section-number">7.8</span> Use UUID in fstab</a></li>
-<li><a href="#character-encodings"><span class="toc-section-number">7.9</span> Character encodings</a></li>
-<li><a href="#port-numbers-opened"><span class="toc-section-number">7.10</span> Port numbers opened</a></li>
-<li><a href="#use-keyboard-to-move-mouse"><span class="toc-section-number">7.11</span> Use keyboard to move mouse</a></li>
-<li><a href="#find-and-play-videomusic"><span class="toc-section-number">7.12</span> Find and play video/music</a></li>
-<li><a href="#boot-logs"><span class="toc-section-number">7.13</span> Boot logs</a></li>
-<li><a href="#mount-failed-structure-needs-cleaning"><span class="toc-section-number">7.14</span> Mount failed: Structure needs cleaning</a></li>
+<li><a href="#boot-sequence"><span class="toc-section-number">7</span> Boot sequence</a></li>
+<li><a href="#help"><span class="toc-section-number">8</span> Help</a><ul>
+<li><a href="#set-desktop-background-wallpaper"><span class="toc-section-number">8.1</span> Set desktop background / wallpaper</a></li>
+<li><a href="#set-keyboard"><span class="toc-section-number">8.2</span> Set keyboard</a></li>
+<li><a href="#access-files-of-your-smartphones-that-use-media-transfer-protocol-mtp"><span class="toc-section-number">8.3</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</a></li>
+<li><a href="#find-what-video-card-am-i-using"><span class="toc-section-number">8.4</span> Find what video card am I using?</a></li>
+<li><a href="#turn-on-wlan0-network-interface"><span class="toc-section-number">8.5</span> Turn on wlan0 network interface</a></li>
+<li><a href="#setup-sound"><span class="toc-section-number">8.6</span> Setup sound</a></li>
+<li><a href="#sync-your-bios-clock-to-utc-or-local-time"><span class="toc-section-number">8.7</span> Sync your BIOS clock to UTC or local time</a></li>
+<li><a href="#use-uuid-in-fstab"><span class="toc-section-number">8.8</span> Use UUID in fstab</a></li>
+<li><a href="#character-encodings"><span class="toc-section-number">8.9</span> Character encodings</a></li>
+<li><a href="#port-numbers-opened"><span class="toc-section-number">8.10</span> Port numbers opened</a></li>
+<li><a href="#use-keyboard-to-move-mouse"><span class="toc-section-number">8.11</span> Use keyboard to move mouse</a></li>
+<li><a href="#find-and-play-videomusic"><span class="toc-section-number">8.12</span> Find and play video/music</a></li>
+<li><a href="#boot-logs"><span class="toc-section-number">8.13</span> Boot logs</a></li>
+<li><a href="#mount-failed-structure-needs-cleaning"><span class="toc-section-number">8.14</span> Mount failed: Structure needs cleaning</a></li>
 </ul></li>
 </ul>
 </div>
@@ -773,13 +774,23 @@ cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX</code></pre>
 <div id="tips" class="section level2">
 <h2><span class="header-section-number">4.1</span> Tips</h2>
 <pre><code># List USB key device available.
-ll /dev/disk/by-id/</code></pre>
+ls -al /dev/disk/by-id/</code></pre>
 </div>
+</div>
+<div id="upgrade" class="section level1">
+<h1><span class="header-section-number">5</span> Upgrade</h1>
+<ol style="list-style-type: decimal">
+<li>Boot without persistence.</li>
+<li>cld-dd-usb.sh ISO to the main usb key.</li>
+<li>Mount main usb key spare partition to /tmp/kkk.</li>
+<li>`cd /tmp/kkk &amp;&amp; cld-persistence.sh 2048</li>
+<li>Reboot.</li>
+</ol>
 </div>
 <div id="cust-live-deb-hangs" class="section level1">
-<h1><span class="header-section-number">5</span> Cust-Live-Deb hangs</h1>
+<h1><span class="header-section-number">6</span> Cust-Live-Deb hangs</h1>
 <div id="memory-is-max-out" class="section level2">
-<h2><span class="header-section-number">5.1</span> Memory is max out</h2>
+<h2><span class="header-section-number">6.1</span> Memory is max out</h2>
 <p>When you got the following symptoms, check your memory usage(i.e. Conky on your desktop): * Google Chrome/Firefox hangs when opening a lot of tabs. * Eclipse is working fine and then suddenly, code is not highlighted. Or, when closing tab, Cancel/Save/Ok buttons are not shown.</p>
 <p>If your memory is near max out, then the issues will be resolved by: * Add more physical memory. Or, * Add a swap partition:</p>
 <pre><code>  mkswap /dev/sdXX
@@ -787,25 +798,25 @@ ll /dev/disk/by-id/</code></pre>
 </div>
 </div>
 <div id="boot-sequence" class="section level1">
-<h1><span class="header-section-number">6</span> Boot sequence</h1>
+<h1><span class="header-section-number">7</span> Boot sequence</h1>
 <pre><code>~&gt;cat /root/cld/boot-sequence.txt 
 /root/cld/systemd/cld-systemd-after-boot.sh: Mon Jan  9 14:14:25 EST 2017
 /root/cld/jwmrc-startup.sh: Tue Jan 10 00:14:35 UTC 2017
 /root/cld/systemd/cld-systemd-before-shutdown-halt-reboot.sh: Mon Jan  9 19:15:50 EST 2017</code></pre>
 </div>
 <div id="help" class="section level1">
-<h1><span class="header-section-number">7</span> Help</h1>
+<h1><span class="header-section-number">8</span> Help</h1>
 <div id="set-desktop-background-wallpaper" class="section level2">
-<h2><span class="header-section-number">7.1</span> Set desktop background / wallpaper</h2>
+<h2><span class="header-section-number">8.1</span> Set desktop background / wallpaper</h2>
 <pre><code>feh --bg-scale /path/to/your/image/background.jpg</code></pre>
 </div>
 <div id="set-keyboard" class="section level2">
-<h2><span class="header-section-number">7.2</span> Set keyboard</h2>
+<h2><span class="header-section-number">8.2</span> Set keyboard</h2>
 <pre><code># Set keymap to English
 setxkbmap en</code></pre>
 </div>
 <div id="access-files-of-your-smartphones-that-use-media-transfer-protocol-mtp" class="section level2">
-<h2><span class="header-section-number">7.3</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</h2>
+<h2><span class="header-section-number">8.3</span> Access files of your smartphones that use Media Transfer Protocol (MTP)</h2>
 <pre><code># Connect your smartphone.
 mkdir /path/to/your/mount/directory/
 jmtpfs -o allow_other /path/to/your/mount/directory/
@@ -813,7 +824,7 @@ jmtpfs -o allow_other /path/to/your/mount/directory/
 cd /path/to/your/mount/directory/</code></pre>
 </div>
 <div id="find-what-video-card-am-i-using" class="section level2">
-<h2><span class="header-section-number">7.4</span> Find what video card am I using?</h2>
+<h2><span class="header-section-number">8.4</span> Find what video card am I using?</h2>
 <pre><code># Get the video card line.
 lspci | grep -iE &#39;vga|3d|2d&#39;
 # Get more informations about the device using option -s.
@@ -822,7 +833,7 @@ lspci -v -s 01:00.0
 # Line &#39;Memory at d0000000&#39; show the total video memory size.</code></pre>
 </div>
 <div id="turn-on-wlan0-network-interface" class="section level2">
-<h2><span class="header-section-number">7.5</span> Turn on wlan0 network interface</h2>
+<h2><span class="header-section-number">8.5</span> Turn on wlan0 network interface</h2>
 <pre><code># Check network interfaces available.
 ls /sys/class/net
 
@@ -834,7 +845,7 @@ iwlist wlan0 scan
 # /etc/init.d/networking restart</code></pre>
 </div>
 <div id="setup-sound" class="section level2">
-<h2><span class="header-section-number">7.6</span> Setup sound</h2>
+<h2><span class="header-section-number">8.6</span> Setup sound</h2>
 <pre><code># Check if your sound card is detected.
 lspci | grep audio
 
@@ -860,7 +871,7 @@ speaker-test -twav -l1 -Dplug:surround51 -c6
 speaker-test -twav -l1 -Dplug:surround71 -c8</code></pre>
 </div>
 <div id="sync-your-bios-clock-to-utc-or-local-time" class="section level2">
-<h2><span class="header-section-number">7.7</span> Sync your BIOS clock to UTC or local time</h2>
+<h2><span class="header-section-number">8.7</span> Sync your BIOS clock to UTC or local time</h2>
 <pre><code># Sync your system time.
 ntpd -gqc pool.ntp.org
 sntp -s pool.ntp.org
@@ -875,7 +886,7 @@ hwclock --systohc --localtime
 date -u</code></pre>
 </div>
 <div id="use-uuid-in-fstab" class="section level2">
-<h2><span class="header-section-number">7.8</span> Use UUID in fstab</h2>
+<h2><span class="header-section-number">8.8</span> Use UUID in fstab</h2>
 <ol style="list-style-type: decimal">
 <li>Find UUID of your hard drive by running <code>blkid</code>.</li>
 <li><p>Change device path to UUID in fstab as follows:</p>
@@ -885,7 +896,7 @@ UUID=&quot;81917b82-6a0f-4493-a657-6a0aa127bf41&quot; /media/critical ext4  defa
 </ol>
 </div>
 <div id="character-encodings" class="section level2">
-<h2><span class="header-section-number">7.9</span> Character encodings</h2>
+<h2><span class="header-section-number">8.9</span> Character encodings</h2>
 <p><code>more</code>, <code>cat</code>, <code>less</code>, <code>grep</code>, etc commands don't display the characters correctly(e.g. accents). They displays <code>�</code>. Your shell is using UTF-8 whereas your file is using another encoding.</p>
 <pre><code># Your shell encoding.
 echo $LANG
@@ -898,12 +909,12 @@ iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8</co
 <p>For more details, see http://unix.stackexchange.com/a/78782</p>
 </div>
 <div id="port-numbers-opened" class="section level2">
-<h2><span class="header-section-number">7.10</span> Port numbers opened</h2>
+<h2><span class="header-section-number">8.10</span> Port numbers opened</h2>
 <pre><code>netstat -tnlp
 # Reference: http://unix.stackexchange.com/a/108886</code></pre>
 </div>
 <div id="use-keyboard-to-move-mouse" class="section level2">
-<h2><span class="header-section-number">7.11</span> Use keyboard to move mouse</h2>
+<h2><span class="header-section-number">8.11</span> Use keyboard to move mouse</h2>
 <p>Reference: https://en.wikipedia.org/wiki/Mouse_keys</p>
 <ol style="list-style-type: decimal">
 <li>Run <code>setxkbmap -option keypad:pointerkeys</code>.</li>
@@ -912,13 +923,13 @@ iconv --from-code ISO-8859-15 --to-code UTF-8 YOUR_FILE -o YOUR_FILE_as_utf8</co
 </ol>
 </div>
 <div id="find-and-play-videomusic" class="section level2">
-<h2><span class="header-section-number">7.12</span> Find and play video/music</h2>
+<h2><span class="header-section-number">8.12</span> Find and play video/music</h2>
 <pre><code>mpv $(ilocate 2016 | igrep funky | igrep music | sort)
 mpv -playlist &lt;(ilocate 2016 | igrep funky | igrep music | sort)</code></pre>
 <p>Reference: http://thinkmoult.com/tech-tip-2-mplayer-play-music-recursively-in-a-directory/</p>
 </div>
 <div id="boot-logs" class="section level2">
-<h2><span class="header-section-number">7.13</span> Boot logs</h2>
+<h2><span class="header-section-number">8.13</span> Boot logs</h2>
 <p>https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs</p>
 <pre><code># Display logs from the current boot.
 journalctl -b
@@ -930,7 +941,7 @@ journalctl -p err -b
 journalclt --no-pager</code></pre>
 </div>
 <div id="mount-failed-structure-needs-cleaning" class="section level2">
-<h2><span class="header-section-number">7.14</span> Mount failed: Structure needs cleaning</h2>
+<h2><span class="header-section-number">8.14</span> Mount failed: Structure needs cleaning</h2>
 <pre><code># Get the filesystem
 blkid /dev/sdi5
 
