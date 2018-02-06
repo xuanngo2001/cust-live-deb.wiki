@@ -198,7 +198,7 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 1. Boot without persistence.
 1. cld-dd-usb.sh ISO to the main usb key.
 1. Mount main usb key spare partition to /tmp/kkk.
-1. `cd /tmp/kkk && cld-persistence.sh 2048
+1. `cd /tmp/kkk && cld-persistence.sh 2048`
 1. Reboot.
 
 # Cust-Live-Deb hangs
