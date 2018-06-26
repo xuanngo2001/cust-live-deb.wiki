@@ -193,6 +193,12 @@ Note: Sometime, persistence image file is not recognized by `Cust-Live-Deb` due 
 
     # List USB key device available.
     ls -al /dev/disk/by-id/
+    
+
+    # To create an image from a drive.
+      dd if=/dev/sdX of=/path/to/new.iso
+    # To create a USB drive from an image.
+      dd if=/path/to/iso of=/dev/sdX    
 
 # Upgrade
 1. Boot without persistence.
