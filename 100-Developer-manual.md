@@ -85,14 +85,27 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 Put all Cust-Live-Deb specific codes in `/usr/local/cld/` so that all users can use it.
 The idea is to mirror the same structure of `/usr/local/cld/` within your install script folder, put your specialized files and then copy over `/usr/local/cld/`. This will make the process self-contain within the install script folder.
     
-    /usr/local/cld/app      
-    /usr/local/cld/bashrc.d : All *.sh will be sourced.
-    /usr/local/cld/bootstrap: All *.sh will run after startup.
-    /usr/local/cld/bin      : All executable scripts.
-    /usr/local/cld/doc      : All CLD documentation.
-    /usr/local/cld/log      : All logs, regardless of applications.
-    /usr/local/cld/systemd
+    >cld-dirs-create.sh 
+    Error: Action:  is unknown. Aborted!
+        where-used      => N/A                                      [Show where paths below are used]
+        bin             => ./cld/bin                                [Your executable scripts]
+        doc             => ./cld/doc                                [Documentation]
+        home            => ./cld/home                               [$HOME directory]
+        app             => ./cld/app                                []
+        jwmrc           => ./cld/app/jwm/jwmrc                      [JWM configuration files]
+        jwm-bootstrap   => ./cld/app/jwm/bootstrap                  [Scripts executed after JWM started]
+        bashrc          => ./cld/bashrc.d                           [*.sh will be sourced]
+        after-boot      => ./cld/systemd/runlevel/after-boot        [*.sh will be executed after boot]
+        before-shutdown => ./cld/systemd/runlevel/before-shutdown   [*.sh will be executed before shutdown/reboot/restart]
+
+
+# CLD scripts execution order
+All scripts put in the directories below will be executed in the following order:
     
+    /usr/local/cld/systemd/runlevel/after-boot/
+    /usr/local/cld/app/jwm/bootstrap/
+    /usr/local/cld/systemd/runlevel/before-shutdown/
+       
 
 # How to upgrade kernel
 
@@ -125,10 +138,7 @@ dpkg-reconfigure linux-image-3.2.0-2-686-pae  =>https://kernel-handbook.alioth.d
 1. Update line `debootstrap --no-check-gpg ...` from `cust-live-deb/cld-debootstrap.sh`.
 1. Find `'jessie-backports'` and replace with next distro name.
   
-# JWM startup script
-    JWM_START_SCRIPT=jwmrc-startup-alsa.sh
-    yes | cp -av "${JWM_START_SCRIPT}" "${GV_CLD_ROOT_DIR}"
-    echo "${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&" >> "${GV_CLD_ROOT_DIR}/jwmrc-startup.sh"
+ 
 
 # JWM menu
 Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
