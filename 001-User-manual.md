@@ -4,45 +4,45 @@ title: User manual
 
 # System settings
 * System Information:
-  * Application: `hardinfo`
-  * Menu path: **Menu->Administration->System Information**
+    * Application: `hardinfo`
+    * Menu path: **Menu->Administration->System Information**
 
 * Change time zone:
-  * Application: `dpkg-reconfigure tzdata`
-  * Menu path: **Menu->Administration->Time Zone**
+    * Application: `dpkg-reconfigure tzdata`
+    * Menu path: **Menu->Administration->Time Zone**
  
 * Change keyboard:
-  * Application: `dpkg-reconfigure keyboard-configuration`
-  * Menu path: **Menu->Administration->Keyboard**
+    * Application: `dpkg-reconfigure keyboard-configuration`
+    * Menu path: **Menu->Administration->Keyboard**
   
 * Change screen resolution or switch monitors:
-  * Shortcut: `⌘ + p`
-  * Application: `lxrandr`
-  * Menu path: **Menu->Administration->Monitor Settings - LXRandR**
+    * Shortcut: `⌘ + p`
+    * Application: `lxrandr`
+    * Menu path: **Menu->Administration->Monitor Settings - LXRandR**
 
 * Volume control:
-  * Shortcut: `⌘ + Up` to increase volume.
-  * Shortcut: `⌘ + Down` to decrease volume.
-  * Shortcut: `⌘ + 0` to mute.    
+    * Shortcut: `⌘ + Up` to increase volume.
+    * Shortcut: `⌘ + Down` to decrease volume.
+    * Shortcut: `⌘ + 0` to mute.    
 
 * Change sound card settings:
-  * Application: `alsamixer`
-  * Menu path: **Menu->Administration->Sound - Alsa mixer**
+    * Application: `alsamixer`
+    * Menu path: **Menu->Administration->Sound - Alsa mixer**
 
 * Network settings:
-  * Application: `wicd`
-  * Menu path: **Menu->Network->WICD**
+    * Application: `wicd`
+    * Menu path: **Menu->Network->WICD**
 
 * Hard drive management:
-  * Application: `gnome-disks`
-  * Menu path: **Menu->Administration->Gnome Disk Utility**
+    * Application: `gnome-disks`
+    * Menu path: **Menu->Administration->Gnome Disk Utility**
 
 * Run applications on startup:
-  * Add your scripts in `/usr/local/cld/systemd/runlevel/after-boot/` if you want them to run **after** boot.
-  * Add your scripts in `/usr/local/cld/app/jwm/bootstrap/` if you want them to run **after** JWM window manager.
+    * Add your scripts in `/usr/local/cld/systemd/runlevel/after-boot/` if you want them to run **after** boot.
+    * Add your scripts in `/usr/local/cld/app/jwm/bootstrap/` if you want them to run **after** JWM window manager.
 
 * Run applications before shutdown/reboot/restart:
-  * Add your scripts in `/usr/local/cld/systemd/runlevel/before-shutdown/` if you want them to run **before** shutdown/reboot/restart.
+    * Add your scripts in `/usr/local/cld/systemd/runlevel/before-shutdown/` if you want them to run **before** shutdown/reboot/restart.
 
 # Applications
 
