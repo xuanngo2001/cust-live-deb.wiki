@@ -475,9 +475,9 @@
 <li><a href="#debug-installation-script"><span class="toc-section-number">2.7</span> Debug installation script</a></li>
 </ul></li>
 <li><a href="#cust-live-deb-specific"><span class="toc-section-number">3</span> Cust-Live-Deb specific</a></li>
-<li><a href="#how-to-upgrade-kernel"><span class="toc-section-number">4</span> How to upgrade kernel</a></li>
-<li><a href="#distribution-upgrade"><span class="toc-section-number">5</span> Distribution upgrade</a></li>
-<li><a href="#jwm-startup-script"><span class="toc-section-number">6</span> JWM startup script</a></li>
+<li><a href="#cld-scripts-execution-order"><span class="toc-section-number">4</span> CLD scripts execution order</a></li>
+<li><a href="#how-to-upgrade-kernel"><span class="toc-section-number">5</span> How to upgrade kernel</a></li>
+<li><a href="#distribution-upgrade"><span class="toc-section-number">6</span> Distribution upgrade</a></li>
 <li><a href="#jwm-menu"><span class="toc-section-number">7</span> JWM menu</a><ul>
 <li><a href="#add-icon-in-jwm-menu"><span class="toc-section-number">7.1</span> Add icon in JWM menu</a></li>
 </ul></li>
@@ -595,16 +595,29 @@ RUN YOUR SCRIPT.</code></pre>
 <div id="cust-live-deb-specific" class="section level1">
 <h1><span class="header-section-number">3</span> Cust-Live-Deb specific</h1>
 <p>Put all Cust-Live-Deb specific codes in <code>/usr/local/cld/</code> so that all users can use it. The idea is to mirror the same structure of <code>/usr/local/cld/</code> within your install script folder, put your specialized files and then copy over <code>/usr/local/cld/</code>. This will make the process self-contain within the install script folder.</p>
-<pre><code>/usr/local/cld/app      
-/usr/local/cld/bashrc.d : All *.sh will be sourced.
-/usr/local/cld/bootstrap: All *.sh will run after startup.
-/usr/local/cld/bin      : All executable scripts.
-/usr/local/cld/doc      : All CLD documentation.
-/usr/local/cld/log      : All logs, regardless of applications.
-/usr/local/cld/systemd</code></pre>
+<pre><code>&gt;cld-dirs-create.sh 
+Error: Action:  is unknown. Aborted!
+    where-used      =&gt; N/A                                      [Show where paths below are used]
+    bin             =&gt; ./cld/bin                                [Your executable scripts]
+    doc             =&gt; ./cld/doc                                [Documentation]
+    home            =&gt; ./cld/home                               [$HOME directory]
+    app             =&gt; ./cld/app                                []
+    jwmrc           =&gt; ./cld/app/jwm/jwmrc                      [JWM configuration files]
+    jwm-bootstrap   =&gt; ./cld/app/jwm/bootstrap                  [Scripts executed after JWM started]
+    bashrc          =&gt; ./cld/bashrc.d                           [*.sh will be sourced]
+    after-boot      =&gt; ./cld/systemd/runlevel/after-boot        [*.sh will be executed after boot]
+    before-shutdown =&gt; ./cld/systemd/runlevel/before-shutdown   [*.sh will be executed before shutdown/reboot/restart]</code></pre>
+</div>
+<div id="cld-scripts-execution-order" class="section level1">
+<h1><span class="header-section-number">4</span> CLD scripts execution order</h1>
+<p>All scripts put in the directories below will be executed in the following order:</p>
+<pre><code>/usr/local/cld/systemd/runlevel/after-boot/
+/usr/local/cld/app/jwm/bootstrap/
+/usr/local/cld/systemd/runlevel/before-shutdown/
+   </code></pre>
 </div>
 <div id="how-to-upgrade-kernel" class="section level1">
-<h1><span class="header-section-number">4</span> How to upgrade kernel</h1>
+<h1><span class="header-section-number">5</span> How to upgrade kernel</h1>
 <ol style="list-style-type: decimal">
 <li><p>Ensure <code>./cld-mkiso.sh &quot;${SYSTEM}&quot; &quot;${CHROOT_DIR}&quot; ignore</code> is in <code>cld.sh</code>. To forgo the following error:</p>
 <pre><code>libkmod: ERROR ../libkmod/libkmod.c:557 kmod_search_moddep: could not open moddep file &#39;/lib/modules/4.6.0-0.bpo.1-amd64/modules.dep.bin&#39;
@@ -621,7 +634,7 @@ modinfo: ERROR: Module alias vboxguest not found.</code></pre></li>
 </ul>
 </div>
 <div id="distribution-upgrade" class="section level1">
-<h1><span class="header-section-number">5</span> Distribution upgrade</h1>
+<h1><span class="header-section-number">6</span> Distribution upgrade</h1>
 <ol style="list-style-type: decimal">
 <li>Update scripts at <code>/aptly/mirrors.d</code></li>
 <li>Update <code>./inst-min-con-00-apt-custom-repository/sourceslist-live.sh</code></li>
@@ -630,12 +643,6 @@ modinfo: ERROR: Module alias vboxguest not found.</code></pre></li>
 <li>Update line <code>debootstrap --no-check-gpg ...</code> from <code>cust-live-deb/cld-debootstrap.sh</code>.</li>
 <li>Find <code>'jessie-backports'</code> and replace with next distro name.</li>
 </ol>
-</div>
-<div id="jwm-startup-script" class="section level1">
-<h1><span class="header-section-number">6</span> JWM startup script</h1>
-<pre><code>JWM_START_SCRIPT=jwmrc-startup-alsa.sh
-yes | cp -av &quot;${JWM_START_SCRIPT}&quot; &quot;${GV_CLD_ROOT_DIR}&quot;
-echo &quot;${GV_CLD_ROOT_DIR}/${JWM_START_SCRIPT}&amp;&quot; &gt;&gt; &quot;${GV_CLD_ROOT_DIR}/jwmrc-startup.sh&quot;</code></pre>
 </div>
 <div id="jwm-menu" class="section level1">
 <h1><span class="header-section-number">7</span> JWM menu</h1>
@@ -656,8 +663,8 @@ Shutdown</code></pre>
 <p>Use <code>inst-std-accessories-scite</code> as reference.</p>
 <ol style="list-style-type: decimal">
 <li>Find menu file in <code>/usr/share/menu/</code></li>
-<li>Copy jwmrc-menus-acc-scite.xml to jwmrc-menus-<category>-<packagename>.xml</li>
-<li>Edit jwmrc-menus-<category>-<packagename>.xml with info found in menu file.</li>
+<li>Copy <code>jwmrc-menus-acc-scite.xml</code> to <code>jwmrc-menus-&lt;category&gt;-&lt;packagename&gt;.xml</code></li>
+<li>Edit <code>jwmrc-menus-&lt;category&gt;-&lt;packagename&gt;.xml</code> with info found in menu file.</li>
 <li><p>Edit install script. E.g.:</p>
 <pre><code># Insert Blender 3D menu in Graphics
 sed -i &quot;/Graphics\&quot;&gt;/ r jwmrc-menus-graphics-blender.xml&quot; &quot;${GV_CLD_ROOT_DIR}/jwmrc-menus.xml&quot;</code></pre></li>

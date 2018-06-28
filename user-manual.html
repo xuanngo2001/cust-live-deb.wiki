@@ -774,7 +774,13 @@ cld-dd-usb.sh cust-live-deb_YYYY-MM-DD_HH.MM.SS.iso /dev/sdX</code></pre>
 <div id="tips" class="section level2">
 <h2><span class="header-section-number">4.1</span> Tips</h2>
 <pre><code># List USB key device available.
-ls -al /dev/disk/by-id/</code></pre>
+ls -al /dev/disk/by-id/
+
+
+# To create an image from a drive.
+  dd if=/dev/sdX of=/path/to/new.iso
+# To create a USB drive from an image.
+  dd if=/path/to/iso of=/dev/sdX    </code></pre>
 </div>
 </div>
 <div id="upgrade" class="section level1">
