@@ -162,8 +162,8 @@ Size of icons should be 32x32.
 Use `inst-std-accessories-scite` as reference.
 
 1. Find menu file in `/usr/share/menu/`
-1. Copy jwmrc-menus-acc-scite.xml to jwmrc-menus-<category>-<packagename>.xml
-1. Edit jwmrc-menus-<category>-<packagename>.xml with info found in menu file.
+1. Copy `jwmrc-menus-acc-scite.xml` to `jwmrc-menus-<category>-<packagename>.xml`
+1. Edit `jwmrc-menus-<category>-<packagename>.xml` with info found in menu file.
 1. Edit install script. E.g.:
 
         # Insert Blender 3D menu in Graphics
