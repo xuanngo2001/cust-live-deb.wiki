@@ -159,6 +159,8 @@ Icon per application can found in it menu definition file located at `/usr/share
 ## Add icon in JWM menu
 Size of icons should be 32x32.
 
+Icons repository: https://www.iconfinder.com/icons/134216/hamburger_lines_menu_icon#size=48
+
 Use `inst-std-accessories-scite` as reference.
 
 1. Find menu file in `/usr/share/menu/`
