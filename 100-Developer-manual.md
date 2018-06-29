@@ -205,6 +205,7 @@ https://wiki.archlinux.org/index.php/Display_Power_Management_Signaling
 * `xset dpms force off`: Turn off screen immediately
 * `xset dpms force standby`: Standby screen
 * `xset dpms force suspend`: Suspend screen
+* `xset q`: Display current settings.
     
 # Help
 ## List of fonts
