@@ -192,6 +192,17 @@ Unit files located at /etc/systemd/system.
     dpkg --print-architecture
     dpkg --print-foreign-architectures
     apt list --upgradable
+
+# X Server
+https://wiki.archlinux.org/index.php/Display_Power_Management_Signaling
+
+* `xset s off`: Disable screen saver blanking
+* `xset s 3600 3600`: Change blank time to 1 hour
+* `xset -dpms`: Turn off DPMS
+* `xset s off -dpms`:Disable DPMS and prevent screen from blanking
+* `xset dpms force off`: Turn off screen immediately
+* `xset dpms force standby`: Standby screen
+* `xset dpms force suspend`: Suspend screen
     
 # Help
 ## List of fonts
