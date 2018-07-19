@@ -138,7 +138,19 @@ dpkg-reconfigure linux-image-3.2.0-2-686-pae  =>https://kernel-handbook.alioth.d
 1. Update line `debootstrap --no-check-gpg ...` from `cust-live-deb/cld-debootstrap.sh`.
 1. Find `'jessie-backports'` and replace with next distro name.
   
- 
+
+# Debug Debian package dependency
+Lower priority of packages from other repositories. Add the following in `.../scripts/repository/inst-min-con-01-apt/preferences-local-repository`
+
+    # https://unix.stackexchange.com/a/118610
+    Package: *
+    Pin: origin www.deb-multimedia.org
+    Pin-Priority: 1
+    
+    # https://unix.stackexchange.com/a/329843
+    Package: *
+    Pin: release a=stretch-backports
+    Pin-Priority: 1  
 
 # JWM menu
 Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
