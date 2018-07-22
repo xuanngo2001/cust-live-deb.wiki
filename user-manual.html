@@ -507,37 +507,57 @@
 <div id="system-settings" class="section level1">
 <h1><span class="header-section-number">1</span> System settings</h1>
 <ul>
-<li>System Information:</li>
+<li>System Information:
+<ul>
 <li>Application: <code>hardinfo</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;System Information</strong></p></li>
-<li>Change time zone:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;System Information</strong></li>
+</ul></li>
+<li>Change time zone:
+<ul>
 <li>Application: <code>dpkg-reconfigure tzdata</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;Time Zone</strong></p></li>
-<li>Change keyboard:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Time Zone</strong></li>
+</ul></li>
+<li>Change keyboard:
+<ul>
 <li>Application: <code>dpkg-reconfigure keyboard-configuration</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;Keyboard</strong></p></li>
-<li>Change screen resolution or switch monitors:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Keyboard</strong></li>
+</ul></li>
+<li>Change screen resolution or switch monitors:
+<ul>
 <li>Shortcut: <code>⌘ + p</code></li>
 <li>Application: <code>lxrandr</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;Monitor Settings - LXRandR</strong></p></li>
-<li>Volume control:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Monitor Settings - LXRandR</strong></li>
+</ul></li>
+<li>Volume control:
+<ul>
 <li>Shortcut: <code>⌘ + Up</code> to increase volume.</li>
 <li>Shortcut: <code>⌘ + Down</code> to decrease volume.</li>
-<li><p>Shortcut: <code>⌘ + 0</code> to mute.</p></li>
-<li>Change sound card settings:</li>
+<li>Shortcut: <code>⌘ + 0</code> to mute.</li>
+</ul></li>
+<li>Change sound card settings:
+<ul>
 <li>Application: <code>alsamixer</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;Sound - Alsa mixer</strong></p></li>
-<li>Network settings:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Sound - Alsa mixer</strong></li>
+</ul></li>
+<li>Network settings:
+<ul>
 <li>Application: <code>wicd</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Network-&gt;WICD</strong></p></li>
-<li>Hard drive management:</li>
+<li>Menu path: <strong>Menu-&gt;Network-&gt;WICD</strong></li>
+</ul></li>
+<li>Hard drive management:
+<ul>
 <li>Application: <code>gnome-disks</code></li>
-<li><p>Menu path: <strong>Menu-&gt;Administration-&gt;Gnome Disk Utility</strong></p></li>
-<li>Run applications on startup:</li>
+<li>Menu path: <strong>Menu-&gt;Administration-&gt;Gnome Disk Utility</strong></li>
+</ul></li>
+<li>Run applications on startup:
+<ul>
 <li>Add your scripts in <code>/usr/local/cld/systemd/runlevel/after-boot/</code> if you want them to run <strong>after</strong> boot.</li>
-<li><p>Add your scripts in <code>/usr/local/cld/app/jwm/bootstrap/</code> if you want them to run <strong>after</strong> JWM window manager.</p></li>
-<li>Run applications before shutdown/reboot/restart:</li>
-<li><p>Add your scripts in <code>/usr/local/cld/systemd/runlevel/before-shutdown/</code> if you want them to run <strong>before</strong> shutdown/reboot/restart.</p></li>
+<li>Add your scripts in <code>/usr/local/cld/app/jwm/bootstrap/</code> if you want them to run <strong>after</strong> JWM window manager.</li>
+</ul></li>
+<li>Run applications before shutdown/reboot/restart:
+<ul>
+<li>Add your scripts in <code>/usr/local/cld/systemd/runlevel/before-shutdown/</code> if you want them to run <strong>before</strong> shutdown/reboot/restart.</li>
+</ul></li>
 </ul>
 </div>
 <div id="applications" class="section level1">
