@@ -81,6 +81,16 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
     source load-global-vars-funcs.sh
     RUN YOUR SCRIPT.
 
+# Clean rebuild
+
+    chmod +x ../cust-live-deb.wiki/*.sh
+    chmod +x *.sh
+    cd ./scripts/repository/inst-xtra-vboxguest-additions-iso/
+    chmod +x VBoxGuestAdditions.sh 
+    ./VBoxGuestAdditions.sh
+    cd -
+    ./build-cld.sh work_no_proxy
+
 # Cust-Live-Deb specific
 Put all Cust-Live-Deb specific codes in `/usr/local/cld/` so that all users can use it.
 The idea is to mirror the same structure of `/usr/local/cld/` within your install script folder, put your specialized files and then copy over `/usr/local/cld/`. This will make the process self-contain within the install script folder.
