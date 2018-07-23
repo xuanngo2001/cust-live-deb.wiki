@@ -84,11 +84,22 @@ Register your own extension: http://stackoverflow.com/questions/30931/register-f
 # Clean rebuild
 
     chmod +x ../cust-live-deb.wiki/*.sh
-    chmod +x *.sh
+    chmod +x init-chmod-script.sh
+    ./init-chmod-script.sh
     cd ./scripts/repository/inst-xtra-vboxguest-additions-iso/
-    chmod +x VBoxGuestAdditions.sh 
-    ./VBoxGuestAdditions.sh
-    cd -
+      chmod +x VBoxGuestAdditions.sh 
+      ./VBoxGuestAdditions.sh
+      cd -
+      
+    cd scripts/repository/inst-std-xtra-opw-drush8-phar
+      # Download drush-8.1.17.phar from https://github.com/drush-ops/drush/releases
+      chmod +x drush.phar
+      mv drush.phar drush-8.1.17.phar
+      
+    cd scripts/repository/inst-min-con-compressors
+      https://www.rarlab.com/rar/rarlinux-5.6.0.tar.gz
+      tar -xvzf rarlinux-x64-5.6.0.tar.gz 
+                                                                          
     ./build-cld.sh work_no_proxy
 
 # Cust-Live-Deb specific
