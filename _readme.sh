@@ -1,0 +1,2 @@
+# Workflow
+    ./generate-manual.sh
