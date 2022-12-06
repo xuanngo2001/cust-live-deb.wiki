@@ -186,9 +186,12 @@ Check https://specifications.freedesktop.org/menu-spec/latest/apa.html
 Icon per application can found in it menu definition file located at `/usr/share/menu`.
 
 ## Add icon in JWM menu
-Size of icons should be 32x32.
+* Set up icons at /usr/local/cld/app/jwm/jwmrc/jwmrc-menus.xml
+* Size of icons should be 32x32.
+* https://github.com/toss/tossface/releases/tag/v1.1
+* https://unicode.org/emoji/charts-13.1/full-emoji-list.html
+* Icons repository: https://icons8.com/
 
-Icons repository: https://icons8.com/
 
 Use `inst-std-accessories-scite` as reference.
 
