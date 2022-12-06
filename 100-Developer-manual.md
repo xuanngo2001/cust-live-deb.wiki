@@ -194,6 +194,7 @@ Icon per application can found in it menu definition file located at `/usr/share
 
 * Size of icons should be 32x32.
 * https://github.com/toss/tossface/releases/tag/v1.1
+* https://openmoji.org/
 * https://unicode.org/emoji/charts-13.1/full-emoji-list.html
 * Icons repository: https://icons8.com/
 
