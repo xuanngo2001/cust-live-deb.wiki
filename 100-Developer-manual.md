@@ -191,6 +191,7 @@ Icon per application can found in it menu definition file located at `/usr/share
 * Main menu: ./cust-live-deb/scripts/repository/inst-std-00-jwm-menu/jwmrc-menus-standard.xml
 * Set up icons at /usr/local/cld/app/jwm/jwmrc/jwmrc-menus.xml
 * Find JWM menu files: find ./scripts/repository/ -type f -name "jwmrc-*.xml" | sort
+* Put all custom icons in: /usr/local/cld/app/jwm/jwmrc/icons/
 
 * Size of icons should be 32x32.
 * https://github.com/toss/tossface/releases/tag/v1.1
