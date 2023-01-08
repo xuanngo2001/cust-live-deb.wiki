@@ -105,6 +105,9 @@ title: User manual
 
 ## Hot keys
 
+### Boot menu
+* `F11`: Supermicro board.
+
 ### Main operations
 * `Alt + Ctrl + Del`: Reboot.
 * `Alt + Tab`: Switch focus to the next application.
