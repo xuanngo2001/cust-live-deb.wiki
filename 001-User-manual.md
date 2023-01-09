@@ -101,6 +101,9 @@ title: User manual
     
     # Change screen brightness.
     xrandr --output LVDS-1 --brightness .6
+    
+    # Turn off screen.
+    xset dpms force off
 
 
 ## Hot keys
