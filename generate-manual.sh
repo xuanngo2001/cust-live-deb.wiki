@@ -1,12 +1,16 @@
-INPUT_MD=001-User-manual
-OUTPUT_NAME=user-manual
+pandoc_yaml_file="pandoc.yaml"
 
-pandoc -f markdown -t html -o ${OUTPUT_NAME}.html ${INPUT_MD}.md --toc --number-sections -H buttondown.css --section-divs
+# User manual
+    INPUT_MD=001-User-manual
+    OUTPUT_NAME=user-manual
 
+    pandoc -f markdown -t html -o ${OUTPUT_NAME}.html ${INPUT_MD}.md --metadata-file metadata.yaml --toc --number-sections -H buttondown.css --section-divs
+    echo "Manual saved to ${OUTPUT_NAME}.html."
 
-INPUT_MD=100-Developer-manual
-OUTPUT_NAME=dev-manual
+# DEV manual
+    INPUT_MD=100-Developer-manual
+    OUTPUT_NAME=dev-manual
 
-pandoc -f markdown -t html -o ${OUTPUT_NAME}.html ${INPUT_MD}.md --toc --number-sections -H buttondown.css --section-divs
+    pandoc -f markdown -t html -o ${OUTPUT_NAME}.html ${INPUT_MD}.md --metadata-file metadata.yaml --toc --number-sections -H buttondown.css --section-divs
 
-echo "Manual saved to ${OUTPUT_NAME}.html."
+    echo "Manual saved to ${OUTPUT_NAME}.html."
